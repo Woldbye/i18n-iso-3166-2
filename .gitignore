@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.tgz
+*.tsbuildinfo
+
+# Local agent files
+.claude/
+.handoff/
+CLAUDE.md
+CLAUDE.local.md
+
+# GeoIP databases must never be committed
+*.mmdb
+
+# Environment and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
