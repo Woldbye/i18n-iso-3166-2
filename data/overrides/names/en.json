@@ -1,0 +1,7 @@
+{
+  "GB-LND": {
+    "name": "City of London",
+    "replaces": "London",
+    "reason": "The code is the City of London alone. Greater London has no ISO 3166-2 code."
+  }
+}
