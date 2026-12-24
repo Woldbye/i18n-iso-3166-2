@@ -4,6 +4,8 @@ import { test } from 'node:test';
 import zlib from 'node:zlib';
 import { getName, getNames, getRegisteredLocales, registerLocale } from 'i18n-iso-3166-2';
 import da from 'i18n-iso-3166-2/names/da';
+import en from 'i18n-iso-3166-2/names/en';
+import enFull from 'i18n-iso-3166-2/names/en/full';
 import nb from 'i18n-iso-3166-2/names/nb';
 
 test('nothing is available before a language is registered', () => {
@@ -57,9 +59,32 @@ test('registerLocale rejects anything that is not a names module', () => {
   assert.throws(() => registerLocale(undefined), TypeError);
 });
 
+test('the full style falls back to the short name until a full file is registered', () => {
+  registerLocale(en);
+  assert.equal(getName('IR-23', 'en', { style: 'full' }), 'Tehran');
+});
+
+test('a registered full file answers the full style and leaves the short style alone', () => {
+  registerLocale(enFull);
+  assert.equal(getName('IR-23', 'en', { style: 'full' }), 'Tehran Province');
+  assert.equal(getName('IR-23', 'en'), 'Tehran');
+  assert.equal(getName('US-CA', 'en', { style: 'full' }), 'California');
+  assert.equal(getName('IR-23', 'da', { style: 'full' }), 'Teheran');
+  assert.deepEqual(getRegisteredLocales(), ['da', 'nb', 'en']);
+});
+
+test('getNames in the full style has the same codes as the short style', () => {
+  const short = getNames('en', { country: 'IR' });
+  const full = getNames('en', { country: 'IR', style: 'full' });
+  assert.deepEqual(Object.keys(full), Object.keys(short));
+  assert.equal(short['IR-23'], 'Tehran');
+  assert.equal(full['IR-23'], 'Tehran Province');
+});
+
 test('the entry point and the language files import nothing, so no language loads unless it is asked for', () => {
-  const files = ['src/index.js', ...fs.readdirSync(new URL('../names/', import.meta.url)).filter((file) => file.endsWith('.js')).map((file) => `names/${file}`)];
-  assert.ok(files.length >= 5);
+  const names = fs.readdirSync(new URL('../names/', import.meta.url), { recursive: true });
+  const files = ['src/index.js', ...names.filter((file) => file.endsWith('.js')).map((file) => `names/${file}`)];
+  assert.ok(files.length >= 9);
   for (const file of files) {
     const source = fs.readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
     assert.doesNotMatch(source, /^\s*import\s|\bimport\s*\(|\brequire\s*\(/m, file);

@@ -53,7 +53,7 @@ getName('US-CA', 'da-DK'); // 'Californien', a region tag falls back to its lang
 getName('XX-99', 'da'); // undefined, so you choose the fallback
 ```
 
-Load a language only when it is needed:
+### Load a language on demand
 
 ```js
 const loaders = {
@@ -67,7 +67,9 @@ export async function loadSubdivisionNames(locale) {
 }
 ```
 
-All names of one country, for a dropdown or a search list:
+### All names of one country
+
+For a dropdown or a search list:
 
 ```js
 import { getNames } from 'i18n-iso-3166-2';
@@ -76,7 +78,29 @@ getNames('da', { country: 'DK' });
 // { 'DK-81': 'Nordjylland', 'DK-82': 'Midtjylland', ... }
 ```
 
-A language file is plain data, so the registry is optional:
+### Short and full names
+
+The default is the short name. The full name keeps the type word, and lives in a second file per language that you load only if you want it:
+
+```js
+import { registerLocale, getName } from 'i18n-iso-3166-2';
+import en from 'i18n-iso-3166-2/names/en';
+import enFull from 'i18n-iso-3166-2/names/en/full';
+
+registerLocale(en);
+registerLocale(enFull);
+
+getName('IR-23', 'en'); // 'Tehran'
+getName('IR-23', 'en', { style: 'full' }); // 'Tehran Province'
+getName('CH-ZH', 'en', { style: 'full' }); // 'Canton of Zurich'
+getName('US-CA', 'en', { style: 'full' }); // 'California', there is no longer form
+```
+
+The full name is the name as it is labelled in the source, not an official name. Languages differ in how often the label carries a type word: `IR-23` is "Tehran Province" in English, "Provincia di Teheran" in Italian and plain "Teheran" in Danish, so the Danish full name equals the short one. Where no full name is registered, `{ style: 'full' }` gives the short name.
+
+### Without the registry
+
+A language file is plain data:
 
 ```js
 import da from 'i18n-iso-3166-2/names/da';
@@ -84,10 +108,24 @@ import da from 'i18n-iso-3166-2/names/da';
 da.names['IR-23']; // 'Teheran'
 ```
 
+### API
+
+| Function | What it does |
+|---|---|
+| `registerLocale(data)` | Makes a language available. Pass the default export of `names/<language>`, or of `names/<language>/full` to add the full names |
+| `getName(code, locale, options?)` | The name of a code, or `undefined`. `options.style` is `'short'` (default) or `'full'` |
+| `getNames(locale, options?)` | Every name as `{ code: name }`. `options.country` limits it to one country, `options.style` works as above |
+| `getRegisteredLocales()` | The languages registered so far |
+
+Codes are matched without regard to case. A region tag such as `da-DK` falls back to its language, and `no` is answered by Norwegian Bokmål.
+
+### What it costs
+
 | | |
 |---|---|
-| Entry point | 0.7 KB gzipped, no dependencies |
-| One language | about 50 KB gzipped, 5,615 codes |
+| Entry point | 0.9 KB gzipped, no dependencies |
+| One language, short names | about 50 KB gzipped, 5,615 codes |
+| The same language's full names | 13 to 29 KB gzipped on top, only if imported |
 | Module format | ES modules, with TypeScript types |
 | Network calls at runtime | none |
 
@@ -98,7 +136,7 @@ da.names['IR-23']; // 'Teheran'
 - **A withdrawn code** keeps the name of its last holder, so stored data keeps resolving. 392 of the 5,615 codes are withdrawn.
 - **An unknown code** gives `undefined`.
 
-Names are short display names: "Tehran", not "Tehran Province". The type word stays where dropping it would leave a direction or an adjective ("Northern Province", "Flemish Region"), or would make two places in one country share a name ("Kyiv" and "Kyiv Oblast").
+The short name drops the type word: "Tehran", not "Tehran Province". The type word stays where dropping it would leave a direction or an adjective ("Northern Province", "Flemish Region"), or would make two places in one country share a name ("Kyiv" and "Kyiv Oblast"). The full name is the label before that step.
 
 Every language file holds every code. Where a language has no label of its own, the name falls back to the language-neutral label and then to English:
 
@@ -117,7 +155,7 @@ Wikidata  ->  data/snapshot  ->  names/<language>.js
 ```
 
 1. `npm run fetch` reads the ISO 3166-2 code statements and the labels from [Wikidata](https://www.wikidata.org/) into `data/snapshot`, one fact per line.
-2. `npm run build` turns the snapshot and the hand-kept files in `data/overrides` into `names/<language>.js`. The build reads no network and no clock, so the same inputs always give the same files.
+2. `npm run build` turns the snapshot and the hand-kept files in `data/overrides` into `names/<language>.js` and `names/<language>/full.js`. The build reads no network and no clock, so the same inputs always give the same files.
 3. `npm test` checks the result: reused codes carry their current meaning, every name is Latin script and at least two characters, no code disappears, the committed files match the build, and each language stays inside its size budget.
 
 Everything is text in git, so a change to a name is a one-line diff that can be reviewed. [`data/README.md`](data/README.md) describes the files and how to propose an override.
