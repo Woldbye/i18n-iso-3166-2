@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import { LANGUAGES, ROOT } from './lib/config.mjs';
 import { buildNames } from './lib/build-names.mjs';
-import { formatNamesModule, formatNamesTypes, namesModuleUrl, namesTypesUrl, readOverrides, readSnapshot } from './lib/io.mjs';
+import { NAMES_TYPES, formatNamesModule, namesModuleUrl, namesTypesUrl, readOverrides, readSnapshot } from './lib/io.mjs';
 
 const REPORT_URL = new URL('data/build-report.json', ROOT);
 const checkOnly = process.argv.includes('--check');
@@ -11,10 +11,8 @@ const { names, full, report } = buildNames(readSnapshot(), readOverrides());
 
 const files = new Map([[REPORT_URL, `${JSON.stringify(report, null, 2)}\n`]]);
 for (const language of LANGUAGES) {
-  files.set(namesModuleUrl(language), formatNamesModule(language, names[language]));
-  files.set(namesTypesUrl(language), formatNamesTypes());
-  files.set(namesModuleUrl(language, 'full'), formatNamesModule(language, full[language], 'full'));
-  files.set(namesTypesUrl(language, 'full'), formatNamesTypes('full'));
+  files.set(namesModuleUrl(language), formatNamesModule(language, names[language], full[language]));
+  files.set(namesTypesUrl(language), NAMES_TYPES);
 }
 
 async function committedCodes(language) {
@@ -38,10 +36,7 @@ if (checkOnly) {
       process.exit(1);
     }
   }
-  for (const [url, content] of files) {
-    fs.mkdirSync(new URL('./', url), { recursive: true });
-    fs.writeFileSync(url, content);
-  }
+  for (const [url, content] of files) fs.writeFileSync(url, content);
   const summary = Object.fromEntries(
     LANGUAGES.map((language) => [
       language,

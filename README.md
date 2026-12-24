@@ -80,39 +80,36 @@ getNames('da', { country: 'DK' });
 
 ### Short and full names
 
-The default is the short name. The full name keeps the type word, and lives in a second file per language that you load only if you want it:
+The default is the short name. The full name keeps the type word, and comes in the same file:
 
 ```js
-import { registerLocale, getName } from 'i18n-iso-3166-2';
-import en from 'i18n-iso-3166-2/names/en';
-import enFull from 'i18n-iso-3166-2/names/en/full';
-
-registerLocale(en);
-registerLocale(enFull);
-
 getName('IR-23', 'en'); // 'Tehran'
 getName('IR-23', 'en', { style: 'full' }); // 'Tehran Province'
 getName('CH-ZH', 'en', { style: 'full' }); // 'Canton of Zurich'
 getName('US-CA', 'en', { style: 'full' }); // 'California', there is no longer form
+
+getNames('da', { country: 'DK', style: 'full' });
+// { 'DK-81': 'Region Nordjylland', 'DK-82': 'Region Midtjylland', ... }
 ```
 
-The full name is the name as it is labelled in the source, not an official name. Languages differ in how often the label carries a type word: `IR-23` is "Tehran Province" in English, "Provincia di Teheran" in Italian and plain "Teheran" in Danish, so the Danish full name equals the short one. Where no full name is registered, `{ style: 'full' }` gives the short name.
+The full name is the name as it is labelled in the source, not an official name. Languages differ in how often the label carries a type word: `IR-23` is "Tehran Province" in English, "Provincia di Teheran" in Italian and plain "Teheran" in Danish, so the Danish full name equals the short one.
 
 ### Without the registry
 
-A language file is plain data:
+A language file is plain data. A code holds its name, or a pair of the short and the full name where the two differ:
 
 ```js
-import da from 'i18n-iso-3166-2/names/da';
+import en from 'i18n-iso-3166-2/names/en';
 
-da.names['IR-23']; // 'Teheran'
+en.names['US-CA']; // 'California'
+en.names['IR-23']; // ['Tehran', 'Tehran Province']
 ```
 
 ### API
 
 | Function | What it does |
 |---|---|
-| `registerLocale(data)` | Makes a language available. Pass the default export of `names/<language>`, or of `names/<language>/full` to add the full names |
+| `registerLocale(data)` | Makes a language available. Pass the default export of `names/<language>` |
 | `getName(code, locale, options?)` | The name of a code, or `undefined`. `options.style` is `'short'` (default) or `'full'` |
 | `getNames(locale, options?)` | Every name as `{ code: name }`. `options.country` limits it to one country, `options.style` works as above |
 | `getRegisteredLocales()` | The languages registered so far |
@@ -123,9 +120,8 @@ Codes are matched without regard to case. A region tag such as `da-DK` falls bac
 
 | | |
 |---|---|
-| Entry point | 0.9 KB gzipped, no dependencies |
-| One language, short names | about 50 KB gzipped, 5,615 codes |
-| The same language's full names | 13 to 29 KB gzipped on top, only if imported |
+| Entry point | 0.8 KB gzipped, no dependencies |
+| One language | 55 to 61 KB gzipped: 5,615 codes, short and full names |
 | Module format | ES modules, with TypeScript types |
 | Network calls at runtime | none |
 
@@ -155,7 +151,7 @@ Wikidata  ->  data/snapshot  ->  names/<language>.js
 ```
 
 1. `npm run fetch` reads the ISO 3166-2 code statements and the labels from [Wikidata](https://www.wikidata.org/) into `data/snapshot`, one fact per line.
-2. `npm run build` turns the snapshot and the hand-kept files in `data/overrides` into `names/<language>.js` and `names/<language>/full.js`. The build reads no network and no clock, so the same inputs always give the same files.
+2. `npm run build` turns the snapshot and the hand-kept files in `data/overrides` into `names/<language>.js`. The build reads no network and no clock, so the same inputs always give the same files.
 3. `npm test` checks the result: reused codes carry their current meaning, every name is Latin script and at least two characters, no code disappears, the committed files match the build, and each language stays inside its size budget.
 
 Everything is text in git, so a change to a name is a one-line diff that can be reviewed. [`data/README.md`](data/README.md) describes the files and how to propose an override.

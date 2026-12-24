@@ -6,8 +6,7 @@ import { buildNames } from '../scripts/lib/build-names.mjs';
 import { CODE_PATTERN, LANGUAGES } from '../scripts/lib/config.mjs';
 import { formatNamesModule, namesModuleUrl, readOverrides, readSnapshot } from '../scripts/lib/io.mjs';
 
-const GZIP_BUDGET = 60 * 1024;
-const FULL_GZIP_BUDGET = 35 * 1024;
+const GZIP_BUDGET = 65 * 1024;
 const GOLDEN_FULL = {
   en: { 'IR-23': 'Tehran Province', 'CH-ZH': 'Canton of Zurich' },
   da: { 'DK-84': 'Region Hovedstaden', 'IR-23': undefined },
@@ -25,30 +24,25 @@ const LATIN_ONLY = /^[\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]+$/u
 
 const { names: built, full: builtFull, report } = buildNames(readSnapshot(), readOverrides());
 const committed = {};
-const committedFull = {};
-for (const language of LANGUAGES) {
-  committed[language] = (await import(namesModuleUrl(language).href)).default;
-  committedFull[language] = (await import(namesModuleUrl(language, 'full').href)).default;
-}
+for (const language of LANGUAGES) committed[language] = (await import(namesModuleUrl(language).href)).default;
+
+const shortOf = (value) => (typeof value === 'string' ? value : value[0]);
+const fullOf = (value) => (typeof value === 'string' ? undefined : value[1]);
 
 test('the committed names are exactly what the snapshot and the overrides build', () => {
   for (const language of LANGUAGES) {
     assert.equal(
       fs.readFileSync(namesModuleUrl(language), 'utf8'),
-      formatNamesModule(language, built[language]),
+      formatNamesModule(language, built[language], builtFull[language]),
       `names/${language}.js is out of date, run "npm run build"`,
-    );
-    assert.equal(
-      fs.readFileSync(namesModuleUrl(language, 'full'), 'utf8'),
-      formatNamesModule(language, builtFull[language], 'full'),
-      `names/${language}/full.js is out of date, run "npm run build"`,
     );
   }
 });
 
 test('reused codes carry their current meaning', () => {
   for (const language of LANGUAGES) {
-    for (const [code, name] of Object.entries(GOLDEN[language])) assert.equal(committed[language].names[code], name, `${language} ${code}`);
+    for (const [code, name] of Object.entries(GOLDEN[language])) assert.equal(shortOf(committed[language].names[code]), name, `${language} ${code}`);
+    for (const [code, name] of Object.entries(GOLDEN_FULL[language])) assert.equal(fullOf(committed[language].names[code]), name, `${language} ${code} full`);
   }
 });
 
@@ -64,13 +58,15 @@ test('every language names the same well-formed codes', () => {
 
 test('every name is at least two characters of Latin script and starts with a capital or a digit', () => {
   for (const language of LANGUAGES) {
-    for (const [code, name] of Object.entries(committed[language].names)) {
-      const where = `${language} ${code} "${name}"`;
-      assert.equal(name, name.trim(), where);
-      assert.ok([...name].length >= 2, where);
-      assert.match(name, LATIN_ONLY, where);
-      assert.doesNotMatch(name, /^\p{Ll}/u, where);
-      assert.doesNotMatch(name, /[\u2010-\u2015]/, where);
+    for (const [code, value] of Object.entries(committed[language].names)) {
+      for (const name of [value].flat()) {
+        const where = `${language} ${code} "${name}"`;
+        assert.equal(name, name.trim(), where);
+        assert.ok([...name].length >= 2, where);
+        assert.match(name, LATIN_ONLY, where);
+        assert.doesNotMatch(name, /^\p{Ll}/u, where);
+        assert.doesNotMatch(name, /[\u2010-\u2015]/, where);
+      }
     }
   }
 });
@@ -96,27 +92,13 @@ test('duplicate names inside a country do not grow', () => {
   }
 });
 
-test('a full file holds only names that differ from the short ones, for codes the short file has', () => {
+test('a name is a string, or a pair of a short and a different full name', () => {
   for (const language of LANGUAGES) {
-    const full = committedFull[language];
-    assert.equal(full.locale, language);
-    assert.equal(full.style, 'full');
-    assert.ok(Object.keys(full.names).length > 1000, language);
-    for (const [code, name] of Object.entries(full.names)) {
-      const where = `${language} ${code} "${name}"`;
-      assert.ok(code in committed[language].names, where);
-      assert.notEqual(name, committed[language].names[code], where);
-      assert.ok([...name].length >= 2, where);
-      assert.match(name, LATIN_ONLY, where);
-      assert.doesNotMatch(name, /^\p{Ll}/u, where);
+    const pairs = Object.entries(committed[language].names).filter(([, value]) => typeof value !== 'string');
+    assert.ok(pairs.length > 1000, `${language} has ${pairs.length} full names`);
+    for (const [code, value] of pairs) {
+      assert.ok(Array.isArray(value) && value.length === 2, `${language} ${code}`);
+      assert.notEqual(value[0], value[1], `${language} ${code}`);
     }
-    for (const [code, name] of Object.entries(GOLDEN_FULL[language])) assert.equal(full.names[code], name, `${language} ${code}`);
-  }
-});
-
-test('each full file stays inside its size budget', () => {
-  for (const language of LANGUAGES) {
-    const size = zlib.gzipSync(fs.readFileSync(namesModuleUrl(language, 'full')), { level: 9 }).length;
-    assert.ok(size <= FULL_GZIP_BUDGET, `${language} full is ${size} bytes gzipped`);
   }
 });

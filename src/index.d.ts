@@ -2,15 +2,15 @@
    ("Tehran Province"). It is the name as labelled, not an official name. */
 export type NameStyle = 'short' | 'full';
 
-/* The default export of `i18n-iso-3166-2/names/<language>` and of `.../names/<language>/full`. */
+/* The default export of `i18n-iso-3166-2/names/<language>`. A code holds its name, or a pair of the
+   short and the full name where the two differ. */
 export interface LocaleData {
   locale: string;
-  style?: NameStyle;
-  names: Record<string, string>;
+  names: Record<string, string | readonly [short: string, full: string]>;
 }
 
 export interface GetNameOptions {
-  /* Defaults to `short`. `full` falls back to the short name where no full name is registered. */
+  /* Defaults to `short`. `full` gives the short name where a code has no longer form. */
   style?: NameStyle;
 }
 
@@ -19,8 +19,7 @@ export interface GetNamesOptions extends GetNameOptions {
   country?: string;
 }
 
-/* Makes one language available. Pass the default export of `i18n-iso-3166-2/names/<language>`, or of
-   `i18n-iso-3166-2/names/<language>/full` to add the full names on top. */
+/* Makes one language available. Pass the default export of `i18n-iso-3166-2/names/<language>`. */
 export function registerLocale(data: LocaleData): void;
 
 /* Returns the display name of a subdivision code in a registered language, or undefined. */
