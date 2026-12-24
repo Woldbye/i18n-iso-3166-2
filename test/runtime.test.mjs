@@ -1,0 +1,72 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { test } from 'node:test';
+import zlib from 'node:zlib';
+import { getName, getNames, getRegisteredLocales, registerLocale } from 'i18n-iso-3166-2';
+import da from 'i18n-iso-3166-2/names/da';
+import nb from 'i18n-iso-3166-2/names/nb';
+
+test('nothing is available before a language is registered', () => {
+  assert.deepEqual(getRegisteredLocales(), []);
+  assert.equal(getName('US-CA', 'da'), undefined);
+  assert.deepEqual(getNames('da'), {});
+});
+
+test('a registered language answers, and only that language', () => {
+  registerLocale(da);
+  assert.deepEqual(getRegisteredLocales(), ['da']);
+  assert.equal(getName('US-CA', 'da'), 'Californien');
+  assert.equal(getName('US-CA', 'it'), undefined);
+});
+
+test('codes are matched without regard to case or padding', () => {
+  assert.equal(getName('us-ca', 'da'), 'Californien');
+  assert.equal(getName(' US-CA ', 'da'), 'Californien');
+});
+
+test('a region tag falls back to its language', () => {
+  assert.equal(getName('US-CA', 'da-DK'), 'Californien');
+  assert.equal(getName('US-CA', 'da_DK'), 'Californien');
+  assert.equal(getName('US-CA', 'DA'), 'Californien');
+});
+
+test('an unknown code or a code that is not a string gives undefined', () => {
+  assert.equal(getName('XX-99', 'da'), undefined);
+  assert.equal(getName('toString', 'da'), undefined);
+  assert.equal(getName(undefined, 'da'), undefined);
+});
+
+test('"no" is answered by Bokmal', () => {
+  registerLocale(nb);
+  assert.equal(getName('NO-03', 'no'), 'Oslo');
+});
+
+test('getNames returns a copy, for all codes or for one country', () => {
+  const all = getNames('da');
+  assert.ok(Object.keys(all).length > 5000);
+  all['US-CA'] = 'changed';
+  assert.equal(getName('US-CA', 'da'), 'Californien');
+
+  const danish = getNames('da', { country: 'dk' });
+  assert.equal(danish['DK-84'], 'Hovedstaden');
+  assert.ok(Object.keys(danish).every((code) => code.startsWith('DK-')));
+});
+
+test('registerLocale rejects anything that is not a names module', () => {
+  assert.throws(() => registerLocale({ 'US-CA': 'California' }), TypeError);
+  assert.throws(() => registerLocale(undefined), TypeError);
+});
+
+test('the entry point and the language files import nothing, so no language loads unless it is asked for', () => {
+  const files = ['src/index.js', ...fs.readdirSync(new URL('../names/', import.meta.url)).filter((file) => file.endsWith('.js')).map((file) => `names/${file}`)];
+  assert.ok(files.length >= 5);
+  for (const file of files) {
+    const source = fs.readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
+    assert.doesNotMatch(source, /^\s*import\s|\bimport\s*\(|\brequire\s*\(/m, file);
+  }
+});
+
+test('the entry point stays under 2 KB gzipped', () => {
+  const size = zlib.gzipSync(fs.readFileSync(new URL('../src/index.js', import.meta.url)), { level: 9 }).length;
+  assert.ok(size <= 2048, `${size} bytes`);
+});

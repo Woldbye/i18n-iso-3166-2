@@ -1,0 +1,17 @@
+{
+  "IT-AQ": {
+    "name": "L'Aquila",
+    "replaces": "Aquila",
+    "reason": "The article is part of the name. The label reads \"provincia dell'Aquila\"."
+  },
+  "IT-SP": {
+    "name": "La Spezia",
+    "replaces": "Spezia",
+    "reason": "The article is part of the name. The label reads \"provincia della Spezia\"."
+  },
+  "US-DC": {
+    "name": "Distretto di Columbia",
+    "replaces": "Columbia",
+    "reason": "The type word is part of the name."
+  }
+}

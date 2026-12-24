@@ -1,0 +1,17 @@
+{
+  "source": "Wikidata",
+  "licence": "CC0-1.0",
+  "endpoint": "https://query.wikidata.org/sparql",
+  "fetchedAt": "2026-12-24T00:53:57.487Z",
+  "statements": 5777,
+  "codes": 5627,
+  "wellFormedCodes": 5627,
+  "items": 5463,
+  "labels": {
+    "en": 5421,
+    "da": 4425,
+    "it": 5200,
+    "nb": 4681,
+    "mul": 912
+  }
+}
