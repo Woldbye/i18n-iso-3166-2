@@ -1,0 +1,44 @@
+{
+  "name": "i18n-iso-3166-2",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Localized display names for ISO 3166-2 subdivision codes",
+  "keywords": [
+    "iso-3166-2",
+    "subdivisions",
+    "states",
+    "provinces",
+    "regions",
+    "i18n",
+    "l10n"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Woldbye/i18n-iso-3166-2.git"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./names/*": {
+      "types": "./names/*.d.ts",
+      "default": "./names/*.js"
+    }
+  },
+  "files": [
+    "src",
+    "names"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test"
+  }
+}

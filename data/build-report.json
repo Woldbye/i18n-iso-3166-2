@@ -1,0 +1,248 @@
+{
+  "snapshot": {
+    "fetchedAt": "2026-12-24T00:53:57.487Z",
+    "statements": 5777
+  },
+  "codes": {
+    "named": 5615,
+    "current": 5223,
+    "withdrawn": 392,
+    "unnamed": [],
+    "skipped": [
+      {
+        "code": "GB-ATA",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "GB-BMG",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "GB-BNF",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "GB-CNW",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "GB-CRD",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "GB-CTL",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "GB-FFL",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "GB-FYN",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "GB-MTU",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "GB-WRC",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "PS-GZZ",
+        "reason": "deprecated only"
+      },
+      {
+        "code": "PS-WBK",
+        "reason": "deprecated only"
+      }
+    ],
+    "ambiguous": [],
+    "stalePins": []
+  },
+  "languages": {
+    "en": {
+      "sources": {
+        "en": 5573,
+        "mul": 41,
+        "it": 1
+      },
+      "shortened": 3206,
+      "keptLongToAvoidClash": 147,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "MT-45",
+          "MT-46"
+        ]
+      ],
+      "overrides": 1
+    },
+    "da": {
+      "sources": {
+        "da": 4552,
+        "en": 944,
+        "mul": 118,
+        "it": 1
+      },
+      "shortened": 2090,
+      "keptLongToAvoidClash": 85,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "NI-RI",
+          "NI-SJ"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ]
+      ],
+      "overrides": 1
+    },
+    "it": {
+      "sources": {
+        "it": 5361,
+        "en": 188,
+        "mul": 66
+      },
+      "shortened": 2784,
+      "keptLongToAvoidClash": 144,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "EE-205",
+          "EE-39"
+        ],
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "MT-45",
+          "MT-46"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ]
+      ],
+      "overrides": 3
+    },
+    "nb": {
+      "sources": {
+        "nb": 4821,
+        "en": 704,
+        "mul": 89,
+        "it": 1
+      },
+      "shortened": 1351,
+      "keptLongToAvoidClash": 48,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "AZ-SA",
+          "AZ-SAK"
+        ],
+        [
+          "AZ-YE",
+          "AZ-YEV"
+        ],
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "GN-B",
+          "GN-BK"
+        ],
+        [
+          "GN-D",
+          "GN-KD"
+        ],
+        [
+          "GN-F",
+          "GN-FA"
+        ],
+        [
+          "GN-K",
+          "GN-KA"
+        ],
+        [
+          "GN-L",
+          "GN-LA"
+        ],
+        [
+          "GN-M",
+          "GN-MM"
+        ],
+        [
+          "GN-N",
+          "GN-NZ"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "LA-VI",
+          "LA-VT"
+        ],
+        [
+          "MT-12",
+          "MT-18"
+        ]
+      ],
+      "overrides": 1
+    }
+  }
+}

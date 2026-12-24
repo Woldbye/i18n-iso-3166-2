@@ -1,0 +1,10 @@
+{
+  "PE-CAL": {
+    "item": "Q2071352",
+    "reason": "Two items hold this code. The region is the one ISO lists, and it has a label in every language built."
+  },
+  "TV-NIT": {
+    "item": "Q475219",
+    "reason": "Two items hold this code. The island is the subdivision, the other item is its council."
+  }
+}
