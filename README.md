@@ -2,7 +2,7 @@
 
 Localized display names for ISO 3166-2 subdivision codes: states, provinces, regions.
 
-> **Status: prototype.** Nothing is published to npm yet. The whole chain works for four languages (English, Danish, Italian, Norwegian Bokmål), and the names, the rules and the API can still change.
+> **Status: early release.** Version 0.1 covers four languages: English, Danish, Italian and Norwegian Bokmål. The names, the rules and the API can still change before 1.0.
 
 ## Why
 
@@ -12,7 +12,11 @@ The names here are generated from [Wikidata](https://www.wikidata.org/) and can 
 
 ## Usage
 
-Each language is its own file. Nothing loads a language you did not import.
+```sh
+npm install i18n-iso-3166-2
+```
+
+It needs Node 22.12 or later, or any bundler. Each language is its own file, and nothing loads a language you did not import.
 
 ```js
 import { registerLocale, getName } from 'i18n-iso-3166-2';
