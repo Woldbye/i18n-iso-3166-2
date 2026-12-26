@@ -187,4 +187,4 @@ getName(corrections[code] ?? code, 'da') ?? code;
 
 ## Licence
 
-The source data is CC0. The licence of this package's own data files has not been chosen yet.
+The source data is CC0, and so is everything built from it: the folders `data/` and `names/` are dedicated to the public domain under [CC0 1.0](LICENSE-DATA). The code that builds them is under the [MIT licence](LICENSE).

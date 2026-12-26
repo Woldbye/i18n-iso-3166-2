@@ -16,6 +16,7 @@
     "type": "git",
     "url": "git+https://github.com/Woldbye/i18n-iso-3166-2.git"
   },
+  "license": "MIT AND CC0-1.0",
   "type": "module",
   "sideEffects": false,
   "exports": {
@@ -30,7 +31,8 @@
   },
   "files": [
     "src",
-    "names"
+    "names",
+    "LICENSE-DATA"
   ],
   "engines": {
     "node": ">=22.12"
