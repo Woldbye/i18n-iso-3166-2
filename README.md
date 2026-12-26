@@ -113,4 +113,5 @@ Codes are read as ISO 3166-2. Codes that come from a GeoIP database differ from 
 
 ## Licence
 
-Not chosen yet. The licences for code and data will be in place before the first release. The names are built from Wikidata, which is published under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+- **Code** is under the [MIT licence](LICENSE): everything except the two folders below.
+- **Data** is dedicated to the public domain under [CC0 1.0](LICENSE-DATA): the folders `data/` and `names/`. The names are built from Wikidata, which is CC0 too, so the data stays as free as its source.
