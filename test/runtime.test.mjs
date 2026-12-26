@@ -4,6 +4,7 @@ import { test } from 'node:test';
 import zlib from 'node:zlib';
 import { getName, getNames, getRegisteredLocales, registerLocale } from 'i18n-iso-3166-2';
 import da from 'i18n-iso-3166-2/names/da';
+import en from 'i18n-iso-3166-2/names/en';
 import nb from 'i18n-iso-3166-2/names/nb';
 
 test('nothing is available before a language is registered', () => {
@@ -44,6 +45,7 @@ test('"no" is answered by Bokmal', () => {
 test('getNames returns a copy, for all codes or for one country', () => {
   const all = getNames('da');
   assert.ok(Object.keys(all).length > 5000);
+  assert.ok(Object.values(all).every((name) => typeof name === 'string'));
   all['US-CA'] = 'changed';
   assert.equal(getName('US-CA', 'da'), 'Californien');
 
@@ -57,9 +59,32 @@ test('registerLocale rejects anything that is not a names module', () => {
   assert.throws(() => registerLocale(undefined), TypeError);
 });
 
+test('one registration gives both styles, and short is the default', () => {
+  registerLocale(en);
+  assert.equal(getName('IR-23', 'en'), 'Tehran');
+  assert.equal(getName('IR-23', 'en', { style: 'short' }), 'Tehran');
+  assert.equal(getName('IR-23', 'en', { style: 'full' }), 'Tehran Province');
+  assert.deepEqual(getRegisteredLocales(), ['da', 'nb', 'en']);
+});
+
+test('the full style gives the short name where no longer form exists', () => {
+  assert.equal(getName('US-CA', 'en', { style: 'full' }), 'California');
+  assert.equal(getName('IR-23', 'da', { style: 'full' }), 'Teheran');
+  assert.equal(getName('XX-99', 'en', { style: 'full' }), undefined);
+});
+
+test('getNames in the full style has the same codes as the short style', () => {
+  const short = getNames('en', { country: 'IR' });
+  const full = getNames('en', { country: 'IR', style: 'full' });
+  assert.deepEqual(Object.keys(full), Object.keys(short));
+  assert.equal(short['IR-23'], 'Tehran');
+  assert.equal(full['IR-23'], 'Tehran Province');
+});
+
 test('the entry point and the language files import nothing, so no language loads unless it is asked for', () => {
-  const files = ['src/index.js', ...fs.readdirSync(new URL('../names/', import.meta.url)).filter((file) => file.endsWith('.js')).map((file) => `names/${file}`)];
-  assert.ok(files.length >= 5);
+  const names = fs.readdirSync(new URL('../names/', import.meta.url), { recursive: true });
+  const files = ['src/index.js', ...names.filter((file) => file.endsWith('.js')).map((file) => `names/${file}`)];
+  assert.equal(files.length, 5);
   for (const file of files) {
     const source = fs.readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
     assert.doesNotMatch(source, /^\s*import\s|\bimport\s*\(|\brequire\s*\(/m, file);

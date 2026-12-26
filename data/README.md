@@ -39,7 +39,7 @@ The hand-kept layer. Keep it small: fix Wikidata first where the fact there is w
 }
 ```
 
-`replaces` is the name the build produced when the override was written. When the build starts producing something else, the override is reported as stale and the tests fail, so nobody keeps an override for a problem that is gone.
+`name` sets the short name. An optional `full` sets the full name as well, for the case where the label itself is wrong. `replaces` is the name the build produced when the override was written. When the build starts producing something else, the override is reported as stale and the tests fail, so nobody keeps an override for a problem that is gone.
 
 ## `build-report.json`
 

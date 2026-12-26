@@ -85,7 +85,8 @@
           "MT-46"
         ]
       ],
-      "overrides": 1
+      "overrides": 1,
+      "fullNames": 3205
     },
     "da": {
       "sources": {
@@ -127,7 +128,8 @@
           "PE-LMA"
         ]
       ],
-      "overrides": 1
+      "overrides": 1,
+      "fullNames": 2089
     },
     "it": {
       "sources": {
@@ -156,7 +158,8 @@
           "MT-66"
         ]
       ],
-      "overrides": 3
+      "overrides": 3,
+      "fullNames": 2783
     },
     "nb": {
       "sources": {
@@ -242,7 +245,8 @@
           "MT-18"
         ]
       ],
-      "overrides": 1
+      "overrides": 1,
+      "fullNames": 1350
     }
   }
 }

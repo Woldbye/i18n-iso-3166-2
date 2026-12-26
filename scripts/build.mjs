@@ -7,11 +7,11 @@ const REPORT_URL = new URL('data/build-report.json', ROOT);
 const checkOnly = process.argv.includes('--check');
 const allowRemovals = process.argv.includes('--allow-removals');
 
-const { names, report } = buildNames(readSnapshot(), readOverrides());
+const { names, full, report } = buildNames(readSnapshot(), readOverrides());
 
 const files = new Map([[REPORT_URL, `${JSON.stringify(report, null, 2)}\n`]]);
 for (const language of LANGUAGES) {
-  files.set(namesModuleUrl(language), formatNamesModule(language, names[language]));
+  files.set(namesModuleUrl(language), formatNamesModule(language, names[language], full[language]));
   files.set(namesTypesUrl(language), NAMES_TYPES);
 }
 
@@ -40,7 +40,7 @@ if (checkOnly) {
   const summary = Object.fromEntries(
     LANGUAGES.map((language) => [
       language,
-      `${Object.keys(names[language]).length} names, ${report.languages[language].shortened} shortened, ` +
+      `${Object.keys(names[language]).length} names, ${report.languages[language].fullNames} with a full form, ` +
         `${report.languages[language].duplicates.length} duplicate groups`,
     ]),
   );
