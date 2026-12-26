@@ -111,10 +111,6 @@ Every language file names every code. Where a language has no name of its own fo
 
 Codes are read as ISO 3166-2. Codes that come from a GeoIP database differ from ISO in a few places, and [DATA.md](DATA.md#codes-from-a-geoip-database) says how to handle them.
 
-## What is next
-
-Open work is tracked in the [issues](https://github.com/Woldbye/i18n-iso-3166-2/issues): more languages, a scheduled update of the data and the first release on npm among them.
-
 ## Licence
 
 Not chosen yet. The licences for code and data will be in place before the first release. The names are built from Wikidata, which is published under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
