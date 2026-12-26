@@ -9,6 +9,10 @@ test('cleaning capitalises and drops a lowercase disambiguator', () => {
   assert.equal(cleanLabel('Sakha (Yakutia)'), 'Sakha (Yakutia)');
 });
 
+test('cleaning turns a typographic dash into a plain hyphen', () => {
+  assert.equal(cleanLabel('Castilla\u2013La Mancha'), 'Castilla-La Mancha');
+});
+
 test('one-character and wrong-script labels are not usable', () => {
   assert.equal(isUsable('v'), false);
   assert.equal(isUsable('連江縣'), false);
@@ -105,4 +109,21 @@ test('an override replaces the generated name, and goes stale when that name cha
   assert.deepEqual(built.report.languages.en.staleOverrides, []);
   assert.equal(built.names.da['GB-LND'], 'London');
   assert.equal(built.report.languages.da.staleOverrides.length, 1);
+});
+
+test('the full form is the label as it is, kept only where it differs from the short name', () => {
+  const { full } = buildNames(snapshot, { items: {}, names: {} });
+  assert.equal(full.en['SE-H'], 'Kalmar County');
+  assert.equal(full.en['TW-LIE'], 'Lienchiang County');
+  assert.equal('UA-30' in full.en, false);
+  assert.equal('UA-32' in full.en, false);
+  assert.equal(full.it['UA-32'], undefined);
+});
+
+test('an override can set the full form too', () => {
+  const override = { 'SE-H': { name: 'Kalmar', full: 'Kalmar län', replaces: 'Kalmar', reason: 'test' } };
+  const { names, full } = buildNames(snapshot, { items: {}, names: { en: override } });
+  assert.equal(names.en['SE-H'], 'Kalmar');
+  assert.equal(full.en['SE-H'], 'Kalmar län');
+  assert.equal(full.en['SE-08'], 'Kalmar County');
 });

@@ -13,9 +13,13 @@ export function fold(text) {
     .toLowerCase();
 }
 
-/* Language-neutral cleaning: whitespace, a lowercase disambiguator in brackets, the first letter. */
+/* Language-neutral cleaning: whitespace, typographic dashes to a plain hyphen, a lowercase
+   disambiguator in brackets, the first letter. */
 export function cleanLabel(label) {
-  const tidy = label.replace(/\s+/g, ' ').trim();
+  const tidy = label
+    .replace(/[\u2010-\u2015]/g, '-')
+    .replace(/\s+/g, ' ')
+    .trim();
   return capitalise(tidy.replace(/\s*\(\p{Ll}[\p{Ll}\s-]*\)$/u, '') || tidy);
 }
 

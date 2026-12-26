@@ -43,14 +43,19 @@ function shortenCountry(codes, picked) {
   return { names, collisions };
 }
 
-function applyOverrides(names, overrides, report) {
+function applyOverrides(names, fullNames, overrides, report) {
   for (const [code, override] of Object.entries(overrides)) {
     const generated = names.get(code);
     if (generated === undefined) report.staleOverrides.push({ code, why: 'code not built' });
     else if (override.replaces !== generated) report.staleOverrides.push({ code, why: `generated name is now "${generated}"` });
-    else names.set(code, override.name);
+    else {
+      names.set(code, override.name);
+      if (override.full) fullNames.set(code, override.full);
+    }
   }
 }
+
+const sorted = (map) => Object.fromEntries([...map].sort((a, b) => (a[0] < b[0] ? -1 : 1)));
 
 function duplicateGroups(names, holders) {
   const groups = [];
@@ -69,8 +74,9 @@ function duplicateGroups(names, holders) {
   return groups;
 }
 
-/* Turns the snapshot and the overrides into display names. Pure: the same inputs always give the
-   same output, and nothing is read from the network or the clock. */
+/* Turns the snapshot and the overrides into display names: a short name for every code, and the full
+   name where the label says more than the short one. Pure: the same inputs always give the same
+   output, and nothing is read from the network or the clock. */
 export function buildNames(snapshot, overrides) {
   const { holders, report: resolution } = resolveHolders(snapshot.statements, overrides.items);
   const named = [...holders.keys()].filter((code) =>
@@ -80,6 +86,7 @@ export function buildNames(snapshot, overrides) {
   const unnamed = [...holders.keys()].filter((code) => !namedSet.has(code));
 
   const names = {};
+  const full = {};
   const languages = {};
   for (const language of LANGUAGES) {
     const picked = new Map(named.map((code) => [code, pickLabel(snapshot.labels, holders.get(code).item, language)]));
@@ -95,16 +102,21 @@ export function buildNames(snapshot, overrides) {
         built.set(code, name);
       }
     }
-    applyOverrides(built, overrides.names[language] ?? {}, report);
+    const fullNames = new Map(named.map((code) => [code, picked.get(code).label]));
+    applyOverrides(built, fullNames, overrides.names[language] ?? {}, report);
+    for (const code of named) if (fullNames.get(code) === built.get(code)) fullNames.delete(code);
     report.overrides = Object.keys(overrides.names[language] ?? {}).length - report.staleOverrides.length;
     report.duplicates = duplicateGroups(built, holders);
+    report.fullNames = fullNames.size;
 
-    names[language] = Object.fromEntries([...built].sort((a, b) => (a[0] < b[0] ? -1 : 1)));
+    names[language] = sorted(built);
+    full[language] = sorted(fullNames);
     languages[language] = report;
   }
 
   return {
     names,
+    full,
     report: {
       snapshot: { fetchedAt: snapshot.meta.fetchedAt, statements: snapshot.statements.length },
       codes: {
