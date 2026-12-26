@@ -160,6 +160,23 @@ Today the update is run by hand: `npm run fetch`, `npm run build`, `npm test`, t
 
 The fetch sends one query at a time with a pause between them, names this repository in its `User-Agent`, accepts a response only once it parses, and stops at the second failure of a query instead of retrying.
 
+## Codes from a GeoIP database
+
+This package follows ISO 3166-2. A GeoIP database tags its results with codes that look like ISO 3166-2 but come from the vendor's own list, and the two differ in three ways:
+
+- **Codes ISO never defined.** Some databases subdivide territories that have no ISO subdivisions. `getName` gives `undefined` for these.
+- **Codes ISO has withdrawn.** These still resolve, because a withdrawn code keeps the name of its last holder.
+- **A code used for a different place.** `getName` gives the name ISO attaches to the code. That is then the wrong place, and nothing signals it.
+
+No mapping for any database ships with this package, and the differences vary by vendor and by release. If your codes come from a GeoIP database, map the ones that differ before you call `getName`:
+
+```js
+// Your database's code on the left, the ISO code of the same place on the right.
+const corrections = { 'XX-01': 'XX-02' };
+
+getName(corrections[code] ?? code, 'da') ?? code;
+```
+
 ## Known limits
 
 - **Duplicate names inside a country.** A region and its province sometimes share a label: 3 groups in English, 4 in Italian, 7 in Danish, 18 in Norwegian.

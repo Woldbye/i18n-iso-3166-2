@@ -109,12 +109,13 @@ Codes are matched without regard to case. A region tag such as `da-DK` falls bac
 
 Every language file names every code. Where a language has no name of its own for a place, the English one is used. The details are in [DATA.md](DATA.md).
 
+Codes are read as ISO 3166-2. Codes that come from a GeoIP database differ from ISO in a few places, and [DATA.md](DATA.md#codes-from-a-geoip-database) says how to handle them.
+
 ## Not done yet
 
 - More languages. Wikidata has labels for at least 80% of first-level codes in 39 languages.
 - A scheduled run that regenerates the data and opens a pull request.
 - Telling the caller that a code is withdrawn, and what replaced it.
-- The code dialects of GeoIP databases, which differ from ISO in places.
 - A release on npm.
 
 ## Licence
