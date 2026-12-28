@@ -1,7 +1,6 @@
 {
   "name": "i18n-iso-3166-2",
-  "version": "0.0.0",
-  "private": true,
+  "version": "0.1.0",
   "description": "Localized display names for ISO 3166-2 subdivision codes",
   "keywords": [
     "iso-3166-2",
@@ -19,6 +18,8 @@
   "license": "MIT AND CC0-1.0",
   "type": "module",
   "sideEffects": false,
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
   "exports": {
     ".": {
       "types": "./src/index.d.ts",

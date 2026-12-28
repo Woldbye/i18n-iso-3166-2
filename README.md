@@ -2,8 +2,6 @@
 
 Localized display names for ISO 3166-2 subdivision codes: states, provinces, regions.
 
-> **Status: prototype.** Nothing is published to npm yet. The whole chain works for four languages (English, Danish, Italian, Norwegian Bokmål), and the names, the rules and the API can still change.
-
 ## Why
 
 A subdivision code is not a permanent identifier. Iran renumbered almost all of its provinces in November 2020: `IR-23` was Hormozgan and is now Tehran. A table that is not regenerated keeps naming the old place, and four of five packages checked in December 2026 still do.
@@ -12,7 +10,11 @@ The names here are generated from [Wikidata](https://www.wikidata.org/) and can 
 
 ## Usage
 
-Each language is its own file. Nothing loads a language you did not import.
+```sh
+npm install i18n-iso-3166-2
+```
+
+It needs Node 22.12 or later, or any bundler. Each language is its own file, and nothing loads a language you did not import.
 
 ```js
 import { registerLocale, getName } from 'i18n-iso-3166-2';
@@ -99,6 +101,19 @@ Codes are matched without regard to case. A region tag such as `da-DK` falls bac
 | One language | 55 to 61 KB gzipped: 5,615 codes, short and full names |
 | Module format | ES modules, with TypeScript types |
 | Network calls at runtime | none |
+
+## Supported languages
+
+Every language file names all 5,615 codes. Where Wikidata has no label in the language, the name falls back to its language-neutral label, then to the English one: in Danish, `ES-IB` is "Balearic Islands".
+
+| Language | Import | Names in the language itself |
+|---|---|---:|
+| English | `i18n-iso-3166-2/names/en` | 99% |
+| Italian | `i18n-iso-3166-2/names/it` | 95% |
+| Norwegian Bokmål | `i18n-iso-3166-2/names/nb` | 86% |
+| Danish | `i18n-iso-3166-2/names/da` | 81% |
+
+[DATA.md](DATA.md#which-name-a-place-gets) has the counts and the fallback order.
 
 ## What a code resolves to
 
