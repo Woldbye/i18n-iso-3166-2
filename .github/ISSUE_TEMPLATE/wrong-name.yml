@@ -1,0 +1,66 @@
+name: Wrong name
+description: A code gets the wrong name in one of the languages.
+title: 'Wrong name: '
+labels: ['wrong name']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every name is generated from Wikidata. If the label on Wikidata is wrong and you can fix it there, do that first: the next data update brings the fix here, and no issue is needed. [DATA.md](https://github.com/Woldbye/i18n-iso-3166-2/blob/main/DATA.md#fixing-a-wrong-name) has the details.
+  - type: input
+    id: code
+    attributes:
+      label: Code
+      description: The ISO 3166-2 code.
+      placeholder: IT-SP
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: The language the name is wrong in, such as en, da, it or nb. Several are fine.
+      placeholder: it
+    validations:
+      required: true
+  - type: input
+    id: given
+    attributes:
+      label: The name the package gives
+      placeholder: Spezia
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: The name it should give
+      placeholder: La Spezia
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Where the right name can be checked, such as an official site, a law or a reference work.
+    validations:
+      required: true
+  - type: dropdown
+    id: wikidata
+    attributes:
+      label: Is the label on Wikidata wrong too?
+      options:
+        - 'Yes'
+        - No, Wikidata has the right name
+        - I do not know
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: Wikidata item
+      description: A link to the place on Wikidata, if you know it.
+      placeholder: https://www.wikidata.org/wiki/Q16188
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else

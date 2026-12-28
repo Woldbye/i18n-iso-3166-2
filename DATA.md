@@ -140,6 +140,8 @@ The hand-kept layer, in `data/overrides/`. It is meant to stay small.
 1. **The label on Wikidata is wrong.** Fix it there. Every language and every other user of Wikidata gets the fix, and the next snapshot picks it up.
 2. **Wikidata is right and the rule gets it wrong.** Add an override with a reason, run `npm run build` and `npm test`, and open a pull request. If many names fail the same way, change the rule in `scripts/lib/naming.mjs` instead.
 
+If you cannot fix it yourself, or cannot tell which of the two it is, [report the wrong name](https://github.com/Woldbye/i18n-iso-3166-2/issues/new?template=wrong-name.yml).
+
 ## Checks
 
 `npm test` fails when:
