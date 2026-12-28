@@ -104,7 +104,7 @@ Codes are matched without regard to case. A region tag such as `da-DK` falls bac
 
 ## Supported languages
 
-Every language file names all 5,615 codes. Where Wikidata has no label in the language, the name falls back to its language-neutral label, then to the English one: in Danish, `ES-IB` is "Balearic Islands".
+Every language file names all 5,615 codes. Where Wikidata has no label in the language, the name falls back to its language-neutral label, then to the English one. `ES-IB` has no Danish label, for example, so the Danish file gives it the English name "Balearic Islands".
 
 | Language | Import | Names in the language itself |
 |---|---|---:|
