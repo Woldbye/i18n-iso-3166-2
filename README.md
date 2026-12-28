@@ -102,6 +102,19 @@ Codes are matched without regard to case. A region tag such as `da-DK` falls bac
 | Module format | ES modules, with TypeScript types |
 | Network calls at runtime | none |
 
+## Supported languages
+
+Every language file names all 5,615 codes. Where Wikidata has no label in the language, the name falls back to its language-neutral label, then to the English one.
+
+| Language | Import | Names in the language itself |
+|---|---|---:|
+| English | `i18n-iso-3166-2/names/en` | 99% |
+| Italian | `i18n-iso-3166-2/names/it` | 95% |
+| Norwegian Bokmål | `i18n-iso-3166-2/names/nb` | 86% |
+| Danish | `i18n-iso-3166-2/names/da` | 81% |
+
+[DATA.md](DATA.md#which-name-a-place-gets) has the counts and the fallback order.
+
 ## What a code resolves to
 
 - **A current code** gives the place that holds it today. `IR-23` is Tehran.
