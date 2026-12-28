@@ -2,8 +2,6 @@
 
 Localized display names for ISO 3166-2 subdivision codes: states, provinces, regions.
 
-> **Status: early release.** Version 0.1 covers four languages: English, Danish, Italian and Norwegian Bokmål. The names, the rules and the API can still change before 1.0.
-
 ## Why
 
 A subdivision code is not a permanent identifier. Iran renumbered almost all of its provinces in November 2020: `IR-23` was Hormozgan and is now Tehran. A table that is not regenerated keeps naming the old place, and four of five packages checked in December 2026 still do.
