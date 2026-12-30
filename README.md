@@ -17,22 +17,23 @@ npm install i18n-iso-3166-2
 It needs Node 22.12 or later, or any bundler. Each language is its own file, and nothing loads a language you did not import.
 
 ```js
-import { registerLocale, getName } from 'i18n-iso-3166-2';
+import { registerLocales, getName } from 'i18n-iso-3166-2';
 import da from 'i18n-iso-3166-2/names/da';
 import en from 'i18n-iso-3166-2/names/en';
 
-registerLocale(da);
-registerLocale(en);
+registerLocales([da, en]);
 
 getName('IR-23', 'da'); // 'Teheran'
 getName('US-CA', 'en'); // 'California'
 getName('US-CA', 'da-DK'); // 'Californien', a region tag falls back to its language
-getName('XX-99', 'da'); // undefined, so you choose the fallback
+getName('XX-99', 'da'); // undefined, so you decide what to show
 ```
 
 ### Load a language on demand
 
 ```js
+import { registerLocale } from 'i18n-iso-3166-2';
+
 const loaders = {
   da: () => import('i18n-iso-3166-2/names/da'),
   en: () => import('i18n-iso-3166-2/names/en'),
@@ -86,18 +87,25 @@ en.names['IR-23']; // ['Tehran', 'Tehran Province']
 
 | Function | What it does |
 |---|---|
-| `registerLocale(data)` | Makes a language available. Pass the default export of `names/<language>` |
+| `registerLocales(list, options?)` | Makes languages available. Pass the default exports of `names/<language>`. `options.fallback` names the languages a name is taken from when a language has none |
+| `registerLocale(data, options?)` | The same for one language |
 | `getName(code, locale, options?)` | The name of a code, or `undefined`. `options.style` is `'short'` (default) or `'full'` |
 | `getNames(locale, options?)` | Every name as `{ code: name }`. `options.country` limits it to one country, `options.style` works as above |
 | `getRegisteredLocales()` | The languages registered so far |
 
 Codes are matched without regard to case. A region tag such as `da-DK` falls back to its language, and `no` is answered by Norwegian Bokmål.
 
+A fallback is a language, a list tried in order, or a list per language with `default` for the rest. There is none unless you set one, and a fallback language has to be registered too:
+
+```js
+registerLocales([en, da, nb], { fallback: { nb: ['da', 'en'], default: 'en' } });
+```
+
 ### What it costs
 
 | | |
 |---|---|
-| Entry point | 0.8 KB gzipped, no dependencies |
+| Entry point | 1.4 KB gzipped, no dependencies |
 | One language | 55 to 61 KB gzipped: 5,615 codes, short and full names |
 | Module format | ES modules, with TypeScript types |
 | Network calls at runtime | none |
