@@ -19,8 +19,20 @@ export interface GetNamesOptions extends GetNameOptions {
   country?: string;
 }
 
-/* Makes one language available. Pass the default export of `i18n-iso-3166-2/names/<language>`. */
-export function registerLocale(data: LocaleData): void;
+/* The languages a name is taken from when a language has none: a language tag, a list tried in
+   order, or a map from language to either, with `default` for the rest. */
+export type Fallback = string | readonly string[] | { readonly [language: string]: string | readonly string[] };
+
+export interface RegisterOptions {
+  /* Defaults to none. A fallback language answers only once it is registered too. */
+  fallback?: Fallback;
+}
+
+/* Makes several languages available. Pass the default exports of `i18n-iso-3166-2/names/<language>`. */
+export function registerLocales(list: readonly LocaleData[], options?: RegisterOptions): void;
+
+/* Makes one language available, with the same options as registerLocales. */
+export function registerLocale(data: LocaleData, options?: RegisterOptions): void;
 
 /* Returns the display name of a subdivision code in a registered language, or undefined. */
 export function getName(code: string, locale: string, options?: GetNameOptions): string | undefined;
