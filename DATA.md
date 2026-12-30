@@ -2,7 +2,7 @@
 
 Every name in this package is generated. This file says where the names come from, which rules turn the source into a display name, how a wrong name gets fixed, and how the data is kept current.
 
-The figures below describe the snapshot of 2026-12-24. [`data/build-report.json`](data/build-report.json) always has the current ones.
+The figures below describe the snapshot of 2026-12-30. [`data/build-report.json`](data/build-report.json) always has the current ones.
 
 | | |
 |---|---|
@@ -18,7 +18,7 @@ Wikidata is the only source. Nothing from Unicode CLDR, Debian iso-codes, GeoNam
 Two things are read from it:
 
 - **Which place holds which code.** Every statement of the ISO 3166-2 code property ([P300](https://www.wikidata.org/wiki/Property:P300)), with its rank and its start and end dates, and the date the place was dissolved where there is one. The end date is what makes a reused code solvable: the statement that gave `IR-23` to Hormozgan has ended, the one that gives it to Tehran has not.
-- **What the place is called.** The label of each of those places in every language built, and Wikidata's language-neutral default label (`mul`).
+- **What the place is called.** The label of each of those places in every language Wikidata has one in: 377,800 labels in 490 languages, counting the language-neutral default label (`mul`). Only four languages are built so far, and the snapshot keeps the rest for the ones to come.
 
 ### Why not the usual sources
 
@@ -54,7 +54,7 @@ The build reads no network and no clock, so the same snapshot and overrides alwa
 | File | Holds |
 |---|---|
 | `data/snapshot/statements.json` | One line per code statement: the code, the Wikidata item, the rank, and the dates |
-| `data/snapshot/labels/<language>.json` | The label of each item in one language. `mul` is the default label |
+| `data/snapshot/labels/<language>.json` | The label of each item in one language, one file per language. `mul` is the default label |
 | `data/snapshot/meta.json` | When and from where the snapshot was fetched, and its row counts |
 | `data/overrides/` | The hand-kept corrections, described below |
 | `data/build-report.json` | Counts and lists for review, rewritten by every build |
@@ -78,9 +78,9 @@ Every language file names every code. For each code the build takes the first us
 | Language | From its own labels | From the default label | From English |
 |---|---:|---:|---:|
 | English | 5,573 | 41 | |
-| Italian | 5,361 | 66 | 188 |
+| Italian | 5,362 | 65 | 188 |
 | Norwegian Bokmål | 4,821 | 89 | 704 |
-| Danish | 4,552 | 118 | 944 |
+| Danish | 4,555 | 117 | 942 |
 
 The label is then cleaned: whitespace is collapsed, a typographic dash becomes a plain hyphen, a lowercase disambiguator in brackets is dropped ("Kinshasa (commune)"), and the first letter is capitalised.
 
@@ -97,10 +97,10 @@ Many Danish and Norwegian labels are English text, so those two languages apply 
 
 | Language | Names with a type word dropped | Kept long to avoid a clash | Codes with a full name that differs |
 |---|---:|---:|---:|
-| English | 3,206 | 147 | 3,205 |
+| English | 3,207 | 148 | 3,206 |
 | Italian | 2,784 | 144 | 2,783 |
-| Danish | 2,090 | 85 | 2,089 |
-| Norwegian Bokmål | 1,351 | 48 | 1,350 |
+| Danish | 2,088 | 85 | 2,087 |
+| Norwegian Bokmål | 1,350 | 48 | 1,349 |
 
 Only English has an independent list to measure against. Of the 5,314 codes that Unicode CLDR also names in English, 32% of the labels equal CLDR's name as they are, and 85% do after shortening.
 
@@ -183,7 +183,7 @@ getName(corrections[code] ?? code, 'da') ?? code;
 
 - **Duplicate names inside a country.** A region and its province sometimes share a label: 3 groups in English, 4 in Italian, 7 in Danish, 18 in Norwegian.
 - **A label in the wrong language.** Danish `PL-14` is "Województwo mazowieckie", a Polish label in Wikidata's Danish slot. The script check cannot see it.
-- **English behind Danish and Norwegian.** 944 Danish and 704 Norwegian names fall back to the English label.
+- **English behind Danish and Norwegian.** 942 Danish and 704 Norwegian names fall back to the English label.
 - **The code list is Wikidata's.** It is not yet cross-checked against ISO's own list, and holds some codes ISO does not list.
 - **Shortening rules exist for four languages.** A new language needs its own, or ships its labels as they are.
 

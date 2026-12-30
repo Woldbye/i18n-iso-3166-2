@@ -2,7 +2,7 @@ import { ENDPOINT, USER_AGENT } from './config.mjs';
 
 const PAUSE_MS = 2000;
 const RETRY_AFTER_MS = 15000;
-const TIMEOUT_MS = 45000;
+const TIMEOUT_MS = 90000;
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -40,5 +40,8 @@ export function valueOf(row, key) {
   if (!binding) return undefined;
   return binding.type === 'bnode' ? 'unknown' : binding.value;
 }
+
+/* Reads the language tag of a label in a result row. */
+export const languageOf = (row, key) => row[key]?.['xml:lang'];
 
 export const itemId = (uri) => uri.slice(uri.lastIndexOf('/') + 1);

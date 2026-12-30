@@ -4416,7 +4416,7 @@ export default {
     "RW-01": "Kigali",
     "RW-02": "Østprovinsen",
     "RW-03": "Nord provins",
-    "RW-04": ["Vestlig", "Vestlig provins"],
+    "RW-04": "Vestprovinsen",
     "RW-05": "Sør provins",
     "SA-01": "Ar Riyad",
     "SA-02": ["Mekka", "Mekka-regionen"],
