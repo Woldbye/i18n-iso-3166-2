@@ -9,7 +9,7 @@ The figures below describe the snapshot of 2026-12-30. [`data/build-report.json`
 | Source | [Wikidata](https://www.wikidata.org/), published under [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Codes named | 5,615: 5,223 current and 392 withdrawn |
 | Languages | English, Danish, Italian, Norwegian Bokmål |
-| Hand-kept corrections | 2 item pins and 6 name overrides |
+| Hand-kept corrections | 2 item pins and 5 name overrides |
 
 ## Source
 
@@ -18,7 +18,7 @@ Wikidata is the only source. Nothing from Unicode CLDR, Debian iso-codes, GeoNam
 Two things are read from it:
 
 - **Which place holds which code.** Every statement of the ISO 3166-2 code property ([P300](https://www.wikidata.org/wiki/Property:P300)), with its rank and its start and end dates, and the date the place was dissolved where there is one. The end date is what makes a reused code solvable: the statement that gave `IR-23` to Hormozgan has ended, the one that gives it to Tehran has not.
-- **What the place is called.** The label of each of those places in every language Wikidata has one in: 377,800 labels in 490 languages, counting the language-neutral default label (`mul`). Only four languages are built so far, and the snapshot keeps the rest for the ones to come.
+- **What the place is called.** The label of each of those places in every language Wikidata has one in: 377,800 labels in 490 languages, counting the language-neutral default label (`mul`). Only four languages are built so far. The others are what the short names are worked out from, and the snapshot keeps them for the languages to come.
 
 ### Why not the usual sources
 
@@ -88,21 +88,29 @@ The label is then cleaned: whitespace is collapsed, a typographic dash becomes a
 
 The cleaned label is the **full name**: "Tehran Province". It is the name as labelled, not an official name, and languages differ in how often their label carries a type word.
 
-The **short name** drops the type word: "Tehran". The rules are per language and live in [`scripts/lib/naming.mjs`](scripts/lib/naming.mjs). The type word stays when:
+The **short name** drops the type word: "Tehran". No list of type words is kept. The build works out what to drop from what other languages call the same place, using the labels of all 490 languages in the snapshot. The code is [`scripts/lib/short-names.mjs`](scripts/lib/short-names.mjs).
 
-- what is left would be a direction, an adjective or a number: "Northern Province", "Flemish Region", "Canton 10";
+1. **Learning.** Leading or trailing words are dropped when at least two other languages use the rest as the whole name, and the same word is dropped that way on at least three places of the country. English "Tehran Province" becomes "Tehran": six other languages call the place exactly "Tehran", and "Province" goes the same way on Iran's other provinces.
+2. **Carrying over.** Once the exact wording has been dropped on three places of a country, one other language is enough for the country's other places.
+
+A short name is therefore always a name that another language uses for the place as it is. That keeps grammar out of it. The Danish label of `SE-01` is "Stockholms län", and it stays, because no language calls the county "Stockholms".
+
+Names are compared without regard to case, accents and hyphens. The variants of one language count as that language (`en-gb` and `en-ca` as English), so they neither count twice nor speak for their own language. A label borrowed from another language is shortened the way that language is.
+
+The type word stays when:
+
+- other languages keep it too: Ukraine's oblasts are "Oblast Lwiw" in German and "oblast de Lviv" in French, so English keeps "Lviv Oblast";
+- only this language uses the name: Italian "Governatorato di Alessandria" stays, because no other language calls Alexandria "Alessandria";
 - dropping it would give two different places in one country the same name: "Kyiv" and "Kyiv Oblast".
-
-Many Danish and Norwegian labels are English text, so those two languages apply the English rules after their own.
 
 | Language | Names with a type word dropped | Kept long to avoid a clash | Codes with a full name that differs |
 |---|---:|---:|---:|
-| English | 3,207 | 148 | 3,206 |
-| Italian | 2,784 | 144 | 2,783 |
-| Danish | 2,088 | 85 | 2,087 |
-| Norwegian Bokmål | 1,350 | 48 | 1,349 |
+| English | 3,254 | 161 | 3,253 |
+| Italian | 2,543 | 118 | 2,545 |
+| Danish | 2,159 | 97 | 2,158 |
+| Norwegian Bokmål | 1,327 | 81 | 1,326 |
 
-Only English has an independent list to measure against. Of the 5,314 codes that Unicode CLDR also names in English, 32% of the labels equal CLDR's name as they are, and 85% do after shortening.
+Only English has an independent list to measure against. Of the 5,310 codes that Unicode CLDR also names in English, 32% of the labels equal CLDR's name as they are, and 86% do after shortening.
 
 ## Overrides
 
@@ -125,20 +133,20 @@ The hand-kept layer, in `data/overrides/`. It is meant to stay small.
 {
   "IT-SP": {
     "name": "La Spezia",
-    "replaces": "Spezia",
-    "reason": "The article is part of the name. The label reads \"provincia della Spezia\"."
+    "replaces": "Provincia della Spezia",
+    "reason": "The label reads \"provincia della Spezia\". Dropping words cannot give the short name, because its article is folded into \"della\"."
   }
 }
 ```
 
 - `name` sets the short name. An optional `full` sets the full name as well, for when the label itself is wrong.
 - `replaces` is the name the build produced when the override was written. When the build starts producing something else, the override is reported as stale and the tests fail, so nobody keeps an override for a problem that is gone.
-- `reason` says why a rule could not do it.
+- `reason` says why the build could not do it.
 
 ## Fixing a wrong name
 
 1. **The label on Wikidata is wrong.** Fix it there. Every language and every other user of Wikidata gets the fix, and the next snapshot picks it up.
-2. **Wikidata is right and the rule gets it wrong.** Add an override with a reason, run `npm run build` and `npm test`, and open a pull request. If many names fail the same way, change the rule in `scripts/lib/naming.mjs` instead.
+2. **Wikidata is right and the build gets it wrong.** Add an override with a reason, run `npm run build` and `npm test`, and open a pull request. If many names fail the same way, change the rule in `scripts/lib/short-names.mjs` instead.
 
 If you cannot fix it yourself, or cannot tell which of the two it is, [report the wrong name](https://github.com/Woldbye/i18n-iso-3166-2/issues/new?template=wrong-name.yml).
 
@@ -181,11 +189,12 @@ getName(corrections[code] ?? code, 'da') ?? code;
 
 ## Known limits
 
-- **Duplicate names inside a country.** A region and its province sometimes share a label: 3 groups in English, 4 in Italian, 7 in Danish, 18 in Norwegian.
+- **Duplicate names inside a country.** A region and its province sometimes share a label: 3 groups in English, 4 in Italian, 6 in Danish, 18 in Norwegian.
 - **A label in the wrong language.** Danish `PL-14` is "Województwo mazowieckie", a Polish label in Wikidata's Danish slot. The script check cannot see it.
 - **English behind Danish and Norwegian.** 942 Danish and 704 Norwegian names fall back to the English label.
 - **The code list is Wikidata's.** It is not yet cross-checked against ISO's own list, and holds some codes ISO does not list.
-- **Shortening rules exist for four languages.** A new language needs its own, or ships its labels as they are.
+- **A type word stays where the data cannot show it is one.** That is the case for Ukraine's 24 oblasts in all four languages, and for names that only one language uses, which costs Italian the most.
+- **A short name depends on other languages.** When their labels change on Wikidata, a name here can gain or lose its type word. It shows as a changed name in the next update.
 
 ## Licence
 

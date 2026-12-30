@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { buildNames } from '../scripts/lib/build-names.mjs';
-import { cleanLabel, isUsable, shorten } from '../scripts/lib/naming.mjs';
+import { cleanLabel, isUsable } from '../scripts/lib/naming.mjs';
 
 test('cleaning capitalises and drops a lowercase disambiguator', () => {
   assert.equal(cleanLabel('provincia di  Teheran '), 'Provincia di Teheran');
@@ -20,71 +20,54 @@ test('one-character and wrong-script labels are not usable', () => {
   assert.equal(isUsable('Ig'), true);
 });
 
-const cases = {
-  en: [
-    ['Tehran Province', 'Tehran'],
-    ['Canton of Zurich', 'Zurich'],
-    ['County Cork', 'Cork'],
-    ['Southwest Ethiopia Regional State', 'Southwest Ethiopia'],
-    ['District of Columbia', 'District of Columbia'],
-    ['Flemish Region', 'Flemish Region'],
-    ['Masovian Voivodeship', 'Masovian Voivodeship'],
-    ['Northern Province', 'Northern Province'],
-    ['Free State', 'Free State'],
-    ['Canton 10', 'Canton 10'],
-  ],
-  it: [
-    ['Provincia di Teheran', 'Teheran'],
-    ["Repubblica Autonoma d'Abcasia", 'Abcasia'],
-    ['Canton Ticino', 'Ticino'],
-    ['Regione Fiamminga', 'Regione Fiamminga'],
-    ['Regione del Nord', 'Regione del Nord'],
-  ],
-  da: [
-    ['Region Hovedstaden', 'Hovedstaden'],
-    ['Tambov oblast', 'Tambov'],
-    ['Dibër District', 'Dibër'],
-    ['Kalmar län', 'Kalmar län'],
-    ['North-East District', 'North-East District'],
-  ],
-  nb: [
-    ['Aomori prefektur', 'Aomori'],
-    ['Emiratet Dubai', 'Dubai'],
-  ],
-  mul: [['Tehran Province', 'Tehran Province']],
-};
-
-for (const [language, pairs] of Object.entries(cases)) {
-  test(`type words in ${language}`, () => {
-    for (const [label, expected] of pairs) assert.equal(shorten(label, language), expected, label);
-  });
-}
-
+const PLAIN = { Q2: 'Kyiv', Q7: 'Lviv', Q8: 'Odesa', Q3: 'Kalmar', Q9: 'Uppsala', Q10: 'Skåne' };
 const snapshot = {
   meta: { fetchedAt: '2026-01-01T00:00:00.000Z' },
   statements: [
     { code: 'UA-30', item: 'Q1', rank: 'normal' },
     { code: 'UA-32', item: 'Q2', rank: 'normal' },
+    { code: 'UA-46', item: 'Q7', rank: 'normal' },
+    { code: 'UA-51', item: 'Q8', rank: 'normal' },
     { code: 'SE-H', item: 'Q3', rank: 'normal' },
     { code: 'SE-08', item: 'Q3', rank: 'normal' },
+    { code: 'SE-C', item: 'Q9', rank: 'normal' },
+    { code: 'SE-M', item: 'Q10', rank: 'normal' },
     { code: 'TW-LIE', item: 'Q4', rank: 'normal' },
-    { code: 'GB-LND', item: 'Q5', rank: 'normal' },
     { code: 'ZZ-01', item: 'Q6', rank: 'normal' },
   ],
   labels: {
-    en: { Q1: 'Kyiv', Q2: 'Kyiv Oblast', Q3: 'Kalmar County', Q4: 'Lienchiang County', Q5: 'City of London' },
-    da: { Q1: 'Kyiv', Q4: '連江縣', Q5: 'City of London' },
+    en: {
+      Q1: 'Kyiv',
+      Q2: 'Kyiv Oblast',
+      Q7: 'Lviv Oblast',
+      Q8: 'Odesa Oblast',
+      Q3: 'Kalmar County',
+      Q9: 'Uppsala County',
+      Q10: 'Skåne County',
+      Q4: 'Lienchiang County',
+    },
+    da: { Q1: 'Kyiv', Q4: '連江縣' },
     it: { Q1: 'Kiev', Q2: "oblast' di Kiev" },
     nb: {},
     mul: { Q4: 'Lienchiang' },
+    de: PLAIN,
+    sv: PLAIN,
   },
 };
 
-test('a short form that would merge two different names keeps its type word', () => {
+test('a name is shortened when other languages in the snapshot use the short form', () => {
   const { names } = buildNames(snapshot, { items: {}, names: {} });
+  assert.equal(names.en['UA-46'], 'Lviv');
+  assert.equal(names.en['SE-M'], 'Skåne');
+  assert.equal(names.en['TW-LIE'], 'Lienchiang County');
+  assert.equal(names.it['UA-32'], "Oblast' di Kiev");
+});
+
+test('a short form that would merge two different names keeps its type word', () => {
+  const { names, report } = buildNames(snapshot, { items: {}, names: {} });
   assert.equal(names.en['UA-30'], 'Kyiv');
   assert.equal(names.en['UA-32'], 'Kyiv Oblast');
-  assert.equal(names.it['UA-32'], "Oblast' di Kiev");
+  assert.equal(report.languages.en.keptLongToAvoidClash, 1);
 });
 
 test('two codes with the same label are both shortened', () => {
@@ -101,20 +84,26 @@ test('a missing or unusable label falls back to the default label, then to Engli
   assert.equal('ZZ-01' in names.en, false);
 });
 
+test('a name borrowed from English is shortened the way English is', () => {
+  const { names, full } = buildNames(snapshot, { items: {}, names: {} });
+  assert.equal(names.nb['UA-46'], 'Lviv');
+  assert.equal(full.nb['UA-46'], 'Lviv Oblast');
+});
+
 test('an override replaces the generated name, and goes stale when that name changes', () => {
-  const fresh = { 'GB-LND': { name: 'City of London', replaces: 'London', reason: 'test' } };
-  const stale = { 'GB-LND': { name: 'City of London', replaces: 'Londinium', reason: 'test' } };
+  const fresh = { 'SE-C': { name: 'Upsala', replaces: 'Uppsala', reason: 'test' } };
+  const stale = { 'SE-C': { name: 'Upsala', replaces: 'Uppland', reason: 'test' } };
   const built = buildNames(snapshot, { items: {}, names: { en: fresh, da: stale } });
-  assert.equal(built.names.en['GB-LND'], 'City of London');
+  assert.equal(built.names.en['SE-C'], 'Upsala');
   assert.deepEqual(built.report.languages.en.staleOverrides, []);
-  assert.equal(built.names.da['GB-LND'], 'London');
+  assert.equal(built.names.da['SE-C'], 'Uppsala');
   assert.equal(built.report.languages.da.staleOverrides.length, 1);
 });
 
 test('the full form is the label as it is, kept only where it differs from the short name', () => {
   const { full } = buildNames(snapshot, { items: {}, names: {} });
   assert.equal(full.en['SE-H'], 'Kalmar County');
-  assert.equal(full.en['TW-LIE'], 'Lienchiang County');
+  assert.equal('TW-LIE' in full.en, false);
   assert.equal('UA-30' in full.en, false);
   assert.equal('UA-32' in full.en, false);
   assert.equal(full.it['UA-32'], undefined);

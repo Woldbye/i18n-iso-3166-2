@@ -7,7 +7,7 @@ Reports and pull requests are welcome. [DATA.md](DATA.md) explains where the nam
 Every name is generated from [Wikidata](https://www.wikidata.org/), so where the fix goes depends on where the mistake is.
 
 1. **The label on Wikidata is wrong.** Fix it there. Anyone can edit Wikidata, every other user of it gets the fix, and the next data update brings it here. Nothing has to change in this repository.
-2. **Wikidata is right and the name here is still wrong.** Add an override with a reason, as described under [Overrides](DATA.md#overrides), and open a pull request. If many names fail the same way, change the rule in `scripts/lib/naming.mjs` instead.
+2. **Wikidata is right and the name here is still wrong.** Add an override with a reason, as described under [Overrides](DATA.md#overrides), and open a pull request. If many names fail the same way, change the rule in `scripts/lib/short-names.mjs` instead.
 
 If you cannot fix it yourself, or cannot tell which of the two it is, [report the wrong name](https://github.com/Woldbye/i18n-iso-3166-2/issues/new?template=wrong-name.yml).
 

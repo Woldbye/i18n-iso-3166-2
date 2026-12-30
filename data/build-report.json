@@ -68,8 +68,8 @@
         "mul": 41,
         "it": 1
       },
-      "shortened": 3207,
-      "keptLongToAvoidClash": 148,
+      "shortened": 3254,
+      "keptLongToAvoidClash": 161,
       "staleOverrides": [],
       "duplicates": [
         [
@@ -86,7 +86,7 @@
         ]
       ],
       "overrides": 1,
-      "fullNames": 3206
+      "fullNames": 3253
     },
     "da": {
       "sources": {
@@ -95,8 +95,8 @@
         "mul": 117,
         "it": 1
       },
-      "shortened": 2088,
-      "keptLongToAvoidClash": 85,
+      "shortened": 2159,
+      "keptLongToAvoidClash": 97,
       "staleOverrides": [],
       "duplicates": [
         [
@@ -120,16 +120,12 @@
           "ID-ML"
         ],
         [
-          "NI-RI",
-          "NI-SJ"
-        ],
-        [
           "PE-LIM",
           "PE-LMA"
         ]
       ],
       "overrides": 1,
-      "fullNames": 2087
+      "fullNames": 2158
     },
     "it": {
       "sources": {
@@ -137,8 +133,8 @@
         "en": 188,
         "mul": 65
       },
-      "shortened": 2784,
-      "keptLongToAvoidClash": 144,
+      "shortened": 2543,
+      "keptLongToAvoidClash": 118,
       "staleOverrides": [],
       "duplicates": [
         [
@@ -158,8 +154,8 @@
           "MT-66"
         ]
       ],
-      "overrides": 3,
-      "fullNames": 2783
+      "overrides": 2,
+      "fullNames": 2545
     },
     "nb": {
       "sources": {
@@ -168,8 +164,8 @@
         "mul": 89,
         "it": 1
       },
-      "shortened": 1350,
-      "keptLongToAvoidClash": 48,
+      "shortened": 1327,
+      "keptLongToAvoidClash": 81,
       "staleOverrides": [],
       "duplicates": [
         [
@@ -246,7 +242,7 @@
         ]
       ],
       "overrides": 1,
-      "fullNames": 1349
+      "fullNames": 1326
     }
   }
 }

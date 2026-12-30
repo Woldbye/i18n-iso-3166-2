@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { LANGUAGES, DEFAULT_LABEL, NAMES_DIR, OVERRIDES_DIR, SNAPSHOT_DIR } from './config.mjs';
+import { LANGUAGES, NAMES_DIR, OVERRIDES_DIR, SNAPSHOT_DIR } from './config.mjs';
 
 const readJson = (url) => JSON.parse(fs.readFileSync(url, 'utf8'));
 const readJsonIfThere = (url) => (fs.existsSync(url) ? readJson(url) : {});
@@ -18,11 +18,11 @@ export function formatMap(entries) {
 
 export const sortByItem = (entries) => [...entries].sort((a, b) => itemNumber(a[0]) - itemNumber(b[0]));
 
-/* Loads the committed Wikidata snapshot: statements, labels per language, and fetch details. */
+/* Loads the committed Wikidata snapshot: statements, labels in every language, and fetch details. */
 export function readSnapshot() {
   const labels = {};
-  for (const language of [...LANGUAGES, DEFAULT_LABEL]) {
-    labels[language] = readJson(new URL(`labels/${language}.json`, SNAPSHOT_DIR));
+  for (const file of fs.readdirSync(new URL('labels/', SNAPSHOT_DIR)).sort()) {
+    labels[file.replace(/\.json$/, '')] = readJson(new URL(`labels/${file}`, SNAPSHOT_DIR));
   }
   return {
     statements: readJson(new URL('statements.json', SNAPSHOT_DIR)),

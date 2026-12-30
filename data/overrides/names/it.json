@@ -1,17 +1,12 @@
 {
   "IT-AQ": {
     "name": "L'Aquila",
-    "replaces": "Aquila",
-    "reason": "The article is part of the name. The label reads \"provincia dell'Aquila\"."
+    "replaces": "Provincia dell'Aquila",
+    "reason": "The label reads \"provincia dell'Aquila\". Dropping words cannot give the short name, because its article is folded into \"dell'\"."
   },
   "IT-SP": {
     "name": "La Spezia",
-    "replaces": "Spezia",
-    "reason": "The article is part of the name. The label reads \"provincia della Spezia\"."
-  },
-  "US-DC": {
-    "name": "Distretto di Columbia",
-    "replaces": "Columbia",
-    "reason": "The type word is part of the name."
+    "replaces": "Provincia della Spezia",
+    "reason": "The label reads \"provincia della Spezia\". Dropping words cannot give the short name, because its article is folded into \"della\"."
   }
 }
