@@ -1,6 +1,6 @@
 {
   "snapshot": {
-    "fetchedAt": "2026-12-24T00:53:57.487Z",
+    "fetchedAt": "2026-12-30T14:50:02.573Z",
     "statements": 5777
   },
   "codes": {
@@ -68,8 +68,8 @@
         "mul": 41,
         "it": 1
       },
-      "shortened": 3206,
-      "keptLongToAvoidClash": 147,
+      "shortened": 3207,
+      "keptLongToAvoidClash": 148,
       "staleOverrides": [],
       "duplicates": [
         [
@@ -86,16 +86,16 @@
         ]
       ],
       "overrides": 1,
-      "fullNames": 3205
+      "fullNames": 3206
     },
     "da": {
       "sources": {
-        "da": 4552,
-        "en": 944,
-        "mul": 118,
+        "da": 4555,
+        "en": 942,
+        "mul": 117,
         "it": 1
       },
-      "shortened": 2090,
+      "shortened": 2088,
       "keptLongToAvoidClash": 85,
       "staleOverrides": [],
       "duplicates": [
@@ -129,13 +129,13 @@
         ]
       ],
       "overrides": 1,
-      "fullNames": 2089
+      "fullNames": 2087
     },
     "it": {
       "sources": {
-        "it": 5361,
+        "it": 5362,
         "en": 188,
-        "mul": 66
+        "mul": 65
       },
       "shortened": 2784,
       "keptLongToAvoidClash": 144,
@@ -168,7 +168,7 @@
         "mul": 89,
         "it": 1
       },
-      "shortened": 1351,
+      "shortened": 1350,
       "keptLongToAvoidClash": 48,
       "staleOverrides": [],
       "duplicates": [
@@ -246,7 +246,7 @@
         ]
       ],
       "overrides": 1,
-      "fullNames": 1350
+      "fullNames": 1349
     }
   }
 }
