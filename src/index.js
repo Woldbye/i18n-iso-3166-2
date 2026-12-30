@@ -5,11 +5,11 @@ const fallbacks = new Map();
 const normaliseLocale = (locale) => String(locale).trim().toLowerCase().replaceAll('_', '-');
 const inStyle = (value, style) => (typeof value === 'string' ? value : value[style === 'full' ? 1 : 0]);
 
+// Drops the last part of the tag until a registered language answers: zh-hant-tw, zh-hant, zh.
 function resolve(locale) {
-  const tag = normaliseLocale(locale);
-  for (const candidate of [tag, tag.split('-')[0]]) {
-    if (registry.has(candidate)) return candidate;
-    if (registry.has(ALIASES[candidate])) return ALIASES[candidate];
+  for (let tag = normaliseLocale(locale); tag; tag = tag.slice(0, Math.max(tag.lastIndexOf('-'), 0))) {
+    if (registry.has(tag)) return tag;
+    if (registry.has(ALIASES[tag])) return ALIASES[tag];
   }
   return undefined;
 }

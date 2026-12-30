@@ -29,6 +29,23 @@ getName('US-CA', 'da-DK'); // 'Californien', a region tag falls back to its lang
 getName('XX-99', 'da'); // undefined, so you decide what to show
 ```
 
+### When a language has no name for a code
+
+A language file holds only the names that language has. Danish has none for `ES-IB`, so the answer is `undefined` unless you name a fallback:
+
+```js
+registerLocales([en, da], { fallback: 'en' });
+
+getName('ES-IB', 'da'); // 'Balearic Islands', taken from English
+getName('DK-84', 'da'); // 'Hovedstaden', Danish has its own
+```
+
+A fallback is a language, a list tried in order, or a list per language with `default` for the rest. There is none unless you set one, and a fallback language has to be registered too:
+
+```js
+registerLocales([en, da, kl], { fallback: { kl: ['da', 'en'], default: 'en' } });
+```
+
 ### Load a language on demand
 
 ```js
@@ -93,35 +110,38 @@ en.names['IR-23']; // ['Tehran', 'Tehran Province']
 | `getNames(locale, options?)` | Every name as `{ code: name }`. `options.country` limits it to one country, `options.style` works as above |
 | `getRegisteredLocales()` | The languages registered so far |
 
-Codes are matched without regard to case. A region tag such as `da-DK` falls back to its language, and `no` is answered by Norwegian Bokmål.
-
-A fallback is a language, a list tried in order, or a list per language with `default` for the rest. There is none unless you set one, and a fallback language has to be registered too:
-
-```js
-registerLocales([en, da, nb], { fallback: { nb: ['da', 'en'], default: 'en' } });
-```
+Codes and language tags are matched without regard to case. A longer tag is shortened until a registered language answers, so `zh-Hant-TW` tries `zh-hant` and then `zh`, and `no` is answered by Norwegian Bokmål.
 
 ### What it costs
 
 | | |
 |---|---|
 | Entry point | 1.4 KB gzipped, no dependencies |
-| One language | 55 to 61 KB gzipped: 5,615 codes, short and full names |
+| One language | At most 61 KB gzipped, and under 11 KB for half of them: the names the language has, short and full |
+| The whole package | 5.6 MB to download and 21 MB on disk, for 369 languages |
 | Module format | ES modules, with TypeScript types |
 | Network calls at runtime | none |
 
 ## Supported languages
 
-Every language file names all 5,615 codes. Where Wikidata has no label in the language, the name falls back to its language-neutral label, then to the English one. `ES-IB` has no Danish label, for example, so the Danish file gives it the English name "Balearic Islands".
+369 languages, listed with their coverage in [LANGUAGES.md](LANGUAGES.md). A language is its Wikidata language code in lowercase, so Brazilian Portuguese is `i18n-iso-3166-2/names/pt-br`.
 
-| Language | Import | Names in the language itself |
+A language is built when it names at least half of some country. That keeps the small ones in: Greenlandic has labels of its own for 109 codes, and they cover every municipality of Greenland. A file holds only what the language has itself, and you choose the [fallback](#when-a-language-has-no-name-for-a-code) for the rest.
+
+| Language | Import | Codes named |
 |---|---|---:|
 | English | `i18n-iso-3166-2/names/en` | 99% |
-| Italian | `i18n-iso-3166-2/names/it` | 95% |
-| Norwegian Bokmål | `i18n-iso-3166-2/names/nb` | 86% |
-| Danish | `i18n-iso-3166-2/names/da` | 81% |
+| French | `i18n-iso-3166-2/names/fr` | 98% |
+| German | `i18n-iso-3166-2/names/de` | 98% |
+| Russian | `i18n-iso-3166-2/names/ru` | 97% |
+| Italian | `i18n-iso-3166-2/names/it` | 96% |
+| Chinese | `i18n-iso-3166-2/names/zh` | 96% |
+| Spanish | `i18n-iso-3166-2/names/es` | 95% |
+| Japanese | `i18n-iso-3166-2/names/ja` | 93% |
+| Norwegian Bokmål | `i18n-iso-3166-2/names/nb` | 87% |
+| Danish | `i18n-iso-3166-2/names/da` | 83% |
 
-[DATA.md](DATA.md#which-name-a-place-gets) has the counts and the fallback order.
+[DATA.md](DATA.md#which-languages-are-built) has the rule and what it leaves out.
 
 ## What a code resolves to
 
@@ -130,11 +150,11 @@ Every language file names all 5,615 codes. Where Wikidata has no label in the la
 - **A withdrawn code** keeps the name of its last holder, so stored data keeps resolving.
 - **An unknown code** gives `undefined`.
 
-Every language file names every code. Where a language has no name of its own for a place, the English one is used. The details are in [DATA.md](DATA.md).
+Every code has a name in some language, and English names all but one. The details are in [DATA.md](DATA.md).
 
 Codes are read as ISO 3166-2. Codes that come from a GeoIP database differ from ISO in a few places, and [DATA.md](DATA.md#codes-from-a-geoip-database) says how to handle them.
 
 ## Licence
 
 - **Code** is under the [MIT licence](LICENSE): everything except the two folders below.
-- **Data** is dedicated to the public domain under [CC0 1.0](LICENSE-DATA): the folders `data/` and `names/`. The names are built from Wikidata, which is CC0 too, so the data stays as free as its source.
+- **Data** is dedicated to the public domain under [CC0 1.0](LICENSE-DATA): the folders `data/` and `names/`, and the list in `LANGUAGES.md`. The names are built from Wikidata, which is CC0 too, so the data stays as free as its source.

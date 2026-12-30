@@ -44,7 +44,7 @@ test('"no" is answered by Bokmal', () => {
 
 test('getNames returns a copy, for all codes or for one country', () => {
   const all = getNames('da');
-  assert.ok(Object.keys(all).length > 5000);
+  assert.ok(Object.keys(all).length > 4000);
   assert.ok(Object.values(all).every((name) => typeof name === 'string'));
   all['US-CA'] = 'changed';
   assert.equal(getName('US-CA', 'da'), 'Californien');
@@ -84,7 +84,7 @@ test('getNames in the full style has the same codes as the short style', () => {
 test('the entry point and the language files import nothing, so no language loads unless it is asked for', () => {
   const names = fs.readdirSync(new URL('../names/', import.meta.url), { recursive: true });
   const files = ['src/index.js', ...names.filter((file) => file.endsWith('.js')).map((file) => `names/${file}`)];
-  assert.equal(files.length, 5);
+  assert.ok(files.length > 300, `${files.length} files`);
   for (const file of files) {
     const source = fs.readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
     assert.doesNotMatch(source, /^\s*import\s|\bimport\s*\(|\brequire\s*\(/m, file);

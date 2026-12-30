@@ -1,5 +1,7 @@
-const LATIN_ONLY = /^[\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]+$/u;
+import { scriptsOf } from './writing-systems.mjs';
+
 const HAS_LETTER = /\p{L}/u;
+const LOOKS_LIKE_A_CODE = /^(?=.*\d)[\p{Lu}\d]+$/u;
 
 const capitalise = (text) => text.replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase());
 
@@ -21,9 +23,11 @@ export function cleanLabel(label) {
   return capitalise(tidy.replace(/\s*\(\p{Ll}[\p{Ll}\s-]*\)$/u, '') || tidy);
 }
 
-/* A label is usable when it is at least two characters of Latin script. */
-export function isUsable(label) {
+/* A label is usable when it is at least two characters, has a letter, is written only in scripts the
+   language accepts, and is not a code: capitals with digits, such as the "SE221" some places carry. */
+export function isUsable(label, scripts) {
   if (typeof label !== 'string') return false;
   const cleaned = cleanLabel(label);
-  return [...cleaned].length >= 2 && HAS_LETTER.test(cleaned) && LATIN_ONLY.test(cleaned);
+  if ([...cleaned].length < 2 || !HAS_LETTER.test(cleaned) || LOOKS_LIKE_A_CODE.test(cleaned)) return false;
+  return [...scriptsOf(cleaned)].every((script) => scripts.has(script));
 }

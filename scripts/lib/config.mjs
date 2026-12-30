@@ -5,9 +5,11 @@ export const SNAPSHOT_DIR = new URL('data/snapshot/', ROOT);
 export const OVERRIDES_DIR = new URL('data/overrides/', ROOT);
 export const NAMES_DIR = new URL('names/', ROOT);
 
-export const LANGUAGES = ['en', 'da', 'it', 'nb'];
 export const DEFAULT_LABEL = 'mul';
-export const LAST_RESORT = 'en';
+
+/* Wikidata language codes that are not usable language tags: renamed for the file, or left out. */
+export const RENAMED = { 'sr-ec': 'sr-cyrl', 'sr-el': 'sr-latn', 'cbk-zam': 'cbk' };
+export const LEFT_OUT = ['map-bms', 'zh-min-nan'];
 
 export const CODE_PATTERN = /^[A-Z]{2}-[A-Z0-9]{1,3}$/;
 

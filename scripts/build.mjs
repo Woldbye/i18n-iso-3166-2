@@ -1,48 +1,83 @@
 import fs from 'node:fs';
-import { LANGUAGES, ROOT } from './lib/config.mjs';
+import { ROOT } from './lib/config.mjs';
 import { buildNames } from './lib/build-names.mjs';
-import { NAMES_TYPES, formatNamesModule, namesModuleUrl, namesTypesUrl, readOverrides, readSnapshot } from './lib/io.mjs';
+import {
+  NAMES_TYPES,
+  committedLanguages,
+  formatLanguageList,
+  formatNamesModule,
+  namesModuleUrl,
+  namesTypesUrl,
+  readOverrides,
+  readSnapshot,
+} from './lib/io.mjs';
 
 const REPORT_URL = new URL('data/build-report.json', ROOT);
+const LANGUAGES_URL = new URL('LANGUAGES.md', ROOT);
 const checkOnly = process.argv.includes('--check');
 const allowRemovals = process.argv.includes('--allow-removals');
 
 const { names, full, report } = buildNames(readSnapshot(), readOverrides());
+const languages = Object.keys(names);
 
-const files = new Map([[REPORT_URL, `${JSON.stringify(report, null, 2)}\n`]]);
-for (const language of LANGUAGES) {
+const files = new Map([
+  [REPORT_URL, `${JSON.stringify(report, null, 2)}\n`],
+  [LANGUAGES_URL, formatLanguageList(report)],
+]);
+for (const language of languages) {
   files.set(namesModuleUrl(language), formatNamesModule(language, names[language], full[language]));
   files.set(namesTypesUrl(language), NAMES_TYPES);
 }
 
-async function committedCodes(language) {
-  if (!fs.existsSync(namesModuleUrl(language))) return [];
-  const module = await import(`${namesModuleUrl(language).href}?before=${Date.now()}`);
-  return Object.keys(module.default.names);
+const before = committedLanguages();
+const goneLanguages = before.filter((language) => !(language in names));
+
+async function goneCodes() {
+  const now = new Set(languages.flatMap((language) => Object.keys(names[language])));
+  const gone = new Set();
+  for (const language of before) {
+    const module = await import(`${namesModuleUrl(language).href}?before=${Date.now()}`);
+    for (const code of Object.keys(module.default.names)) if (!now.has(code)) gone.add(code);
+  }
+  return [...gone].sort();
 }
 
 if (checkOnly) {
-  const stale = [...files].filter(([url, content]) => !fs.existsSync(url) || fs.readFileSync(url, 'utf8') !== content);
+  const stale = [...files].filter(([url, content]) => !fs.existsSync(url) || fs.readFileSync(url, 'utf8') !== content).map(([url]) => url.pathname);
+  stale.push(...goneLanguages.map((language) => `${namesModuleUrl(language).pathname} (no longer built)`));
   if (stale.length) {
-    console.error(`Out of date, run "npm run build":\n${stale.map(([url]) => `  ${url.pathname}`).join('\n')}`);
+    console.error(`Out of date, run "npm run build":\n${stale.slice(0, 20).map((path) => `  ${path}`).join('\n')}`);
     process.exit(1);
   }
   console.log('Built files match the snapshot and the overrides.');
 } else {
-  for (const language of LANGUAGES) {
-    const gone = (await committedCodes(language)).filter((code) => !(code in names[language]));
-    if (gone.length && !allowRemovals) {
-      console.error(`${language}: ${gone.length} codes would disappear (${gone.slice(0, 10).join(', ')}). No code may disappear.`);
-      process.exit(1);
-    }
+  const codes = await goneCodes();
+  if (codes.length && !allowRemovals) {
+    console.error(`${codes.length} codes would have no name in any language (${codes.slice(0, 10).join(', ')}). No code may disappear.`);
+    process.exit(1);
+  }
+  if (goneLanguages.length && !allowRemovals) {
+    console.error(`${goneLanguages.length} languages would no longer be built (${goneLanguages.slice(0, 10).join(', ')}). No language may disappear.`);
+    process.exit(1);
+  }
+  for (const language of goneLanguages) {
+    fs.rmSync(namesModuleUrl(language));
+    fs.rmSync(namesTypesUrl(language), { force: true });
   }
   for (const [url, content] of files) fs.writeFileSync(url, content);
-  const summary = Object.fromEntries(
-    LANGUAGES.map((language) => [
-      language,
-      `${Object.keys(names[language]).length} names, ${report.languages[language].fullNames} with a full form, ` +
-        `${report.languages[language].duplicates.length} duplicate groups`,
-    ]),
+  const shortened = languages.reduce((sum, language) => sum + report.languages[language].shortened, 0);
+  const total = languages.reduce((sum, language) => sum + report.languages[language].names, 0);
+  console.log(
+    JSON.stringify(
+      {
+        codes: { ...report.codes, unnamed: report.codes.unnamed.length, skipped: report.codes.skipped.length, ambiguous: report.codes.ambiguous.length },
+        languages: languages.length,
+        names: total,
+        shortened,
+        removedLanguages: goneLanguages,
+      },
+      null,
+      2,
+    ),
   );
-  console.log(JSON.stringify({ codes: { ...report.codes, unnamed: report.codes.unnamed.length, skipped: report.codes.skipped.length, ambiguous: report.codes.ambiguous.length }, ...summary }, null, 2));
 }
