@@ -1,6 +1,7 @@
 import { DEFAULT_LABEL, LANGUAGES, LAST_RESORT } from './config.mjs';
-import { cleanLabel, fold, isUsable, shorten } from './naming.mjs';
+import { cleanLabel, fold, isUsable } from './naming.mjs';
 import { resolveHolders } from './resolve.mjs';
+import { indexEvidence, shortNames } from './short-names.mjs';
 
 const fallbackOrder = (language) => [
   ...new Set([language, DEFAULT_LABEL, LAST_RESORT, ...LANGUAGES]),
@@ -24,8 +25,25 @@ function groupByCountry(codes) {
   return groups;
 }
 
-function shortenCountry(codes, picked) {
-  const short = new Map(codes.map((code) => [code, shorten(picked.get(code).label, picked.get(code).source)]));
+// A label is shortened by the language it is written in, which for a borrowed label is not the file's own.
+function shortener(labels, holders, named) {
+  const evidence = indexEvidence(labels);
+  const bySource = new Map();
+  return ({ label, source }, code) => {
+    if (!bySource.has(source)) {
+      const places = [];
+      for (const place of named) {
+        const { item } = holders.get(place);
+        if (isUsable(labels[source][item])) places.push({ code: place, item, label: cleanLabel(labels[source][item]) });
+      }
+      bySource.set(source, shortNames(source, places, evidence));
+    }
+    return bySource.get(source).get(code) ?? label;
+  };
+}
+
+function shortenCountry(codes, picked, shorten) {
+  const short = new Map(codes.map((code) => [code, shorten(picked.get(code), code)]));
   const fullNamesBehind = new Map();
   for (const code of codes) {
     const key = fold(short.get(code));
@@ -85,6 +103,7 @@ export function buildNames(snapshot, overrides) {
   const namedSet = new Set(named);
   const unnamed = [...holders.keys()].filter((code) => !namedSet.has(code));
 
+  const shorten = shortener(snapshot.labels, holders, named);
   const names = {};
   const full = {};
   const languages = {};
@@ -95,7 +114,7 @@ export function buildNames(snapshot, overrides) {
 
     const built = new Map();
     for (const [, codes] of groupByCountry(named)) {
-      const { names: country, collisions } = shortenCountry(codes, picked);
+      const { names: country, collisions } = shortenCountry(codes, picked, shorten);
       report.keptLongToAvoidClash += collisions;
       for (const [code, name] of country) {
         if (name !== picked.get(code).label) report.shortened += 1;
