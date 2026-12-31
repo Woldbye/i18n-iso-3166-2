@@ -1,49 +1,44 @@
-import { DEFAULT_LABEL, LANGUAGES, LAST_RESORT } from './config.mjs';
+import { DEFAULT_LABEL, LEFT_OUT, RENAMED } from './config.mjs';
 import { cleanLabel, fold, isUsable } from './naming.mjs';
 import { resolveHolders } from './resolve.mjs';
 import { indexEvidence, shortNames } from './short-names.mjs';
+import { acceptedScripts } from './writing-systems.mjs';
 
-const fallbackOrder = (language) => [
-  ...new Set([language, DEFAULT_LABEL, LAST_RESORT, ...LANGUAGES]),
-];
+const MIN_COUNTRY_CODES = 3;
+const MIN_COUNTRY_SHARE = 0.5;
+const ANY_SCRIPT = { has: () => true };
 
-function pickLabel(labels, item, language) {
-  for (const source of fallbackOrder(language)) {
-    const label = labels[source]?.[item];
-    if (isUsable(label)) return { label: cleanLabel(label), source };
-  }
-  return undefined;
-}
+const countryOf = (code) => code.slice(0, 2);
+const sorted = (map) => Object.fromEntries([...map].sort((a, b) => (a[0] < b[0] ? -1 : 1)));
 
 function groupByCountry(codes) {
   const groups = new Map();
   for (const code of codes) {
-    const country = code.slice(0, 2);
-    if (!groups.has(country)) groups.set(country, []);
-    groups.get(country).push(code);
+    if (!groups.has(countryOf(code))) groups.set(countryOf(code), []);
+    groups.get(countryOf(code)).push(code);
   }
   return groups;
 }
 
-// A label is shortened by the language it is written in, which for a borrowed label is not the file's own.
-function shortener(labels, holders, named) {
-  const evidence = indexEvidence(labels);
-  const bySource = new Map();
-  return ({ label, source }, code) => {
-    if (!bySource.has(source)) {
-      const places = [];
-      for (const place of named) {
-        const { item } = holders.get(place);
-        if (isUsable(labels[source][item])) places.push({ code: place, item, label: cleanLabel(labels[source][item]) });
-      }
-      bySource.set(source, shortNames(source, places, evidence));
-    }
-    return bySource.get(source).get(code) ?? label;
-  };
+// A language is worth a file when it names at least half of some country with three or more codes.
+function clearsTheBar(named, countries) {
+  return [...groupByCountry(named)].some(([country, codes]) => {
+    const all = countries.get(country).length;
+    return all >= MIN_COUNTRY_CODES && codes.length >= all * MIN_COUNTRY_SHARE;
+  });
 }
 
-function shortenCountry(codes, picked, shorten) {
-  const short = new Map(codes.map((code) => [code, shorten(picked.get(code), code)]));
+// The usable labels of one language as a map from code to cleaned label.
+function labelsOf(labels, holders, scripts) {
+  const found = new Map();
+  for (const [code, { item }] of holders) {
+    if (isUsable(labels?.[item], scripts)) found.set(code, cleanLabel(labels[item]));
+  }
+  return found;
+}
+
+function shortenCountry(codes, picked, shortOf) {
+  const short = new Map(codes.map((code) => [code, shortOf(code)]));
   const fullNamesBehind = new Map();
   for (const code of codes) {
     const key = fold(short.get(code));
@@ -73,8 +68,6 @@ function applyOverrides(names, fullNames, overrides, report) {
   }
 }
 
-const sorted = (map) => Object.fromEntries([...map].sort((a, b) => (a[0] < b[0] ? -1 : 1)));
-
 function duplicateGroups(names, holders) {
   const groups = [];
   for (const [, codes] of groupByCountry(names.keys())) {
@@ -92,62 +85,100 @@ function duplicateGroups(names, holders) {
   return groups;
 }
 
-/* Turns the snapshot and the overrides into display names: a short name for every code, and the full
-   name where the label says more than the short one. Pure: the same inputs always give the same
-   output, and nothing is read from the network or the clock. */
+/* Turns the snapshot and the overrides into display names. Every language that clears the bar gets
+   its own names: the language's labels, and the default label where the language has none and the
+   script fits. Each code gets a short name, and the full name where the label says more.
+   Pure: the same inputs always give the same output, and nothing is read from the network or the clock. */
 export function buildNames(snapshot, overrides) {
   const { holders, report: resolution } = resolveHolders(snapshot.statements, overrides.items);
-  const named = [...holders.keys()].filter((code) =>
-    LANGUAGES.every((language) => pickLabel(snapshot.labels, holders.get(code).item, language)),
-  );
-  const namedSet = new Set(named);
-  const unnamed = [...holders.keys()].filter((code) => !namedSet.has(code));
+  const countries = groupByCountry(holders.keys());
+  const evidence = indexEvidence(snapshot.labels);
 
-  const shorten = shortener(snapshot.labels, holders, named);
+  const scripts = {};
+  const own = {};
+  for (const language of Object.keys(snapshot.labels).sort()) {
+    if (language === DEFAULT_LABEL || LEFT_OUT.includes(language)) continue;
+    const accepted = acceptedScripts(language, Object.values(snapshot.labels[language]));
+    const labels = labelsOf(snapshot.labels[language], holders, accepted);
+    if (!clearsTheBar(labels.keys(), countries)) continue;
+    scripts[language] = accepted;
+    own[language] = labels;
+  }
+  const defaultLabels = labelsOf(snapshot.labels[DEFAULT_LABEL], holders, ANY_SCRIPT);
+
+  const shortBySource = new Map();
+  const shortFrom = (source, labels) => {
+    if (!shortBySource.has(source)) {
+      const places = [...labels].map(([code, label]) => ({ code, item: holders.get(code).item, label }));
+      shortBySource.set(source, shortNames(source, places, evidence));
+    }
+    return shortBySource.get(source);
+  };
+
   const names = {};
   const full = {};
   const languages = {};
-  for (const language of LANGUAGES) {
-    const picked = new Map(named.map((code) => [code, pickLabel(snapshot.labels, holders.get(code).item, language)]));
-    const report = { sources: {}, shortened: 0, keptLongToAvoidClash: 0, staleOverrides: [], duplicates: [] };
-    for (const { source } of picked.values()) report.sources[source] = (report.sources[source] ?? 0) + 1;
+  const named = new Set();
+  for (const language of Object.keys(own)) {
+    const file = RENAMED[language] ?? language;
+    if (file in names) throw new Error(`Two languages would be written to names/${file}.js`);
+    const picked = new Map([...own[language]].map(([code, label]) => [code, { label, source: language }]));
+    for (const [code, label] of defaultLabels) {
+      if (!picked.has(code) && isUsable(label, scripts[language])) picked.set(code, { label, source: DEFAULT_LABEL });
+    }
+    const shortOf = (code) => {
+      const { label, source } = picked.get(code);
+      return shortFrom(source, source === DEFAULT_LABEL ? defaultLabels : own[language]).get(code) ?? label;
+    };
 
+    const report = {
+      names: picked.size,
+      sources: { own: own[language].size, defaultLabel: picked.size - own[language].size },
+      shortened: 0,
+      keptLongToAvoidClash: 0,
+      staleOverrides: [],
+      duplicates: [],
+    };
     const built = new Map();
-    for (const [, codes] of groupByCountry(named)) {
-      const { names: country, collisions } = shortenCountry(codes, picked, shorten);
+    for (const [, codes] of groupByCountry(picked.keys())) {
+      const { names: country, collisions } = shortenCountry(codes, picked, shortOf);
       report.keptLongToAvoidClash += collisions;
       for (const [code, name] of country) {
         if (name !== picked.get(code).label) report.shortened += 1;
         built.set(code, name);
       }
     }
-    const fullNames = new Map(named.map((code) => [code, picked.get(code).label]));
-    applyOverrides(built, fullNames, overrides.names[language] ?? {}, report);
-    for (const code of named) if (fullNames.get(code) === built.get(code)) fullNames.delete(code);
-    report.overrides = Object.keys(overrides.names[language] ?? {}).length - report.staleOverrides.length;
+    const fullNames = new Map([...picked].map(([code, { label }]) => [code, label]));
+    applyOverrides(built, fullNames, overrides.names[file] ?? {}, report);
+    for (const code of picked.keys()) if (fullNames.get(code) === built.get(code)) fullNames.delete(code);
+    report.overrides = Object.keys(overrides.names[file] ?? {}).length - report.staleOverrides.length;
     report.duplicates = duplicateGroups(built, holders);
     report.fullNames = fullNames.size;
 
-    names[language] = sorted(built);
-    full[language] = sorted(fullNames);
-    languages[language] = report;
+    for (const code of built.keys()) named.add(code);
+    names[file] = sorted(built);
+    full[file] = sorted(fullNames);
+    languages[file] = report;
   }
 
+  const order = (object) => Object.fromEntries(Object.keys(object).sort().map((key) => [key, object[key]]));
+  const codes = [...holders.keys()];
   return {
-    names,
-    full,
+    names: order(names),
+    full: order(full),
     report: {
       snapshot: { fetchedAt: snapshot.meta.fetchedAt, statements: snapshot.statements.length },
       codes: {
-        named: named.length,
-        current: named.filter((code) => holders.get(code).status === 'current').length,
-        withdrawn: named.filter((code) => holders.get(code).status === 'withdrawn').length,
-        unnamed,
+        named: named.size,
+        current: codes.filter((code) => named.has(code) && holders.get(code).status === 'current').length,
+        withdrawn: codes.filter((code) => named.has(code) && holders.get(code).status === 'withdrawn').length,
+        unnamed: codes.filter((code) => !named.has(code)),
         skipped: resolution.skipped,
         ambiguous: resolution.ambiguous,
         stalePins: resolution.stalePins,
       },
-      languages,
+      overridesWithoutLanguage: Object.keys(overrides.names).filter((file) => !(file in names)).sort(),
+      languages: order(languages),
     },
   };
 }

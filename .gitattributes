@@ -1,2 +1,5 @@
 * text=auto eol=lf
 data/snapshot/labels/*.json linguist-generated
+names/*.js linguist-generated
+names/*.d.ts linguist-generated
+LANGUAGES.md linguist-generated

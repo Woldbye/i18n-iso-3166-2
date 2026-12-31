@@ -61,51 +61,1623 @@
     "ambiguous": [],
     "stalePins": []
   },
+  "overridesWithoutLanguage": [],
   "languages": {
-    "en": {
+    "ab": {
+      "names": 111,
       "sources": {
-        "en": 5573,
-        "mul": 41,
-        "it": 1
+        "own": 101,
+        "defaultLabel": 10
       },
-      "shortened": 3254,
-      "keptLongToAvoidClash": 161,
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ace": {
+      "names": 1462,
+      "sources": {
+        "own": 738,
+        "defaultLabel": 724
+      },
+      "shortened": 607,
+      "keptLongToAvoidClash": 4,
       "staleOverrides": [],
       "duplicates": [
         [
-          "ES-IB",
-          "ES-PM"
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 607
+    },
+    "af": {
+      "names": 1729,
+      "sources": {
+        "own": 1083,
+        "defaultLabel": 646
+      },
+      "shortened": 371,
+      "keptLongToAvoidClash": 2,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "HR-21",
+          "HR-01"
         ],
         [
           "ID-MA",
           "ID-ML"
         ],
         [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 371
+    },
+    "aig": {
+      "names": 940,
+      "sources": {
+        "own": 83,
+        "defaultLabel": 857
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "ak": {
+      "names": 894,
+      "sources": {
+        "own": 23,
+        "defaultLabel": 871
+      },
+      "shortened": 232,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 232
+    },
+    "am": {
+      "names": 333,
+      "sources": {
+        "own": 333,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "an": {
+      "names": 1663,
+      "sources": {
+        "own": 1108,
+        "defaultLabel": 555
+      },
+      "shortened": 557,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 557
+    },
+    "ang": {
+      "names": 1139,
+      "sources": {
+        "own": 391,
+        "defaultLabel": 748
+      },
+      "shortened": 219,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 219
+    },
+    "ann": {
+      "names": 908,
+      "sources": {
+        "own": 50,
+        "defaultLabel": 858
+      },
+      "shortened": 220,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 220
+    },
+    "anp": {
+      "names": 82,
+      "sources": {
+        "own": 81,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ar": {
+      "names": 4886,
+      "sources": {
+        "own": 4886,
+        "defaultLabel": 0
+      },
+      "shortened": 6,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "ES-MC",
+          "ES-MU"
+        ],
+        [
           "MT-45",
           "MT-46"
         ]
       ],
-      "overrides": 1,
-      "fullNames": 3253
+      "overrides": 0,
+      "fullNames": 6
+    },
+    "arc": {
+      "names": 121,
+      "sources": {
+        "own": 121,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ary": {
+      "names": 306,
+      "sources": {
+        "own": 305,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "arz": {
+      "names": 935,
+      "sources": {
+        "own": 934,
+        "defaultLabel": 1
+      },
+      "shortened": 4,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 4
+    },
+    "as": {
+      "names": 103,
+      "sources": {
+        "own": 103,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ast": {
+      "names": 3085,
+      "sources": {
+        "own": 2727,
+        "defaultLabel": 358
+      },
+      "shortened": 1238,
+      "keptLongToAvoidClash": 11,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "PE-LMA",
+          "PE-LIM"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1238
+    },
+    "av": {
+      "names": 97,
+      "sources": {
+        "own": 87,
+        "defaultLabel": 10
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "avk": {
+      "names": 1069,
+      "sources": {
+        "own": 209,
+        "defaultLabel": 860
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "awa": {
+      "names": 130,
+      "sources": {
+        "own": 129,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ay": {
+      "names": 968,
+      "sources": {
+        "own": 247,
+        "defaultLabel": 721
+      },
+      "shortened": 371,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 371
+    },
+    "az": {
+      "names": 2588,
+      "sources": {
+        "own": 2210,
+        "defaultLabel": 378
+      },
+      "shortened": 440,
+      "keptLongToAvoidClash": 4,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "MR-13",
+          "MR-14"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 440
+    },
+    "azb": {
+      "names": 1532,
+      "sources": {
+        "own": 1531,
+        "defaultLabel": 1
+      },
+      "shortened": 105,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 105
+    },
+    "ba": {
+      "names": 532,
+      "sources": {
+        "own": 531,
+        "defaultLabel": 1
+      },
+      "shortened": 8,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "MK-47",
+          "MK-703"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 8
+    },
+    "ban": {
+      "names": 1707,
+      "sources": {
+        "own": 1068,
+        "defaultLabel": 639
+      },
+      "shortened": 612,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 612
+    },
+    "bar": {
+      "names": 1257,
+      "sources": {
+        "own": 556,
+        "defaultLabel": 701
+      },
+      "shortened": 335,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 335
+    },
+    "bbc": {
+      "names": 887,
+      "sources": {
+        "own": 31,
+        "defaultLabel": 856
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "bcl": {
+      "names": 1137,
+      "sources": {
+        "own": 356,
+        "defaultLabel": 781
+      },
+      "shortened": 264,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 264
+    },
+    "be": {
+      "names": 3259,
+      "sources": {
+        "own": 3259,
+        "defaultLabel": 0
+      },
+      "shortened": 427,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-13",
+          "BD-C"
+        ],
+        [
+          "BD-55",
+          "BD-F"
+        ],
+        [
+          "ES-AS",
+          "ES-O"
+        ],
+        [
+          "LV-074",
+          "LV-075"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 427
+    },
+    "be-tarask": {
+      "names": 2873,
+      "sources": {
+        "own": 2873,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "CI-07",
+          "CI-LC"
+        ],
+        [
+          "ES-AS",
+          "ES-O"
+        ],
+        [
+          "ES-MC",
+          "ES-MU"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "LV-074",
+          "LV-075"
+        ],
+        [
+          "MK-47",
+          "MK-703"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "bew": {
+      "names": 983,
+      "sources": {
+        "own": 185,
+        "defaultLabel": 798
+      },
+      "shortened": 235,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 235
+    },
+    "bg": {
+      "names": 3531,
+      "sources": {
+        "own": 3531,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "BD-06",
+          "BD-A"
+        ],
+        [
+          "ES-AS",
+          "ES-O"
+        ],
+        [
+          "FR-01",
+          "FR-02"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "MK-47",
+          "MK-703"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ],
+        [
+          "PK-IS",
+          "PK-TA"
+        ],
+        [
+          "SY-QU",
+          "SY-RD"
+        ],
+        [
+          "VN-61",
+          "VN-63"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "bho": {
+      "names": 175,
+      "sources": {
+        "own": 174,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "bi": {
+      "names": 924,
+      "sources": {
+        "own": 105,
+        "defaultLabel": 819
+      },
+      "shortened": 237,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 237
+    },
+    "bjn": {
+      "names": 963,
+      "sources": {
+        "own": 125,
+        "defaultLabel": 838
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "blk": {
+      "names": 31,
+      "sources": {
+        "own": 31,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "MM-11",
+          "MM-14"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "bm": {
+      "names": 903,
+      "sources": {
+        "own": 35,
+        "defaultLabel": 868
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "bn": {
+      "names": 4275,
+      "sources": {
+        "own": 4275,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CG-15",
+          "CG-8"
+        ],
+        [
+          "CN-HA",
+          "CN-HN"
+        ],
+        [
+          "CN-HB",
+          "CN-HE"
+        ],
+        [
+          "FR-19",
+          "FR-23"
+        ],
+        [
+          "IT-BA",
+          "IT-BO",
+          "IT-GE"
+        ],
+        [
+          "IT-LC",
+          "IT-LU"
+        ],
+        [
+          "LV-101",
+          "LV-108"
+        ],
+        [
+          "NR-02",
+          "NR-04"
+        ],
+        [
+          "SI-139",
+          "SI-141"
+        ],
+        [
+          "SI-164",
+          "SI-187"
+        ],
+        [
+          "UG-227",
+          "UG-319"
+        ],
+        [
+          "UG-404",
+          "UG-407"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "bo": {
+      "names": 260,
+      "sources": {
+        "own": 260,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-HA",
+          "CN-HI",
+          "CN-HN"
+        ],
+        [
+          "CN-HB",
+          "CN-HE"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "bpy": {
+      "names": 331,
+      "sources": {
+        "own": 331,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "br": {
+      "names": 2265,
+      "sources": {
+        "own": 1883,
+        "defaultLabel": 382
+      },
+      "shortened": 436,
+      "keptLongToAvoidClash": 11,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-SAK",
+          "AZ-SA"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 436
+    },
+    "bs": {
+      "names": 1666,
+      "sources": {
+        "own": 1128,
+        "defaultLabel": 538
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "btm": {
+      "names": 884,
+      "sources": {
+        "own": 45,
+        "defaultLabel": 839
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "bto": {
+      "names": 931,
+      "sources": {
+        "own": 60,
+        "defaultLabel": 871
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "bxr": {
+      "names": 208,
+      "sources": {
+        "own": 200,
+        "defaultLabel": 8
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ca": {
+      "names": 4900,
+      "sources": {
+        "own": 4794,
+        "defaultLabel": 106
+      },
+      "shortened": 2045,
+      "keptLongToAvoidClash": 103,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "GN-N",
+          "GN-NZ"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ],
+        [
+          "SC-13",
+          "SC-14"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 2045
+    },
+    "cbk": {
+      "names": 996,
+      "sources": {
+        "own": 209,
+        "defaultLabel": 787
+      },
+      "shortened": 231,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 231
+    },
+    "cdo": {
+      "names": 1409,
+      "sources": {
+        "own": 678,
+        "defaultLabel": 731
+      },
+      "shortened": 402,
+      "keptLongToAvoidClash": 2,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "TW-CYI",
+          "TW-CYQ"
+        ],
+        [
+          "TW-HSQ",
+          "TW-HSZ"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 402
+    },
+    "ce": {
+      "names": 1356,
+      "sources": {
+        "own": 1356,
+        "defaultLabel": 0
+      },
+      "shortened": 81,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 81
+    },
+    "ceb": {
+      "names": 5274,
+      "sources": {
+        "own": 5187,
+        "defaultLabel": 87
+      },
+      "shortened": 2188,
+      "keptLongToAvoidClash": 30,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "CI-08",
+          "CI-ZZ"
+        ],
+        [
+          "MK-47",
+          "MK-703"
+        ],
+        [
+          "TW-NWT",
+          "TW-TPE"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 2188
+    },
+    "cho": {
+      "names": 888,
+      "sources": {
+        "own": 47,
+        "defaultLabel": 841
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "chr": {
+      "names": 189,
+      "sources": {
+        "own": 189,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "chy": {
+      "names": 914,
+      "sources": {
+        "own": 71,
+        "defaultLabel": 843
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "ckb": {
+      "names": 1009,
+      "sources": {
+        "own": 1008,
+        "defaultLabel": 1
+      },
+      "shortened": 23,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 23
+    },
+    "co": {
+      "names": 1132,
+      "sources": {
+        "own": 381,
+        "defaultLabel": 751
+      },
+      "shortened": 246,
+      "keptLongToAvoidClash": 2,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 246
+    },
+    "cps": {
+      "names": 932,
+      "sources": {
+        "own": 61,
+        "defaultLabel": 871
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "crh": {
+      "names": 1397,
+      "sources": {
+        "own": 723,
+        "defaultLabel": 674
+      },
+      "shortened": 249,
+      "keptLongToAvoidClash": 2,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "US-NC",
+          "US-SC"
+        ],
+        [
+          "US-ND",
+          "US-SD"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 249
+    },
+    "crh-latn": {
+      "names": 978,
+      "sources": {
+        "own": 201,
+        "defaultLabel": 777
+      },
+      "shortened": 146,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 146
+    },
+    "cs": {
+      "names": 3639,
+      "sources": {
+        "own": 3443,
+        "defaultLabel": 196
+      },
+      "shortened": 785,
+      "keptLongToAvoidClash": 12,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "CI-03",
+          "CI-SV"
+        ],
+        [
+          "EE-205",
+          "EE-39"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "LV-077",
+          "LV-REZ"
+        ],
+        [
+          "LV-113",
+          "LV-VMR"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 785
+    },
+    "csb": {
+      "names": 962,
+      "sources": {
+        "own": 103,
+        "defaultLabel": 859
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "cu": {
+      "names": 136,
+      "sources": {
+        "own": 129,
+        "defaultLabel": 7
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "cv": {
+      "names": 1269,
+      "sources": {
+        "own": 569,
+        "defaultLabel": 700
+      },
+      "shortened": 144,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 144
+    },
+    "cy": {
+      "names": 2952,
+      "sources": {
+        "own": 2619,
+        "defaultLabel": 333
+      },
+      "shortened": 1462,
+      "keptLongToAvoidClash": 15,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1462
     },
     "da": {
+      "names": 4672,
       "sources": {
-        "da": 4555,
-        "en": 942,
-        "mul": 117,
-        "it": 1
+        "own": 4555,
+        "defaultLabel": 117
       },
-      "shortened": 2159,
-      "keptLongToAvoidClash": 97,
+      "shortened": 1582,
+      "keptLongToAvoidClash": 25,
       "staleOverrides": [],
       "duplicates": [
         [
           "AZ-NV",
           "AZ-NX"
-        ],
-        [
-          "ES-IB",
-          "ES-PM"
         ],
         [
           "ES-V",
@@ -125,16 +1697,2690 @@
         ]
       ],
       "overrides": 1,
-      "fullNames": 2158
+      "fullNames": 1581
+    },
+    "dag": {
+      "names": 982,
+      "sources": {
+        "own": 163,
+        "defaultLabel": 819
+      },
+      "shortened": 244,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 244
+    },
+    "de": {
+      "names": 5522,
+      "sources": {
+        "own": 5460,
+        "defaultLabel": 62
+      },
+      "shortened": 1975,
+      "keptLongToAvoidClash": 68,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "AZ-SA",
+          "AZ-SAK"
+        ],
+        [
+          "AZ-YE",
+          "AZ-YEV"
+        ],
+        [
+          "BD-06",
+          "BD-A"
+        ],
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "BD-34",
+          "BD-H"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "CI-01",
+          "CI-LG"
+        ],
+        [
+          "CI-03",
+          "CI-SV"
+        ],
+        [
+          "CI-07",
+          "CI-LC"
+        ],
+        [
+          "CI-10",
+          "CI-DN"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "LA-XN",
+          "LA-XS"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ],
+        [
+          "NP-BA",
+          "NP-P3"
+        ],
+        [
+          "NP-KA",
+          "NP-P6"
+        ],
+        [
+          "NP-LU",
+          "NP-P5"
+        ],
+        [
+          "SC-13",
+          "SC-14"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1975
+    },
+    "de-at": {
+      "names": 922,
+      "sources": {
+        "own": 66,
+        "defaultLabel": 856
+      },
+      "shortened": 224,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 224
+    },
+    "de-ch": {
+      "names": 1563,
+      "sources": {
+        "own": 898,
+        "defaultLabel": 665
+      },
+      "shortened": 473,
+      "keptLongToAvoidClash": 2,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 473
+    },
+    "dga": {
+      "names": 890,
+      "sources": {
+        "own": 19,
+        "defaultLabel": 871
+      },
+      "shortened": 238,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 238
+    },
+    "diq": {
+      "names": 1508,
+      "sources": {
+        "own": 860,
+        "defaultLabel": 648
+      },
+      "shortened": 148,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ES-CB",
+          "ES-S"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 148
+    },
+    "dsb": {
+      "names": 983,
+      "sources": {
+        "own": 150,
+        "defaultLabel": 833
+      },
+      "shortened": 226,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 226
+    },
+    "dtp": {
+      "names": 898,
+      "sources": {
+        "own": 33,
+        "defaultLabel": 865
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "dty": {
+      "names": 99,
+      "sources": {
+        "own": 98,
+        "defaultLabel": 1
+      },
+      "shortened": 3,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 3
+    },
+    "dv": {
+      "names": 92,
+      "sources": {
+        "own": 92,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "dz": {
+      "names": 919,
+      "sources": {
+        "own": 70,
+        "defaultLabel": 849
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "ee": {
+      "names": 910,
+      "sources": {
+        "own": 46,
+        "defaultLabel": 864
+      },
+      "shortened": 232,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 232
+    },
+    "el": {
+      "names": 4590,
+      "sources": {
+        "own": 4590,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "AZ-SA",
+          "AZ-SAK"
+        ],
+        [
+          "FI-04",
+          "FI-15"
+        ],
+        [
+          "FR-01",
+          "FR-02"
+        ],
+        [
+          "GN-B",
+          "GN-BK"
+        ],
+        [
+          "GN-D",
+          "GN-KD"
+        ],
+        [
+          "GN-F",
+          "GN-FA"
+        ],
+        [
+          "GN-K",
+          "GN-KA"
+        ],
+        [
+          "GN-L",
+          "GN-LA"
+        ],
+        [
+          "GN-M",
+          "GN-MM"
+        ],
+        [
+          "GN-N",
+          "GN-NZ"
+        ],
+        [
+          "LV-025",
+          "LV-DGV"
+        ],
+        [
+          "LV-106",
+          "LV-VEN"
+        ],
+        [
+          "TW-HSQ",
+          "TW-HSZ"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "eml": {
+      "names": 948,
+      "sources": {
+        "own": 181,
+        "defaultLabel": 767
+      },
+      "shortened": 225,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 225
+    },
+    "en": {
+      "names": 5614,
+      "sources": {
+        "own": 5573,
+        "defaultLabel": 41
+      },
+      "shortened": 3253,
+      "keptLongToAvoidClash": 161,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "MT-45",
+          "MT-46"
+        ]
+      ],
+      "overrides": 1,
+      "fullNames": 3252
+    },
+    "en-ca": {
+      "names": 2147,
+      "sources": {
+        "own": 1574,
+        "defaultLabel": 573
+      },
+      "shortened": 842,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 842
+    },
+    "en-gb": {
+      "names": 2273,
+      "sources": {
+        "own": 1756,
+        "defaultLabel": 517
+      },
+      "shortened": 871,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 871
+    },
+    "en-us": {
+      "names": 1046,
+      "sources": {
+        "own": 272,
+        "defaultLabel": 774
+      },
+      "shortened": 263,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 263
+    },
+    "eo": {
+      "names": 4212,
+      "sources": {
+        "own": 4074,
+        "defaultLabel": 138
+      },
+      "shortened": 1248,
+      "keptLongToAvoidClash": 60,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1248
+    },
+    "es": {
+      "names": 5361,
+      "sources": {
+        "own": 5305,
+        "defaultLabel": 56
+      },
+      "shortened": 2095,
+      "keptLongToAvoidClash": 87,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-YE",
+          "AZ-YEV"
+        ],
+        [
+          "BD-06",
+          "BD-A"
+        ],
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "BD-13",
+          "BD-C"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "BD-34",
+          "BD-H"
+        ],
+        [
+          "BD-54",
+          "BD-E"
+        ],
+        [
+          "BD-55",
+          "BD-F"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "CI-04",
+          "CI-VB"
+        ],
+        [
+          "GN-B",
+          "GN-BK"
+        ],
+        [
+          "GN-D",
+          "GN-KD"
+        ],
+        [
+          "GN-FA",
+          "GN-M",
+          "GN-MM"
+        ],
+        [
+          "GN-K",
+          "GN-KA"
+        ],
+        [
+          "GN-L",
+          "GN-LA"
+        ],
+        [
+          "GN-N",
+          "GN-NZ"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-BE",
+          "ID-JB",
+          "ID-SU"
+        ],
+        [
+          "LT-25",
+          "LT-MR"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 2095
+    },
+    "et": {
+      "names": 3042,
+      "sources": {
+        "own": 2718,
+        "defaultLabel": 324
+      },
+      "shortened": 825,
+      "keptLongToAvoidClash": 30,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 825
+    },
+    "eu": {
+      "names": 3490,
+      "sources": {
+        "own": 3246,
+        "defaultLabel": 244
+      },
+      "shortened": 806,
+      "keptLongToAvoidClash": 13,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "BD-G",
+          "BD-60"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-PB",
+          "ID-PP"
+        ],
+        [
+          "KG-GO",
+          "KG-O"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 806
+    },
+    "fa": {
+      "names": 4823,
+      "sources": {
+        "own": 4823,
+        "defaultLabel": 0
+      },
+      "shortened": 69,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "CV-B",
+          "CV-S"
+        ],
+        [
+          "ID-PB",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 69
+    },
+    "fat": {
+      "names": 888,
+      "sources": {
+        "own": 16,
+        "defaultLabel": 872
+      },
+      "shortened": 232,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 232
+    },
+    "ff": {
+      "names": 1003,
+      "sources": {
+        "own": 162,
+        "defaultLabel": 841
+      },
+      "shortened": 236,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 236
+    },
+    "fi": {
+      "names": 4910,
+      "sources": {
+        "own": 4804,
+        "defaultLabel": 106
+      },
+      "shortened": 53,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "ES-M",
+          "ES-MD"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "LA-VI",
+          "LA-VT"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 53
+    },
+    "fj": {
+      "names": 936,
+      "sources": {
+        "own": 82,
+        "defaultLabel": 854
+      },
+      "shortened": 231,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 231
+    },
+    "fo": {
+      "names": 1138,
+      "sources": {
+        "own": 368,
+        "defaultLabel": 770
+      },
+      "shortened": 253,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 253
+    },
+    "fon": {
+      "names": 887,
+      "sources": {
+        "own": 14,
+        "defaultLabel": 873
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "fr": {
+      "names": 5531,
+      "sources": {
+        "own": 5487,
+        "defaultLabel": 44
+      },
+      "shortened": 705,
+      "keptLongToAvoidClash": 47,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "BD-06",
+          "BD-A"
+        ],
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "BD-13",
+          "BD-C"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "BD-34",
+          "BD-H"
+        ],
+        [
+          "BD-54",
+          "BD-E"
+        ],
+        [
+          "BD-55",
+          "BD-F"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "BF-03",
+          "BF-KAD"
+        ],
+        [
+          "CZ-41",
+          "CZ-412"
+        ],
+        [
+          "CZ-53",
+          "CZ-532"
+        ],
+        [
+          "CZ-71",
+          "CZ-712"
+        ],
+        [
+          "CZ-72",
+          "CZ-724"
+        ],
+        [
+          "EE-255",
+          "EE-52"
+        ],
+        [
+          "ES-AS",
+          "ES-O"
+        ],
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "KG-GO",
+          "KG-O"
+        ],
+        [
+          "LA-VI",
+          "LA-VT"
+        ],
+        [
+          "LA-XN",
+          "LA-XS"
+        ],
+        [
+          "LT-02",
+          "LT-03",
+          "LT-AL"
+        ],
+        [
+          "LT-15",
+          "LT-16",
+          "LT-KU"
+        ],
+        [
+          "LT-32",
+          "LT-33",
+          "LT-PN"
+        ],
+        [
+          "LT-50",
+          "LT-TA"
+        ],
+        [
+          "LT-51",
+          "LT-TE"
+        ],
+        [
+          "LT-58",
+          "LT-VL"
+        ],
+        [
+          "LV-041",
+          "LV-JEL"
+        ],
+        [
+          "LV-042",
+          "LV-JKB"
+        ],
+        [
+          "LV-077",
+          "LV-REZ"
+        ],
+        [
+          "LV-106",
+          "LV-VEN"
+        ],
+        [
+          "LV-113",
+          "LV-VMR"
+        ],
+        [
+          "MT-45",
+          "MT-46"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ],
+        [
+          "NP-BA",
+          "NP-P3"
+        ],
+        [
+          "NP-KA",
+          "NP-P6"
+        ],
+        [
+          "NP-KO",
+          "NP-P1"
+        ],
+        [
+          "NP-LU",
+          "NP-P5"
+        ],
+        [
+          "UZ-TK",
+          "UZ-TO"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 705
+    },
+    "frc": {
+      "names": 880,
+      "sources": {
+        "own": 10,
+        "defaultLabel": 870
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "frp": {
+      "names": 1117,
+      "sources": {
+        "own": 333,
+        "defaultLabel": 784
+      },
+      "shortened": 232,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 232
+    },
+    "frr": {
+      "names": 3684,
+      "sources": {
+        "own": 3542,
+        "defaultLabel": 142
+      },
+      "shortened": 563,
+      "keptLongToAvoidClash": 15,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "BD-G",
+          "BD-60"
+        ],
+        [
+          "BY-HM",
+          "BY-MI"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "KG-GO",
+          "KG-O"
+        ],
+        [
+          "KZ-19",
+          "KZ-75",
+          "KZ-ALA",
+          "KZ-ALM"
+        ],
+        [
+          "LA-VI",
+          "LA-VT"
+        ],
+        [
+          "UA-30",
+          "UA-32"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 563
+    },
+    "fur": {
+      "names": 964,
+      "sources": {
+        "own": 128,
+        "defaultLabel": 836
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "fy": {
+      "names": 1394,
+      "sources": {
+        "own": 677,
+        "defaultLabel": 717
+      },
+      "shortened": 240,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "RU-AL",
+          "RU-ALT"
+        ],
+        [
+          "RU-MOS",
+          "RU-MOW"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 240
+    },
+    "ga": {
+      "names": 2148,
+      "sources": {
+        "own": 1798,
+        "defaultLabel": 350
+      },
+      "shortened": 469,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 469
+    },
+    "gag": {
+      "names": 1006,
+      "sources": {
+        "own": 210,
+        "defaultLabel": 796
+      },
+      "shortened": 212,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 212
+    },
+    "gan": {
+      "names": 127,
+      "sources": {
+        "own": 108,
+        "defaultLabel": 19
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "gan-hans": {
+      "names": 94,
+      "sources": {
+        "own": 72,
+        "defaultLabel": 22
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "gcr": {
+      "names": 924,
+      "sources": {
+        "own": 68,
+        "defaultLabel": 856
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "gd": {
+      "names": 1490,
+      "sources": {
+        "own": 825,
+        "defaultLabel": 665
+      },
+      "shortened": 218,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 218
+    },
+    "gl": {
+      "names": 3269,
+      "sources": {
+        "own": 2970,
+        "defaultLabel": 299
+      },
+      "shortened": 1364,
+      "keptLongToAvoidClash": 45,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1364
+    },
+    "glk": {
+      "names": 85,
+      "sources": {
+        "own": 84,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "gn": {
+      "names": 984,
+      "sources": {
+        "own": 244,
+        "defaultLabel": 740
+      },
+      "shortened": 231,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 231
+    },
+    "gom": {
+      "names": 916,
+      "sources": {
+        "own": 49,
+        "defaultLabel": 867
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "gom-deva": {
+      "names": 44,
+      "sources": {
+        "own": 43,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "gom-latn": {
+      "names": 910,
+      "sources": {
+        "own": 44,
+        "defaultLabel": 866
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "gor": {
+      "names": 941,
+      "sources": {
+        "own": 114,
+        "defaultLabel": 827
+      },
+      "shortened": 231,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 231
+    },
+    "got": {
+      "names": 911,
+      "sources": {
+        "own": 85,
+        "defaultLabel": 826
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "gpe": {
+      "names": 945,
+      "sources": {
+        "own": 83,
+        "defaultLabel": 862
+      },
+      "shortened": 243,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 243
+    },
+    "gsw": {
+      "names": 1127,
+      "sources": {
+        "own": 356,
+        "defaultLabel": 771
+      },
+      "shortened": 258,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 258
+    },
+    "gu": {
+      "names": 4045,
+      "sources": {
+        "own": 4045,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-HA",
+          "CN-HI",
+          "CN-HN"
+        ],
+        [
+          "GB-BEN",
+          "GB-BNE"
+        ],
+        [
+          "IT-LC",
+          "IT-LU"
+        ],
+        [
+          "LV-101",
+          "LV-108"
+        ],
+        [
+          "NR-02",
+          "NR-04"
+        ],
+        [
+          "TR-17",
+          "TR-71"
+        ],
+        [
+          "UG-103",
+          "UG-318"
+        ],
+        [
+          "UG-227",
+          "UG-319"
+        ],
+        [
+          "UG-404",
+          "UG-407"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "guc": {
+      "names": 936,
+      "sources": {
+        "own": 66,
+        "defaultLabel": 870
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "guw": {
+      "names": 897,
+      "sources": {
+        "own": 31,
+        "defaultLabel": 866
+      },
+      "shortened": 249,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 249
+    },
+    "gv": {
+      "names": 1261,
+      "sources": {
+        "own": 509,
+        "defaultLabel": 752
+      },
+      "shortened": 254,
+      "keptLongToAvoidClash": 2,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 254
+    },
+    "ha": {
+      "names": 1260,
+      "sources": {
+        "own": 505,
+        "defaultLabel": 755
+      },
+      "shortened": 318,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "TZ-06",
+          "TZ-10"
+        ],
+        [
+          "TZ-07",
+          "TZ-11"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 318
+    },
+    "hak": {
+      "names": 1495,
+      "sources": {
+        "own": 795,
+        "defaultLabel": 700
+      },
+      "shortened": 387,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 387
+    },
+    "haw": {
+      "names": 954,
+      "sources": {
+        "own": 141,
+        "defaultLabel": 813
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "he": {
+      "names": 3012,
+      "sources": {
+        "own": 3012,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "BY-HM",
+          "BY-MI"
+        ],
+        [
+          "FR-01",
+          "FR-02"
+        ],
+        [
+          "IS-1",
+          "IS-RKV"
+        ],
+        [
+          "KG-GO",
+          "KG-O"
+        ],
+        [
+          "VN-03",
+          "VN-73"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "hi": {
+      "names": 4430,
+      "sources": {
+        "own": 4430,
+        "defaultLabel": 0
+      },
+      "shortened": 33,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-HA",
+          "CN-HN"
+        ],
+        [
+          "CN-HB",
+          "CN-HE"
+        ],
+        [
+          "CN-SN",
+          "CN-SX"
+        ],
+        [
+          "FR-19",
+          "FR-23"
+        ],
+        [
+          "FR-32",
+          "FR-39"
+        ],
+        [
+          "FR-42",
+          "FR-45"
+        ],
+        [
+          "FR-60",
+          "FR-88"
+        ],
+        [
+          "ID-PB",
+          "ID-PP"
+        ],
+        [
+          "IT-LC",
+          "IT-LU"
+        ],
+        [
+          "LV-074",
+          "LV-075"
+        ],
+        [
+          "LV-101",
+          "LV-108"
+        ],
+        [
+          "NR-02",
+          "NR-04"
+        ],
+        [
+          "UG-103",
+          "UG-318"
+        ],
+        [
+          "UG-117",
+          "UG-220"
+        ],
+        [
+          "UG-227",
+          "UG-319"
+        ],
+        [
+          "UG-404",
+          "UG-407"
+        ],
+        [
+          "VE-L",
+          "VE-M"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 33
+    },
+    "hif": {
+      "names": 1076,
+      "sources": {
+        "own": 352,
+        "defaultLabel": 724
+      },
+      "shortened": 232,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 232
+    },
+    "hil": {
+      "names": 935,
+      "sources": {
+        "own": 65,
+        "defaultLabel": 870
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "hr": {
+      "names": 2864,
+      "sources": {
+        "own": 2412,
+        "defaultLabel": 452
+      },
+      "shortened": 658,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "LA-VI",
+          "LA-VT"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 658
+    },
+    "hsb": {
+      "names": 1169,
+      "sources": {
+        "own": 367,
+        "defaultLabel": 802
+      },
+      "shortened": 274,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 274
+    },
+    "ht": {
+      "names": 1073,
+      "sources": {
+        "own": 280,
+        "defaultLabel": 793
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "hu": {
+      "names": 3146,
+      "sources": {
+        "own": 2877,
+        "defaultLabel": 269
+      },
+      "shortened": 1024,
+      "keptLongToAvoidClash": 23,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "MT-45",
+          "MT-46"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1024
+    },
+    "hy": {
+      "names": 2765,
+      "sources": {
+        "own": 2765,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "ES-AS",
+          "ES-O"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "hyw": {
+      "names": 665,
+      "sources": {
+        "own": 665,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ES-GI",
+          "ES-L"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ia": {
+      "names": 1417,
+      "sources": {
+        "own": 767,
+        "defaultLabel": 650
+      },
+      "shortened": 469,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 469
+    },
+    "iba": {
+      "names": 941,
+      "sources": {
+        "own": 85,
+        "defaultLabel": 856
+      },
+      "shortened": 246,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 246
+    },
+    "id": {
+      "names": 4995,
+      "sources": {
+        "own": 4911,
+        "defaultLabel": 84
+      },
+      "shortened": 2789,
+      "keptLongToAvoidClash": 85,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "AZ-SA",
+          "AZ-SAK"
+        ],
+        [
+          "AZ-YE",
+          "AZ-YEV"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 2789
+    },
+    "ie": {
+      "names": 1242,
+      "sources": {
+        "own": 482,
+        "defaultLabel": 760
+      },
+      "shortened": 351,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 351
+    },
+    "ig": {
+      "names": 960,
+      "sources": {
+        "own": 154,
+        "defaultLabel": 806
+      },
+      "shortened": 266,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 266
+    },
+    "igl": {
+      "names": 892,
+      "sources": {
+        "own": 29,
+        "defaultLabel": 863
+      },
+      "shortened": 242,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 242
+    },
+    "ii": {
+      "names": 219,
+      "sources": {
+        "own": 219,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ik": {
+      "names": 956,
+      "sources": {
+        "own": 154,
+        "defaultLabel": 802
+      },
+      "shortened": 216,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 216
+    },
+    "ilo": {
+      "names": 1170,
+      "sources": {
+        "own": 413,
+        "defaultLabel": 757
+      },
+      "shortened": 257,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 257
+    },
+    "io": {
+      "names": 1754,
+      "sources": {
+        "own": 1167,
+        "defaultLabel": 587
+      },
+      "shortened": 610,
+      "keptLongToAvoidClash": 5,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 610
+    },
+    "is": {
+      "names": 1676,
+      "sources": {
+        "own": 1050,
+        "defaultLabel": 626
+      },
+      "shortened": 264,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 264
     },
     "it": {
+      "names": 5427,
       "sources": {
-        "it": 5362,
-        "en": 188,
-        "mul": 65
+        "own": 5362,
+        "defaultLabel": 65
       },
-      "shortened": 2543,
-      "keptLongToAvoidClash": 118,
+      "shortened": 2482,
+      "keptLongToAvoidClash": 113,
       "staleOverrides": [],
       "duplicates": [
         [
@@ -155,17 +4401,2171 @@
         ]
       ],
       "overrides": 2,
-      "fullNames": 2545
+      "fullNames": 2484
+    },
+    "iu": {
+      "names": 54,
+      "sources": {
+        "own": 54,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ja": {
+      "names": 5271,
+      "sources": {
+        "own": 5271,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "ES-P",
+          "ES-V"
+        ],
+        [
+          "FR-18",
+          "FR-32"
+        ],
+        [
+          "LV-025",
+          "LV-DGV"
+        ],
+        [
+          "LV-106",
+          "LV-VEN"
+        ],
+        [
+          "MK-47",
+          "MK-703"
+        ],
+        [
+          "MT-45",
+          "MT-46"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ],
+        [
+          "SI-064",
+          "SI-107"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "jam": {
+      "names": 939,
+      "sources": {
+        "own": 81,
+        "defaultLabel": 858
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "jv": {
+      "names": 1381,
+      "sources": {
+        "own": 687,
+        "defaultLabel": 694
+      },
+      "shortened": 358,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 358
+    },
+    "ka": {
+      "names": 3615,
+      "sources": {
+        "own": 3615,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "LV-074",
+          "LV-075"
+        ],
+        [
+          "MX-BCN",
+          "MX-BCS"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ],
+        [
+          "SC-13",
+          "SC-14"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "kaa": {
+      "names": 1066,
+      "sources": {
+        "own": 271,
+        "defaultLabel": 795
+      },
+      "shortened": 236,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 236
+    },
+    "kab": {
+      "names": 1039,
+      "sources": {
+        "own": 225,
+        "defaultLabel": 814
+      },
+      "shortened": 233,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 233
+    },
+    "kai": {
+      "names": 911,
+      "sources": {
+        "own": 43,
+        "defaultLabel": 868
+      },
+      "shortened": 223,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 223
+    },
+    "kbd": {
+      "names": 82,
+      "sources": {
+        "own": 72,
+        "defaultLabel": 10
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "kbp": {
+      "names": 927,
+      "sources": {
+        "own": 100,
+        "defaultLabel": 827
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "kcg": {
+      "names": 926,
+      "sources": {
+        "own": 72,
+        "defaultLabel": 854
+      },
+      "shortened": 240,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 240
+    },
+    "kg": {
+      "names": 1125,
+      "sources": {
+        "own": 296,
+        "defaultLabel": 829
+      },
+      "shortened": 230,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 230
+    },
+    "kge": {
+      "names": 963,
+      "sources": {
+        "own": 159,
+        "defaultLabel": 804
+      },
+      "shortened": 231,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 231
+    },
+    "kk": {
+      "names": 938,
+      "sources": {
+        "own": 938,
+        "defaultLabel": 0
+      },
+      "shortened": 13,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 13
+    },
+    "kk-arab": {
+      "names": 61,
+      "sources": {
+        "own": 60,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "kk-cyrl": {
+      "names": 163,
+      "sources": {
+        "own": 155,
+        "defaultLabel": 8
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "kk-latn": {
+      "names": 937,
+      "sources": {
+        "own": 76,
+        "defaultLabel": 861
+      },
+      "shortened": 225,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 225
+    },
+    "kl": {
+      "names": 955,
+      "sources": {
+        "own": 109,
+        "defaultLabel": 846
+      },
+      "shortened": 231,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 231
+    },
+    "km": {
+      "names": 360,
+      "sources": {
+        "own": 360,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-HA",
+          "CN-HI"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "kn": {
+      "names": 4064,
+      "sources": {
+        "own": 4064,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-HA",
+          "CN-HI",
+          "CN-HN"
+        ],
+        [
+          "CN-HB",
+          "CN-HE"
+        ],
+        [
+          "CN-SN",
+          "CN-SX"
+        ],
+        [
+          "FR-30",
+          "FR-33"
+        ],
+        [
+          "IQ-DA",
+          "IQ-NI"
+        ],
+        [
+          "IT-LC",
+          "IT-LU"
+        ],
+        [
+          "IT-NO",
+          "IT-NU"
+        ],
+        [
+          "IT-TO",
+          "IT-TR"
+        ],
+        [
+          "MM-12",
+          "MM-13"
+        ],
+        [
+          "UG-103",
+          "UG-318"
+        ],
+        [
+          "UG-227",
+          "UG-319"
+        ],
+        [
+          "UG-404",
+          "UG-407"
+        ],
+        [
+          "VE-L",
+          "VE-M"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "knc": {
+      "names": 927,
+      "sources": {
+        "own": 73,
+        "defaultLabel": 854
+      },
+      "shortened": 218,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 218
+    },
+    "ko": {
+      "names": 5171,
+      "sources": {
+        "own": 5171,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-SN",
+          "CN-SX"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ],
+        [
+          "SI-064",
+          "SI-107"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ko-kp": {
+      "names": 81,
+      "sources": {
+        "own": 80,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "koi": {
+      "names": 84,
+      "sources": {
+        "own": 74,
+        "defaultLabel": 10
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "krc": {
+      "names": 172,
+      "sources": {
+        "own": 162,
+        "defaultLabel": 10
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "krj": {
+      "names": 967,
+      "sources": {
+        "own": 111,
+        "defaultLabel": 856
+      },
+      "shortened": 231,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 231
+    },
+    "ks": {
+      "names": 329,
+      "sources": {
+        "own": 328,
+        "defaultLabel": 1
+      },
+      "shortened": 13,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 13
+    },
+    "ksh": {
+      "names": 904,
+      "sources": {
+        "own": 56,
+        "defaultLabel": 848
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "ku": {
+      "names": 1411,
+      "sources": {
+        "own": 752,
+        "defaultLabel": 659
+      },
+      "shortened": 173,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 173
+    },
+    "ku-arab": {
+      "names": 945,
+      "sources": {
+        "own": 105,
+        "defaultLabel": 840
+      },
+      "shortened": 198,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 198
+    },
+    "ku-latn": {
+      "names": 1025,
+      "sources": {
+        "own": 212,
+        "defaultLabel": 813
+      },
+      "shortened": 180,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 180
+    },
+    "kus": {
+      "names": 891,
+      "sources": {
+        "own": 19,
+        "defaultLabel": 872
+      },
+      "shortened": 245,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 245
+    },
+    "kv": {
+      "names": 142,
+      "sources": {
+        "own": 133,
+        "defaultLabel": 9
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "kw": {
+      "names": 1214,
+      "sources": {
+        "own": 507,
+        "defaultLabel": 707
+      },
+      "shortened": 328,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 328
+    },
+    "ky": {
+      "names": 782,
+      "sources": {
+        "own": 781,
+        "defaultLabel": 1
+      },
+      "shortened": 132,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 132
+    },
+    "la": {
+      "names": 2197,
+      "sources": {
+        "own": 1847,
+        "defaultLabel": 350
+      },
+      "shortened": 42,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "GR-A1",
+          "GR-I"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "IE-CE",
+          "IE-CN"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 42
+    },
+    "lad": {
+      "names": 1466,
+      "sources": {
+        "own": 896,
+        "defaultLabel": 570
+      },
+      "shortened": 266,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 266
+    },
+    "lb": {
+      "names": 1569,
+      "sources": {
+        "own": 918,
+        "defaultLabel": 651
+      },
+      "shortened": 437,
+      "keptLongToAvoidClash": 4,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 437
+    },
+    "lez": {
+      "names": 162,
+      "sources": {
+        "own": 153,
+        "defaultLabel": 9
+      },
+      "shortened": 8,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 8
+    },
+    "lfn": {
+      "names": 1109,
+      "sources": {
+        "own": 315,
+        "defaultLabel": 794
+      },
+      "shortened": 267,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 267
+    },
+    "lg": {
+      "names": 1000,
+      "sources": {
+        "own": 150,
+        "defaultLabel": 850
+      },
+      "shortened": 331,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 331
+    },
+    "li": {
+      "names": 1296,
+      "sources": {
+        "own": 604,
+        "defaultLabel": 692
+      },
+      "shortened": 251,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 251
+    },
+    "lij": {
+      "names": 1115,
+      "sources": {
+        "own": 377,
+        "defaultLabel": 738
+      },
+      "shortened": 240,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 240
+    },
+    "lld": {
+      "names": 1395,
+      "sources": {
+        "own": 667,
+        "defaultLabel": 728
+      },
+      "shortened": 426,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 426
+    },
+    "lmo": {
+      "names": 2195,
+      "sources": {
+        "own": 1606,
+        "defaultLabel": 589
+      },
+      "shortened": 604,
+      "keptLongToAvoidClash": 34,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "ID-PP",
+          "ID-PA"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 604
+    },
+    "ln": {
+      "names": 975,
+      "sources": {
+        "own": 119,
+        "defaultLabel": 856
+      },
+      "shortened": 240,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 240
+    },
+    "lo": {
+      "names": 314,
+      "sources": {
+        "own": 314,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "lrc": {
+      "names": 553,
+      "sources": {
+        "own": 552,
+        "defaultLabel": 1
+      },
+      "shortened": 28,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 28
+    },
+    "lt": {
+      "names": 4804,
+      "sources": {
+        "own": 4703,
+        "defaultLabel": 101
+      },
+      "shortened": 144,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "CV-CA",
+          "CV-CF"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ],
+        [
+          "PG-EBR",
+          "PG-WBK"
+        ],
+        [
+          "SY-DI",
+          "SY-RD"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 144
+    },
+    "lv": {
+      "names": 4663,
+      "sources": {
+        "own": 4588,
+        "defaultLabel": 75
+      },
+      "shortened": 269,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-06",
+          "BD-A"
+        ],
+        [
+          "BD-54",
+          "BD-E"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "DZ-12",
+          "DZ-42"
+        ],
+        [
+          "FR-01",
+          "FR-02"
+        ],
+        [
+          "FR-42",
+          "FR-PDL"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ],
+        [
+          "SY-DI",
+          "SY-RD"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 269
+    },
+    "lzh": {
+      "names": 331,
+      "sources": {
+        "own": 329,
+        "defaultLabel": 2
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "mad": {
+      "names": 907,
+      "sources": {
+        "own": 72,
+        "defaultLabel": 835
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "mag": {
+      "names": 101,
+      "sources": {
+        "own": 100,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "mai": {
+      "names": 173,
+      "sources": {
+        "own": 172,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "mdf": {
+      "names": 306,
+      "sources": {
+        "own": 306,
+        "defaultLabel": 0
+      },
+      "shortened": 6,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 6
+    },
+    "mg": {
+      "names": 1378,
+      "sources": {
+        "own": 664,
+        "defaultLabel": 714
+      },
+      "shortened": 349,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 349
+    },
+    "mhr": {
+      "names": 253,
+      "sources": {
+        "own": 251,
+        "defaultLabel": 2
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "mi": {
+      "names": 1065,
+      "sources": {
+        "own": 276,
+        "defaultLabel": 789
+      },
+      "shortened": 248,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 248
+    },
+    "min": {
+      "names": 1494,
+      "sources": {
+        "own": 758,
+        "defaultLabel": 736
+      },
+      "shortened": 579,
+      "keptLongToAvoidClash": 8,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 579
+    },
+    "mk": {
+      "names": 2696,
+      "sources": {
+        "own": 2696,
+        "defaultLabel": 0
+      },
+      "shortened": 212,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "LV-041",
+          "LV-JEL"
+        ],
+        [
+          "LV-042",
+          "LV-JKB"
+        ],
+        [
+          "LV-077",
+          "LV-REZ"
+        ],
+        [
+          "LV-106",
+          "LV-VEN"
+        ],
+        [
+          "LV-113",
+          "LV-VMR"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 212
+    },
+    "ml": {
+      "names": 711,
+      "sources": {
+        "own": 711,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-HA",
+          "CN-HN"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "mn": {
+      "names": 900,
+      "sources": {
+        "own": 899,
+        "defaultLabel": 1
+      },
+      "shortened": 143,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 143
+    },
+    "mnc": {
+      "names": 88,
+      "sources": {
+        "own": 88,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "mni": {
+      "names": 198,
+      "sources": {
+        "own": 198,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-HA",
+          "CN-HN"
+        ],
+        [
+          "CN-HB",
+          "CN-HE"
+        ],
+        [
+          "CN-JS",
+          "CN-JX"
+        ],
+        [
+          "CN-SN",
+          "CN-SX"
+        ],
+        [
+          "JP-25",
+          "JP-41"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "mo": {
+      "names": 942,
+      "sources": {
+        "own": 67,
+        "defaultLabel": 875
+      },
+      "shortened": 234,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 234
+    },
+    "mos": {
+      "names": 910,
+      "sources": {
+        "own": 40,
+        "defaultLabel": 870
+      },
+      "shortened": 243,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 243
+    },
+    "mr": {
+      "names": 4107,
+      "sources": {
+        "own": 4107,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-HA",
+          "CN-HN"
+        ],
+        [
+          "CN-HB",
+          "CN-HE"
+        ],
+        [
+          "FR-19",
+          "FR-23"
+        ],
+        [
+          "IQ-DA",
+          "IQ-NI"
+        ],
+        [
+          "KZ-19",
+          "KZ-75",
+          "KZ-ALA",
+          "KZ-ALM"
+        ],
+        [
+          "UG-103",
+          "UG-318"
+        ],
+        [
+          "UG-227",
+          "UG-319"
+        ],
+        [
+          "UG-404",
+          "UG-407"
+        ],
+        [
+          "VE-L",
+          "VE-M"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "mrj": {
+      "names": 347,
+      "sources": {
+        "own": 339,
+        "defaultLabel": 8
+      },
+      "shortened": 4,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 4
+    },
+    "ms": {
+      "names": 4534,
+      "sources": {
+        "own": 4377,
+        "defaultLabel": 157
+      },
+      "shortened": 2385,
+      "keptLongToAvoidClash": 20,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "AZ-YE",
+          "AZ-YEV"
+        ],
+        [
+          "CZ-41",
+          "CZ-412"
+        ],
+        [
+          "CZ-42",
+          "CZ-427"
+        ],
+        [
+          "CZ-51",
+          "CZ-513"
+        ],
+        [
+          "CZ-52",
+          "CZ-521"
+        ],
+        [
+          "CZ-53",
+          "CZ-532"
+        ],
+        [
+          "CZ-71",
+          "CZ-712"
+        ],
+        [
+          "CZ-72",
+          "CZ-724"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 2385
+    },
+    "ms-arab": {
+      "names": 74,
+      "sources": {
+        "own": 73,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "mt": {
+      "names": 1353,
+      "sources": {
+        "own": 593,
+        "defaultLabel": 760
+      },
+      "shortened": 292,
+      "keptLongToAvoidClash": 4,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "MT-45",
+          "MT-46"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 292
+    },
+    "mwl": {
+      "names": 966,
+      "sources": {
+        "own": 116,
+        "defaultLabel": 850
+      },
+      "shortened": 248,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 248
+    },
+    "my": {
+      "names": 388,
+      "sources": {
+        "own": 388,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "myv": {
+      "names": 274,
+      "sources": {
+        "own": 272,
+        "defaultLabel": 2
+      },
+      "shortened": 34,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HU-VE",
+          "HU-VM"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 34
+    },
+    "mzn": {
+      "names": 1158,
+      "sources": {
+        "own": 1157,
+        "defaultLabel": 1
+      },
+      "shortened": 75,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 75
+    },
+    "na": {
+      "names": 958,
+      "sources": {
+        "own": 144,
+        "defaultLabel": 814
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "GB-ENG",
+          "GB-UKM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "nah": {
+      "names": 1092,
+      "sources": {
+        "own": 358,
+        "defaultLabel": 734
+      },
+      "shortened": 248,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 248
+    },
+    "nan": {
+      "names": 4033,
+      "sources": {
+        "own": 3866,
+        "defaultLabel": 167
+      },
+      "shortened": 2300,
+      "keptLongToAvoidClash": 71,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HU-VE",
+          "HU-VM"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 2300
+    },
+    "nan-hani": {
+      "names": 35,
+      "sources": {
+        "own": 29,
+        "defaultLabel": 6
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "nan-hant": {
+      "names": 35,
+      "sources": {
+        "own": 25,
+        "defaultLabel": 10
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "nan-latn-pehoeji": {
+      "names": 902,
+      "sources": {
+        "own": 30,
+        "defaultLabel": 872
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "nan-latn-tailo": {
+      "names": 902,
+      "sources": {
+        "own": 30,
+        "defaultLabel": 872
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "nap": {
+      "names": 963,
+      "sources": {
+        "own": 137,
+        "defaultLabel": 826
+      },
+      "shortened": 242,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 242
     },
     "nb": {
+      "names": 4910,
       "sources": {
-        "nb": 4821,
-        "en": 704,
-        "mul": 89,
-        "it": 1
+        "own": 4821,
+        "defaultLabel": 89
       },
-      "shortened": 1327,
-      "keptLongToAvoidClash": 81,
+      "shortened": 885,
+      "keptLongToAvoidClash": 23,
       "staleOverrides": [],
       "duplicates": [
         [
@@ -233,16 +6633,4445 @@
           "HU-VM"
         ],
         [
-          "LA-VI",
-          "LA-VT"
-        ],
-        [
           "MT-12",
           "MT-18"
         ]
       ],
       "overrides": 1,
-      "fullNames": 1326
+      "fullNames": 884
+    },
+    "nds": {
+      "names": 1228,
+      "sources": {
+        "own": 501,
+        "defaultLabel": 727
+      },
+      "shortened": 330,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 330
+    },
+    "nds-nl": {
+      "names": 964,
+      "sources": {
+        "own": 186,
+        "defaultLabel": 778
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "ne": {
+      "names": 504,
+      "sources": {
+        "own": 503,
+        "defaultLabel": 1
+      },
+      "shortened": 3,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-HA",
+          "CN-HN"
+        ],
+        [
+          "CN-JS",
+          "CN-JX"
+        ],
+        [
+          "JP-25",
+          "JP-41"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 3
+    },
+    "new": {
+      "names": 322,
+      "sources": {
+        "own": 321,
+        "defaultLabel": 1
+      },
+      "shortened": 5,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 5
+    },
+    "nl": {
+      "names": 5420,
+      "sources": {
+        "own": 5344,
+        "defaultLabel": 76
+      },
+      "shortened": 505,
+      "keptLongToAvoidClash": 25,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "AZ-SA",
+          "AZ-SAK"
+        ],
+        [
+          "AZ-YE",
+          "AZ-YEV"
+        ],
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "BD-13",
+          "BD-C"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "BD-34",
+          "BD-H"
+        ],
+        [
+          "BD-54",
+          "BD-E"
+        ],
+        [
+          "BD-55",
+          "BD-F"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "CI-03",
+          "CI-SV"
+        ],
+        [
+          "CI-04",
+          "CI-VB"
+        ],
+        [
+          "CI-08",
+          "CI-ZZ"
+        ],
+        [
+          "CI-09",
+          "CI-BS"
+        ],
+        [
+          "CI-10",
+          "CI-DN"
+        ],
+        [
+          "EE-205",
+          "EE-39"
+        ],
+        [
+          "GN-FA",
+          "GN-MM"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "KG-GO",
+          "KG-O"
+        ],
+        [
+          "LA-VI",
+          "LA-VT"
+        ],
+        [
+          "LT-03",
+          "LT-AL"
+        ],
+        [
+          "LT-15",
+          "LT-16",
+          "LT-KU"
+        ],
+        [
+          "LT-21",
+          "LT-KL"
+        ],
+        [
+          "LT-25",
+          "LT-MR"
+        ],
+        [
+          "LT-33",
+          "LT-PN"
+        ],
+        [
+          "LT-44",
+          "LT-SA"
+        ],
+        [
+          "LT-50",
+          "LT-TA"
+        ],
+        [
+          "LT-51",
+          "LT-TE"
+        ],
+        [
+          "LT-54",
+          "LT-UT"
+        ],
+        [
+          "LT-58",
+          "LT-VL"
+        ],
+        [
+          "MK-47",
+          "MK-703"
+        ],
+        [
+          "NI-GR",
+          "NI-MN"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ],
+        [
+          "SC-13",
+          "SC-14"
+        ],
+        [
+          "TW-CYI",
+          "TW-CYQ"
+        ],
+        [
+          "TW-HSQ",
+          "TW-HSZ"
+        ],
+        [
+          "UZ-TK",
+          "UZ-TO"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 505
+    },
+    "nn": {
+      "names": 3073,
+      "sources": {
+        "own": 2743,
+        "defaultLabel": 330
+      },
+      "shortened": 1285,
+      "keptLongToAvoidClash": 52,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1285
+    },
+    "nov": {
+      "names": 1058,
+      "sources": {
+        "own": 227,
+        "defaultLabel": 831
+      },
+      "shortened": 254,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 254
+    },
+    "nqo": {
+      "names": 90,
+      "sources": {
+        "own": 90,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "nrm": {
+      "names": 967,
+      "sources": {
+        "own": 130,
+        "defaultLabel": 837
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "nso": {
+      "names": 896,
+      "sources": {
+        "own": 35,
+        "defaultLabel": 861
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "nup": {
+      "names": 903,
+      "sources": {
+        "own": 40,
+        "defaultLabel": 863
+      },
+      "shortened": 248,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 248
+    },
+    "nv": {
+      "names": 942,
+      "sources": {
+        "own": 123,
+        "defaultLabel": 819
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "ny": {
+      "names": 940,
+      "sources": {
+        "own": 73,
+        "defaultLabel": 867
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "oc": {
+      "names": 1947,
+      "sources": {
+        "own": 1431,
+        "defaultLabel": 516
+      },
+      "shortened": 358,
+      "keptLongToAvoidClash": 2,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CI-08",
+          "CI-ZZ"
+        ],
+        [
+          "ES-AS",
+          "ES-O"
+        ],
+        [
+          "ES-NA",
+          "ES-NC"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "PH-02",
+          "PH-CAG"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 358
+    },
+    "olo": {
+      "names": 974,
+      "sources": {
+        "own": 124,
+        "defaultLabel": 850
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "om": {
+      "names": 899,
+      "sources": {
+        "own": 30,
+        "defaultLabel": 869
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "or": {
+      "names": 99,
+      "sources": {
+        "own": 99,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "os": {
+      "names": 2245,
+      "sources": {
+        "own": 1831,
+        "defaultLabel": 414
+      },
+      "shortened": 83,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 83
+    },
+    "pa": {
+      "names": 558,
+      "sources": {
+        "own": 558,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CN-SN",
+          "CN-SX"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "pag": {
+      "names": 941,
+      "sources": {
+        "own": 77,
+        "defaultLabel": 864
+      },
+      "shortened": 230,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 230
+    },
+    "pam": {
+      "names": 1450,
+      "sources": {
+        "own": 728,
+        "defaultLabel": 722
+      },
+      "shortened": 385,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 385
+    },
+    "pap": {
+      "names": 1088,
+      "sources": {
+        "own": 300,
+        "defaultLabel": 788
+      },
+      "shortened": 231,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 231
+    },
+    "pcd": {
+      "names": 993,
+      "sources": {
+        "own": 209,
+        "defaultLabel": 784
+      },
+      "shortened": 223,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 223
+    },
+    "pcm": {
+      "names": 931,
+      "sources": {
+        "own": 75,
+        "defaultLabel": 856
+      },
+      "shortened": 280,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "MG-F",
+          "MG-T"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 280
+    },
+    "pdc": {
+      "names": 911,
+      "sources": {
+        "own": 72,
+        "defaultLabel": 839
+      },
+      "shortened": 226,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 226
+    },
+    "pfl": {
+      "names": 891,
+      "sources": {
+        "own": 31,
+        "defaultLabel": 860
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "pi": {
+      "names": 54,
+      "sources": {
+        "own": 53,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "pih": {
+      "names": 949,
+      "sources": {
+        "own": 96,
+        "defaultLabel": 853
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "pl": {
+      "names": 5304,
+      "sources": {
+        "own": 5236,
+        "defaultLabel": 68
+      },
+      "shortened": 1641,
+      "keptLongToAvoidClash": 28,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "BD-34",
+          "BD-H"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "LA-XN",
+          "LA-XS"
+        ],
+        [
+          "LV-113",
+          "LV-VMR"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ],
+        [
+          "NI-GR",
+          "NI-MN"
+        ],
+        [
+          "SC-13",
+          "SC-14"
+        ],
+        [
+          "TW-CYI",
+          "TW-CYQ"
+        ],
+        [
+          "TW-HSQ",
+          "TW-HSZ"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1641
+    },
+    "pms": {
+      "names": 1271,
+      "sources": {
+        "own": 624,
+        "defaultLabel": 647
+      },
+      "shortened": 248,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "ID-PP",
+          "ID-PA"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 248
+    },
+    "pnb": {
+      "names": 2524,
+      "sources": {
+        "own": 2524,
+        "defaultLabel": 0
+      },
+      "shortened": 61,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "KZ-15",
+          "KZ-31",
+          "KZ-ZHA"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 61
+    },
+    "prg": {
+      "names": 877,
+      "sources": {
+        "own": 8,
+        "defaultLabel": 869
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "ps": {
+      "names": 660,
+      "sources": {
+        "own": 659,
+        "defaultLabel": 1
+      },
+      "shortened": 12,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 12
+    },
+    "pt": {
+      "names": 5091,
+      "sources": {
+        "own": 5003,
+        "defaultLabel": 88
+      },
+      "shortened": 649,
+      "keptLongToAvoidClash": 7,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-SA",
+          "AZ-SAK"
+        ],
+        [
+          "AZ-YEV",
+          "AZ-YE"
+        ],
+        [
+          "BD-06",
+          "BD-A"
+        ],
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "BD-13",
+          "BD-C"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "BD-54",
+          "BD-E"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "CI-09",
+          "CI-BS"
+        ],
+        [
+          "CI-10",
+          "CI-DN"
+        ],
+        [
+          "CZ-41",
+          "CZ-412"
+        ],
+        [
+          "CZ-42",
+          "CZ-427"
+        ],
+        [
+          "CZ-51",
+          "CZ-513"
+        ],
+        [
+          "CZ-52",
+          "CZ-521"
+        ],
+        [
+          "CZ-53",
+          "CZ-532"
+        ],
+        [
+          "CZ-71",
+          "CZ-712"
+        ],
+        [
+          "CZ-72",
+          "CZ-724"
+        ],
+        [
+          "GN-B",
+          "GN-BK"
+        ],
+        [
+          "GN-F",
+          "GN-FA"
+        ],
+        [
+          "GN-L",
+          "GN-LA"
+        ],
+        [
+          "GN-M",
+          "GN-MM"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "KG-GO",
+          "KG-O"
+        ],
+        [
+          "KZ-19",
+          "KZ-75",
+          "KZ-ALA",
+          "KZ-ALM"
+        ],
+        [
+          "LA-VI",
+          "LA-VT"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 649
+    },
+    "pt-br": {
+      "names": 2135,
+      "sources": {
+        "own": 1583,
+        "defaultLabel": 552
+      },
+      "shortened": 402,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "KZ-19",
+          "KZ-75",
+          "KZ-ALA",
+          "KZ-ALM"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 402
+    },
+    "qu": {
+      "names": 1447,
+      "sources": {
+        "own": 829,
+        "defaultLabel": 618
+      },
+      "shortened": 631,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 631
+    },
+    "qug": {
+      "names": 893,
+      "sources": {
+        "own": 21,
+        "defaultLabel": 872
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "rgn": {
+      "names": 878,
+      "sources": {
+        "own": 7,
+        "defaultLabel": 871
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "rm": {
+      "names": 998,
+      "sources": {
+        "own": 225,
+        "defaultLabel": 773
+      },
+      "shortened": 243,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 243
+    },
+    "rmy": {
+      "names": 923,
+      "sources": {
+        "own": 105,
+        "defaultLabel": 818
+      },
+      "shortened": 226,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 226
+    },
+    "rn": {
+      "names": 890,
+      "sources": {
+        "own": 41,
+        "defaultLabel": 849
+      },
+      "shortened": 241,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 241
+    },
+    "ro": {
+      "names": 4085,
+      "sources": {
+        "own": 3903,
+        "defaultLabel": 182
+      },
+      "shortened": 1797,
+      "keptLongToAvoidClash": 36,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "CF-HS",
+          "CF-LB"
+        ],
+        [
+          "CZ-42",
+          "CZ-427"
+        ],
+        [
+          "CZ-51",
+          "CZ-513"
+        ],
+        [
+          "CZ-52",
+          "CZ-521"
+        ],
+        [
+          "CZ-72",
+          "CZ-724"
+        ],
+        [
+          "GH-CP",
+          "GH-EP"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1797
+    },
+    "roa-tara": {
+      "names": 1010,
+      "sources": {
+        "own": 180,
+        "defaultLabel": 830
+      },
+      "shortened": 276,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 276
+    },
+    "ru": {
+      "names": 5459,
+      "sources": {
+        "own": 5459,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-06",
+          "BD-A"
+        ],
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "BD-13",
+          "BD-C"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "BD-34",
+          "BD-H"
+        ],
+        [
+          "BD-54",
+          "BD-E"
+        ],
+        [
+          "BD-55",
+          "BD-F"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "CI-01",
+          "CI-LG"
+        ],
+        [
+          "CI-03",
+          "CI-SV"
+        ],
+        [
+          "CI-04",
+          "CI-VB"
+        ],
+        [
+          "CI-07",
+          "CI-LC"
+        ],
+        [
+          "CI-08",
+          "CI-ZZ"
+        ],
+        [
+          "CI-10",
+          "CI-DN"
+        ],
+        [
+          "EE-205",
+          "EE-39"
+        ],
+        [
+          "ES-AS",
+          "ES-O"
+        ],
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "ES-M",
+          "ES-MD"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "GB-GBN",
+          "GB-UKM"
+        ],
+        [
+          "GN-B",
+          "GN-BK"
+        ],
+        [
+          "GN-D",
+          "GN-KD"
+        ],
+        [
+          "GN-F",
+          "GN-FA"
+        ],
+        [
+          "GN-K",
+          "GN-KA"
+        ],
+        [
+          "GN-L",
+          "GN-LA"
+        ],
+        [
+          "GN-M",
+          "GN-MM"
+        ],
+        [
+          "GN-N",
+          "GN-NZ"
+        ],
+        [
+          "GR-A1",
+          "GR-I"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "LA-VI",
+          "LA-VT"
+        ],
+        [
+          "LV-074",
+          "LV-075"
+        ],
+        [
+          "MK-47",
+          "MK-703"
+        ],
+        [
+          "MZ-L",
+          "MZ-MPM"
+        ],
+        [
+          "NI-GR",
+          "NI-MN"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ],
+        [
+          "SY-DI",
+          "SY-RD"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "rue": {
+      "names": 271,
+      "sources": {
+        "own": 271,
+        "defaultLabel": 0
+      },
+      "shortened": 14,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 14
+    },
+    "rup": {
+      "names": 992,
+      "sources": {
+        "own": 176,
+        "defaultLabel": 816
+      },
+      "shortened": 226,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 226
+    },
+    "rw": {
+      "names": 959,
+      "sources": {
+        "own": 133,
+        "defaultLabel": 826
+      },
+      "shortened": 234,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 234
+    },
+    "ryu": {
+      "names": 72,
+      "sources": {
+        "own": 43,
+        "defaultLabel": 29
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "sa": {
+      "names": 161,
+      "sources": {
+        "own": 160,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "sah": {
+      "names": 1137,
+      "sources": {
+        "own": 342,
+        "defaultLabel": 795
+      },
+      "shortened": 230,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 230
+    },
+    "sat": {
+      "names": 376,
+      "sources": {
+        "own": 376,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "sc": {
+      "names": 1188,
+      "sources": {
+        "own": 443,
+        "defaultLabel": 745
+      },
+      "shortened": 296,
+      "keptLongToAvoidClash": 2,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 296
+    },
+    "scn": {
+      "names": 1276,
+      "sources": {
+        "own": 559,
+        "defaultLabel": 717
+      },
+      "shortened": 247,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 247
+    },
+    "sco": {
+      "names": 2803,
+      "sources": {
+        "own": 2427,
+        "defaultLabel": 376
+      },
+      "shortened": 1331,
+      "keptLongToAvoidClash": 37,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1331
+    },
+    "sd": {
+      "names": 573,
+      "sources": {
+        "own": 572,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "se": {
+      "names": 1549,
+      "sources": {
+        "own": 949,
+        "defaultLabel": 600
+      },
+      "shortened": 444,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 444
+    },
+    "sg": {
+      "names": 892,
+      "sources": {
+        "own": 26,
+        "defaultLabel": 866
+      },
+      "shortened": 235,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 235
+    },
+    "sgs": {
+      "names": 1090,
+      "sources": {
+        "own": 331,
+        "defaultLabel": 759
+      },
+      "shortened": 206,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 206
+    },
+    "sh": {
+      "names": 3006,
+      "sources": {
+        "own": 2743,
+        "defaultLabel": 263
+      },
+      "shortened": 403,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 403
+    },
+    "shn": {
+      "names": 102,
+      "sources": {
+        "own": 102,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "MM-11",
+          "MM-14"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "si": {
+      "names": 4091,
+      "sources": {
+        "own": 4091,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AU-SA",
+          "AU-WA"
+        ],
+        [
+          "CN-HA",
+          "CN-HN"
+        ],
+        [
+          "CN-HB",
+          "CN-HE"
+        ],
+        [
+          "CN-SN",
+          "CN-SX"
+        ],
+        [
+          "CV-CA",
+          "CV-CF"
+        ],
+        [
+          "IQ-DA",
+          "IQ-NI"
+        ],
+        [
+          "LV-074",
+          "LV-075"
+        ],
+        [
+          "LV-101",
+          "LV-108"
+        ],
+        [
+          "MK-307",
+          "MK-505"
+        ],
+        [
+          "NR-02",
+          "NR-04"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ],
+        [
+          "UG-227",
+          "UG-319"
+        ],
+        [
+          "UG-404",
+          "UG-407"
+        ],
+        [
+          "VN-03",
+          "VN-73"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "sk": {
+      "names": 2340,
+      "sources": {
+        "own": 1881,
+        "defaultLabel": 459
+      },
+      "shortened": 287,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "BD-13",
+          "BD-C"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "BG-22",
+          "BG-23"
+        ],
+        [
+          "ES-AS",
+          "ES-O"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 287
+    },
+    "skr": {
+      "names": 28,
+      "sources": {
+        "own": 27,
+        "defaultLabel": 1
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "sl": {
+      "names": 3833,
+      "sources": {
+        "own": 3613,
+        "defaultLabel": 220
+      },
+      "shortened": 1162,
+      "keptLongToAvoidClash": 16,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "CN-SN",
+          "CN-SX"
+        ],
+        [
+          "FR-42",
+          "FR-PDL"
+        ],
+        [
+          "GN-B",
+          "GN-BK"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1162
+    },
+    "sm": {
+      "names": 943,
+      "sources": {
+        "own": 101,
+        "defaultLabel": 842
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "smn": {
+      "names": 1062,
+      "sources": {
+        "own": 270,
+        "defaultLabel": 792
+      },
+      "shortened": 253,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 253
+    },
+    "sms": {
+      "names": 963,
+      "sources": {
+        "own": 133,
+        "defaultLabel": 830
+      },
+      "shortened": 237,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 237
+    },
+    "sn": {
+      "names": 961,
+      "sources": {
+        "own": 108,
+        "defaultLabel": 853
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "so": {
+      "names": 1081,
+      "sources": {
+        "own": 283,
+        "defaultLabel": 798
+      },
+      "shortened": 294,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 294
+    },
+    "sq": {
+      "names": 1947,
+      "sources": {
+        "own": 1367,
+        "defaultLabel": 580
+      },
+      "shortened": 304,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "AZ-SA",
+          "AZ-SAK"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 304
+    },
+    "sr": {
+      "names": 2866,
+      "sources": {
+        "own": 2866,
+        "defaultLabel": 0
+      },
+      "shortened": 473,
+      "keptLongToAvoidClash": 15,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "FR-01",
+          "FR-02"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "IS-1",
+          "IS-RKV"
+        ],
+        [
+          "MZ-L",
+          "MZ-MPM"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 473
+    },
+    "sr-cyrl": {
+      "names": 909,
+      "sources": {
+        "own": 907,
+        "defaultLabel": 2
+      },
+      "shortened": 235,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "IS-1",
+          "IS-RKV"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 235
+    },
+    "sr-latn": {
+      "names": 1610,
+      "sources": {
+        "own": 878,
+        "defaultLabel": 732
+      },
+      "shortened": 420,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 420
+    },
+    "srn": {
+      "names": 901,
+      "sources": {
+        "own": 34,
+        "defaultLabel": 867
+      },
+      "shortened": 238,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 238
+    },
+    "ss": {
+      "names": 896,
+      "sources": {
+        "own": 28,
+        "defaultLabel": 868
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "st": {
+      "names": 916,
+      "sources": {
+        "own": 56,
+        "defaultLabel": 860
+      },
+      "shortened": 235,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 235
+    },
+    "stq": {
+      "names": 966,
+      "sources": {
+        "own": 165,
+        "defaultLabel": 801
+      },
+      "shortened": 241,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 241
+    },
+    "su": {
+      "names": 1252,
+      "sources": {
+        "own": 450,
+        "defaultLabel": 802
+      },
+      "shortened": 419,
+      "keptLongToAvoidClash": 4,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 419
+    },
+    "sv": {
+      "names": 5321,
+      "sources": {
+        "own": 5248,
+        "defaultLabel": 73
+      },
+      "shortened": 676,
+      "keptLongToAvoidClash": 40,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-LA",
+          "AZ-LAN"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "AZ-SA",
+          "AZ-SAK"
+        ],
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "BD-13",
+          "BD-C"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "BD-54",
+          "BD-E"
+        ],
+        [
+          "BD-55",
+          "BD-F"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "BG-22",
+          "BG-23"
+        ],
+        [
+          "CI-03",
+          "CI-SV"
+        ],
+        [
+          "CI-04",
+          "CI-VB"
+        ],
+        [
+          "CI-07",
+          "CI-LC"
+        ],
+        [
+          "CI-09",
+          "CI-BS"
+        ],
+        [
+          "CI-10",
+          "CI-DN"
+        ],
+        [
+          "CZ-41",
+          "CZ-412"
+        ],
+        [
+          "CZ-42",
+          "CZ-427"
+        ],
+        [
+          "CZ-51",
+          "CZ-513"
+        ],
+        [
+          "CZ-52",
+          "CZ-521"
+        ],
+        [
+          "CZ-53",
+          "CZ-532"
+        ],
+        [
+          "CZ-71",
+          "CZ-712"
+        ],
+        [
+          "CZ-72",
+          "CZ-724"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "KG-GO",
+          "KG-O"
+        ],
+        [
+          "KZ-19",
+          "KZ-75",
+          "KZ-ALA",
+          "KZ-ALM"
+        ],
+        [
+          "LT-20",
+          "LT-KL"
+        ],
+        [
+          "LT-43",
+          "LT-SA"
+        ],
+        [
+          "LT-57",
+          "LT-VL"
+        ],
+        [
+          "MK-47",
+          "MK-703"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ],
+        [
+          "UZ-TK",
+          "UZ-TO"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 676
+    },
+    "sw": {
+      "names": 2438,
+      "sources": {
+        "own": 1976,
+        "defaultLabel": 462
+      },
+      "shortened": 994,
+      "keptLongToAvoidClash": 21,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 994
+    },
+    "syl": {
+      "names": 44,
+      "sources": {
+        "own": 44,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "szl": {
+      "names": 1124,
+      "sources": {
+        "own": 332,
+        "defaultLabel": 792
+      },
+      "shortened": 226,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "MT-45",
+          "MT-46"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 226
+    },
+    "szy": {
+      "names": 924,
+      "sources": {
+        "own": 57,
+        "defaultLabel": 867
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "ta": {
+      "names": 4291,
+      "sources": {
+        "own": 4291,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-BE",
+          "ID-JA",
+          "ID-JB",
+          "ID-RI"
+        ],
+        [
+          "IT-LC",
+          "IT-LU"
+        ],
+        [
+          "IT-NO",
+          "IT-NU"
+        ],
+        [
+          "IT-TO",
+          "IT-TR"
+        ],
+        [
+          "MT-12",
+          "MT-16"
+        ],
+        [
+          "NR-02",
+          "NR-04"
+        ],
+        [
+          "UG-103",
+          "UG-319"
+        ],
+        [
+          "UG-304",
+          "UG-325"
+        ],
+        [
+          "UG-404",
+          "UG-407"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "tcy": {
+      "names": 50,
+      "sources": {
+        "own": 50,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "te": {
+      "names": 4121,
+      "sources": {
+        "own": 4121,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CM-NW",
+          "CM-SW"
+        ],
+        [
+          "CN-HA",
+          "CN-HI",
+          "CN-HN"
+        ],
+        [
+          "CN-HB",
+          "CN-HE"
+        ],
+        [
+          "CN-JS",
+          "CN-JX"
+        ],
+        [
+          "CN-SN",
+          "CN-SX"
+        ],
+        [
+          "FR-30",
+          "FR-33"
+        ],
+        [
+          "GB-ELN",
+          "GB-WLN"
+        ],
+        [
+          "IQ-DA",
+          "IQ-NI"
+        ],
+        [
+          "IT-LC",
+          "IT-LU"
+        ],
+        [
+          "IT-PN",
+          "IT-TV"
+        ],
+        [
+          "IT-TO",
+          "IT-TR"
+        ],
+        [
+          "LV-101",
+          "LV-108"
+        ],
+        [
+          "SI-139",
+          "SI-141"
+        ],
+        [
+          "UG-103",
+          "UG-318"
+        ],
+        [
+          "UG-117",
+          "UG-220"
+        ],
+        [
+          "UG-227",
+          "UG-319"
+        ],
+        [
+          "UG-404",
+          "UG-407"
+        ],
+        [
+          "VE-L",
+          "VE-M"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "tet": {
+      "names": 981,
+      "sources": {
+        "own": 156,
+        "defaultLabel": 825
+      },
+      "shortened": 230,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 230
+    },
+    "tg": {
+      "names": 1740,
+      "sources": {
+        "own": 1740,
+        "defaultLabel": 0
+      },
+      "shortened": 535,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 535
+    },
+    "tg-cyrl": {
+      "names": 117,
+      "sources": {
+        "own": 107,
+        "defaultLabel": 10
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "tg-latn": {
+      "names": 1429,
+      "sources": {
+        "own": 657,
+        "defaultLabel": 772
+      },
+      "shortened": 460,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 460
+    },
+    "th": {
+      "names": 4369,
+      "sources": {
+        "own": 4369,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "CN-JS",
+          "CN-JX"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ti": {
+      "names": 20,
+      "sources": {
+        "own": 20,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "tig": {
+      "names": 5,
+      "sources": {
+        "own": 5,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "tk": {
+      "names": 1015,
+      "sources": {
+        "own": 252,
+        "defaultLabel": 763
+      },
+      "shortened": 160,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 160
+    },
+    "tl": {
+      "names": 1888,
+      "sources": {
+        "own": 1337,
+        "defaultLabel": 551
+      },
+      "shortened": 616,
+      "keptLongToAvoidClash": 5,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 616
+    },
+    "tly": {
+      "names": 1067,
+      "sources": {
+        "own": 263,
+        "defaultLabel": 804
+      },
+      "shortened": 235,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 235
+    },
+    "tn": {
+      "names": 917,
+      "sources": {
+        "own": 49,
+        "defaultLabel": 868
+      },
+      "shortened": 231,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 231
+    },
+    "to": {
+      "names": 989,
+      "sources": {
+        "own": 180,
+        "defaultLabel": 809
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "tok": {
+      "names": 1206,
+      "sources": {
+        "own": 535,
+        "defaultLabel": 671
+      },
+      "shortened": 203,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 203
+    },
+    "tpi": {
+      "names": 950,
+      "sources": {
+        "own": 96,
+        "defaultLabel": 854
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "tr": {
+      "names": 5046,
+      "sources": {
+        "own": 4934,
+        "defaultLabel": 112
+      },
+      "shortened": 1556,
+      "keptLongToAvoidClash": 29,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-34",
+          "BD-H"
+        ],
+        [
+          "BD-55",
+          "BD-F"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PB",
+          "ID-PP"
+        ],
+        [
+          "MK-47",
+          "MK-703"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1556
+    },
+    "tt": {
+      "names": 1424,
+      "sources": {
+        "own": 1424,
+        "defaultLabel": 0
+      },
+      "shortened": 61,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "MX-CMX",
+          "MX-MEX"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 61
+    },
+    "tum": {
+      "names": 1163,
+      "sources": {
+        "own": 339,
+        "defaultLabel": 824
+      },
+      "shortened": 381,
+      "keptLongToAvoidClash": 2,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 381
+    },
+    "tw": {
+      "names": 924,
+      "sources": {
+        "own": 63,
+        "defaultLabel": 861
+      },
+      "shortened": 234,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 234
+    },
+    "udm": {
+      "names": 215,
+      "sources": {
+        "own": 210,
+        "defaultLabel": 5
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "ug": {
+      "names": 1174,
+      "sources": {
+        "own": 450,
+        "defaultLabel": 724
+      },
+      "shortened": 169,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 169
+    },
+    "uk": {
+      "names": 5204,
+      "sources": {
+        "own": 5204,
+        "defaultLabel": 0
+      },
+      "shortened": 161,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-06",
+          "BD-A"
+        ],
+        [
+          "BD-10",
+          "BD-B"
+        ],
+        [
+          "BD-27",
+          "BD-D"
+        ],
+        [
+          "BD-55",
+          "BD-F"
+        ],
+        [
+          "CI-09",
+          "CI-BS"
+        ],
+        [
+          "ES-AS",
+          "ES-O"
+        ],
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "ES-V",
+          "ES-VC"
+        ],
+        [
+          "GN-B",
+          "GN-BK"
+        ],
+        [
+          "GN-L",
+          "GN-LA"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "MK-47",
+          "MK-703"
+        ],
+        [
+          "NP-KA",
+          "NP-P6"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ],
+        [
+          "SY-DI",
+          "SY-RD"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 161
+    },
+    "ur": {
+      "names": 5157,
+      "sources": {
+        "own": 5157,
+        "defaultLabel": 0
+      },
+      "shortened": 48,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-PB",
+          "ID-PP"
+        ],
+        [
+          "LV-074",
+          "LV-075"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 48
+    },
+    "uz": {
+      "names": 1921,
+      "sources": {
+        "own": 1399,
+        "defaultLabel": 522
+      },
+      "shortened": 322,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "KG-GO",
+          "KG-O"
+        ],
+        [
+          "KZ-19",
+          "KZ-75",
+          "KZ-ALA",
+          "KZ-ALM"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 322
+    },
+    "ve": {
+      "names": 885,
+      "sources": {
+        "own": 16,
+        "defaultLabel": 869
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "vec": {
+      "names": 1874,
+      "sources": {
+        "own": 1339,
+        "defaultLabel": 535
+      },
+      "shortened": 389,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ES-IB",
+          "ES-PM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 389
+    },
+    "vep": {
+      "names": 1085,
+      "sources": {
+        "own": 257,
+        "defaultLabel": 828
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "HU-VE",
+          "HU-VM"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "vi": {
+      "names": 4716,
+      "sources": {
+        "own": 4580,
+        "defaultLabel": 136
+      },
+      "shortened": 1338,
+      "keptLongToAvoidClash": 14,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "AZ-NV",
+          "AZ-NX"
+        ],
+        [
+          "AZ-YE",
+          "AZ-YEV"
+        ],
+        [
+          "CZ-41",
+          "CZ-412"
+        ],
+        [
+          "CZ-42",
+          "CZ-427"
+        ],
+        [
+          "CZ-51",
+          "CZ-513"
+        ],
+        [
+          "CZ-52",
+          "CZ-521"
+        ],
+        [
+          "CZ-53",
+          "CZ-532"
+        ],
+        [
+          "CZ-71",
+          "CZ-712"
+        ],
+        [
+          "CZ-72",
+          "CZ-724"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "KG-GO",
+          "KG-O"
+        ],
+        [
+          "KZ-19",
+          "KZ-75",
+          "KZ-ALA",
+          "KZ-ALM"
+        ],
+        [
+          "RU-MOS",
+          "RU-MOW"
+        ],
+        [
+          "TW-CYI",
+          "TW-CYQ"
+        ],
+        [
+          "TW-HSQ",
+          "TW-HSZ"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 1338
+    },
+    "vls": {
+      "names": 1115,
+      "sources": {
+        "own": 368,
+        "defaultLabel": 747
+      },
+      "shortened": 234,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 234
+    },
+    "vmf": {
+      "names": 884,
+      "sources": {
+        "own": 16,
+        "defaultLabel": 868
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "vo": {
+      "names": 1214,
+      "sources": {
+        "own": 561,
+        "defaultLabel": 653
+      },
+      "shortened": 180,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "AR-B",
+          "AR-C"
+        ],
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 180
+    },
+    "vro": {
+      "names": 1008,
+      "sources": {
+        "own": 164,
+        "defaultLabel": 844
+      },
+      "shortened": 244,
+      "keptLongToAvoidClash": 3,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 244
+    },
+    "wa": {
+      "names": 1000,
+      "sources": {
+        "own": 213,
+        "defaultLabel": 787
+      },
+      "shortened": 211,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 211
+    },
+    "wal": {
+      "names": 883,
+      "sources": {
+        "own": 10,
+        "defaultLabel": 873
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "war": {
+      "names": 3034,
+      "sources": {
+        "own": 2737,
+        "defaultLabel": 297
+      },
+      "shortened": 387,
+      "keptLongToAvoidClash": 14,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "KZ-19",
+          "KZ-75",
+          "KZ-ALA",
+          "KZ-ALM"
+        ],
+        [
+          "PE-LIM",
+          "PE-LMA"
+        ],
+        [
+          "UZ-TK",
+          "UZ-TO"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 387
+    },
+    "wls": {
+      "names": 977,
+      "sources": {
+        "own": 127,
+        "defaultLabel": 850
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "wo": {
+      "names": 963,
+      "sources": {
+        "own": 121,
+        "defaultLabel": 842
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "wuu": {
+      "names": 2407,
+      "sources": {
+        "own": 2393,
+        "defaultLabel": 14
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "xal": {
+      "names": 170,
+      "sources": {
+        "own": 160,
+        "defaultLabel": 10
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "xh": {
+      "names": 922,
+      "sources": {
+        "own": 84,
+        "defaultLabel": 838
+      },
+      "shortened": 227,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 227
+    },
+    "xmf": {
+      "names": 1034,
+      "sources": {
+        "own": 1034,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CZ-204",
+          "CZ-412"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "yi": {
+      "names": 362,
+      "sources": {
+        "own": 362,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ES-V",
+          "ES-VC"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "yo": {
+      "names": 1179,
+      "sources": {
+        "own": 430,
+        "defaultLabel": 749
+      },
+      "shortened": 338,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "HR-21",
+          "HR-01"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 338
+    },
+    "yue": {
+      "names": 1826,
+      "sources": {
+        "own": 1826,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "za": {
+      "names": 974,
+      "sources": {
+        "own": 126,
+        "defaultLabel": 848
+      },
+      "shortened": 228,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "TW-HSQ",
+          "TW-HSZ"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 228
+    },
+    "zea": {
+      "names": 1022,
+      "sources": {
+        "own": 258,
+        "defaultLabel": 764
+      },
+      "shortened": 229,
+      "keptLongToAvoidClash": 1,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "BD-60",
+          "BD-G"
+        ],
+        [
+          "HR-01",
+          "HR-21"
+        ],
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 229
+    },
+    "zgh": {
+      "names": 87,
+      "sources": {
+        "own": 87,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "zh": {
+      "names": 5419,
+      "sources": {
+        "own": 5419,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CI-01",
+          "CI-LG"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "zh-cn": {
+      "names": 2083,
+      "sources": {
+        "own": 2081,
+        "defaultLabel": 2
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "zh-hans": {
+      "names": 3795,
+      "sources": {
+        "own": 3795,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "MT-65",
+          "MT-66"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "zh-hant": {
+      "names": 3569,
+      "sources": {
+        "own": 3569,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "CI-04",
+          "CI-VB"
+        ],
+        [
+          "MT-65",
+          "MT-66"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "zh-hk": {
+      "names": 2617,
+      "sources": {
+        "own": 2615,
+        "defaultLabel": 2
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "zh-mo": {
+      "names": 264,
+      "sources": {
+        "own": 239,
+        "defaultLabel": 25
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "zh-my": {
+      "names": 291,
+      "sources": {
+        "own": 268,
+        "defaultLabel": 23
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "zh-sg": {
+      "names": 1412,
+      "sources": {
+        "own": 1400,
+        "defaultLabel": 12
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "zh-tw": {
+      "names": 1701,
+      "sources": {
+        "own": 1701,
+        "defaultLabel": 0
+      },
+      "shortened": 0,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [],
+      "overrides": 0,
+      "fullNames": 0
+    },
+    "zu": {
+      "names": 1537,
+      "sources": {
+        "own": 748,
+        "defaultLabel": 789
+      },
+      "shortened": 704,
+      "keptLongToAvoidClash": 0,
+      "staleOverrides": [],
+      "duplicates": [
+        [
+          "ID-MA",
+          "ID-ML"
+        ],
+        [
+          "ID-PA",
+          "ID-PP"
+        ],
+        [
+          "BD-60",
+          "BD-G"
+        ]
+      ],
+      "overrides": 0,
+      "fullNames": 704
     }
   }
 }

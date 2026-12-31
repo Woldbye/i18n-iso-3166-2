@@ -81,3 +81,9 @@ test('registerLocales rejects anything but a list of names modules and a fallbac
   assert.throws(() => registerLocales([wide('g1')], { fallback: { default: [5] } }), TypeError);
   assert.equal(getRegisteredLocales().includes('g1'), false);
 });
+
+test('a longer tag is shortened one part at a time until a registered language answers', () => {
+  registerLocales([narrow('h1-hant'), medium('h1')]);
+  assert.equal(getName('XX-A', 'h1-Hant-TW'), 'Alfa one');
+  assert.equal(getName('XX-A', 'h1-Hans-CN'), 'Alfa two');
+});

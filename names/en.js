@@ -1296,7 +1296,6 @@ export default {
     "EG-FYM": ["Faiyum", "Faiyum Governorate"],
     "EG-GH": ["Gharbia", "Gharbia Governorate"],
     "EG-GZ": ["Giza", "Giza Governorate"],
-    "EG-HU": ["Helwan", "Governatorato di Helwan"],
     "EG-IS": ["Ismailia", "Ismailia Governorate"],
     "EG-JS": "South Sinai Governorate",
     "EG-KB": ["Qalyubia", "Qalyubia Governorate"],

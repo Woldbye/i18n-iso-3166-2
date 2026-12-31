@@ -8,7 +8,7 @@ The figures below describe the snapshot of 2026-12-30. [`data/build-report.json`
 |---|---|
 | Source | [Wikidata](https://www.wikidata.org/), published under [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Codes named | 5,615: 5,223 current and 392 withdrawn |
-| Languages | English, Danish, Italian, Norwegian Bokmål |
+| Languages | 369, listed in [LANGUAGES.md](LANGUAGES.md) |
 | Hand-kept corrections | 2 item pins and 5 name overrides |
 
 ## Source
@@ -18,7 +18,7 @@ Wikidata is the only source. Nothing from Unicode CLDR, Debian iso-codes, GeoNam
 Two things are read from it:
 
 - **Which place holds which code.** Every statement of the ISO 3166-2 code property ([P300](https://www.wikidata.org/wiki/Property:P300)), with its rank and its start and end dates, and the date the place was dissolved where there is one. The end date is what makes a reused code solvable: the statement that gave `IR-23` to Hormozgan has ended, the one that gives it to Tehran has not.
-- **What the place is called.** The label of each of those places in every language Wikidata has one in: 377,800 labels in 490 languages, counting the language-neutral default label (`mul`). Only four languages are built so far. The others are what the short names are worked out from, and the snapshot keeps them for the languages to come.
+- **What the place is called.** The label of each of those places in every language Wikidata has one in: 377,800 labels in 490 languages, counting the language-neutral default label (`mul`). 369 of those languages are built, and all of them are what the short names are worked out from.
 
 ### Why not the usual sources
 
@@ -46,7 +46,7 @@ Wikidata  ->  data/snapshot   ->  names/<language>.js
 | Step | Command | Reads | Writes |
 |---|---|---|---|
 | Fetch | `npm run fetch` | Wikidata's query service | `data/snapshot/` |
-| Build | `npm run build` | `data/snapshot/`, `data/overrides/` | `names/<language>.js`, `data/build-report.json` |
+| Build | `npm run build` | `data/snapshot/`, `data/overrides/` | `names/<language>.js`, `LANGUAGES.md`, `data/build-report.json` |
 | Check | `npm test` | all of the above | nothing |
 
 The build reads no network and no clock, so the same snapshot and overrides always give the same files. Everything is text with one fact per line, so a changed name is a one-line diff.
@@ -59,6 +59,7 @@ The build reads no network and no clock, so the same snapshot and overrides alwa
 | `data/overrides/` | The hand-kept corrections, described below |
 | `data/build-report.json` | Counts and lists for review, rewritten by every build |
 | `names/<language>.js` | The result. Generated, never edited by hand |
+| `LANGUAGES.md` | The built languages with their coverage. Generated too |
 
 ## Which place a code names
 
@@ -73,16 +74,35 @@ Left out: 12 codes that Wikidata only has deprecated statements for (`GB-ATA`, `
 
 ## Which name a place gets
 
-Every language file names every code. For each code the build takes the first usable label in this order: the language itself, the default label, English, then any other language built. A label is usable when it is at least two characters of Latin script, which rules out junk such as a one-letter label or a Chinese label in the Danish slot.
+A language file holds the names that language has, and nothing from any other language. For each code the build takes:
 
-| Language | From its own labels | From the default label | From English |
-|---|---:|---:|---:|
-| English | 5,573 | 41 | |
-| Italian | 5,362 | 65 | 188 |
-| Norwegian Bokmål | 4,821 | 89 | 704 |
-| Danish | 4,555 | 117 | 942 |
+1. the label in the language itself, if it is usable;
+2. otherwise Wikidata's default label (`mul`), the name that is the same whatever the language, if it is in a script the language uses.
+
+A code with neither is left out of that file, and the application chooses a [fallback language](README.md#when-a-language-has-no-name-for-a-code) when it registers the file. Of the 561,142 names in all files, 392,885 are labels in the language itself and 168,257 are default labels.
+
+A label is usable when it:
+
+- is at least two characters and has a letter;
+- is written in a script the language uses. The scripts are read off the data: a script counts when at least 5% of the language's labels use it. That drops 232 labels, such as an English label in the Korean slot. Japanese is the one exception kept by hand, because one of its three scripts is rare in place names;
+- is not a code. Capitals with digits are left out, such as the "SE221" that Sweden's counties carry as their default label.
 
 The label is then cleaned: whitespace is collapsed, a typographic dash becomes a plain hyphen, a lowercase disambiguator in brackets is dropped ("Kinshasa (commune)"), and the first letter is capitalised.
+
+### Which languages are built
+
+A language gets a file when it names at least half of some country that has three or more codes. The bar is low on purpose: a language that names its own country well is worth having, however little it says about the rest of the world. Greenlandic has labels of its own for 109 codes, and they cover every municipality of Greenland.
+
+Of the 490 languages in the snapshot, 369 clear the bar. 16 of them name at least 90% of all codes and 62 at least half. [LANGUAGES.md](LANGUAGES.md) has every language with its counts.
+
+A file is named after the Wikidata language code in lowercase. Five codes are not usable language tags and are handled by hand:
+
+| Wikidata code | File |
+|---|---|
+| `sr-ec` | `sr-cyrl` |
+| `sr-el` | `sr-latn` |
+| `cbk-zam` | `cbk` |
+| `map-bms`, `zh-min-nan` | left out |
 
 ### Full and short names
 
@@ -95,7 +115,7 @@ The **short name** drops the type word: "Tehran". No list of type words is kept.
 
 A short name is therefore always a name that another language uses for the place as it is. That keeps grammar out of it. The Danish label of `SE-01` is "Stockholms län", and it stays, because no language calls the county "Stockholms".
 
-Names are compared without regard to case, accents and hyphens. The variants of one language count as that language (`en-gb` and `en-ca` as English), so they neither count twice nor speak for their own language. A label borrowed from another language is shortened the way that language is.
+Names are compared without regard to case, accents and hyphens. The variants of one language count as that language (`en-gb` and `en-ca` as English), so they neither count twice nor speak for their own language. A default label is shortened by the same rule.
 
 The type word stays when:
 
@@ -103,12 +123,17 @@ The type word stays when:
 - only this language uses the name: Italian "Governatorato di Alessandria" stays, because no other language calls Alexandria "Alessandria";
 - dropping it would give two different places in one country the same name: "Kyiv" and "Kyiv Oblast".
 
-| Language | Names with a type word dropped | Kept long to avoid a clash | Codes with a full name that differs |
-|---|---:|---:|---:|
-| English | 3,254 | 161 | 3,253 |
-| Italian | 2,543 | 118 | 2,545 |
-| Danish | 2,159 | 97 | 2,158 |
-| Norwegian Bokmål | 1,327 | 81 | 1,326 |
+The files hold 109,272 short names in 278 languages. The other 91 languages have none: their labels are already bare, as in Russian "Тегеран", or carry the type word in a way no other language can confirm, as in Japanese "テヘラン州".
+
+| Language | Names with a type word dropped | Kept long to avoid a clash |
+|---|---:|---:|
+| English | 3,253 | 161 |
+| Italian | 2,482 | 113 |
+| Spanish | 2,095 | 87 |
+| German | 1,975 | 68 |
+| Danish | 1,582 | 25 |
+| Norwegian Bokmål | 885 | 23 |
+| French | 705 | 47 |
 
 Only English has an independent list to measure against. Of the 5,310 codes that Unicode CLDR also names in English, 32% of the labels equal CLDR's name as they are, and 86% do after shortening.
 
@@ -156,13 +181,13 @@ If you cannot fix it yourself, or cannot tell which of the two it is, [report th
 
 - a reused code does not carry its current meaning (`IR-23`, `MA-11` and others are pinned in the tests);
 - the committed names are not exactly what the snapshot and the overrides build;
-- the languages do not all name the same codes;
-- a name is shorter than two characters, is not Latin script, starts with a lowercase letter or contains a typographic dash;
+- `names/` holds a file for a language that is not built, or lacks one that is;
+- a name is shorter than two characters, is not in a script of its language, starts with a lowercase letter or contains a typographic dash;
 - a code is ambiguous, or an override or a pin has gone stale;
 - duplicate names inside a country grow beyond the number known today;
 - a language file exceeds 65 KB gzipped.
 
-`npm run build` also refuses to write when a code that is in the committed files would disappear.
+`npm run build` also refuses to write when a code would lose its last name, or when a language that has a file would no longer be built.
 
 ## Keeping it current
 
@@ -189,11 +214,12 @@ getName(corrections[code] ?? code, 'da') ?? code;
 
 ## Known limits
 
-- **Duplicate names inside a country.** A region and its province sometimes share a label: 3 groups in English, 4 in Italian, 6 in Danish, 18 in Norwegian.
+- **Duplicate names inside a country.** A region and its province sometimes share a label: 3 groups in English, 4 in Italian, 5 in Danish, 17 in Norwegian. Other languages are counted in the build report and not capped.
 - **A label in the wrong language.** Danish `PL-14` is "Województwo mazowieckie", a Polish label in Wikidata's Danish slot. The script check cannot see it.
-- **English behind Danish and Norwegian.** 942 Danish and 704 Norwegian names fall back to the English label.
+- **Coverage is not quality.** The bar counts labels and cannot tell a careful label from a machine-made one, and nobody has read most of the 369 languages. A wrong label is fixed on Wikidata.
+- **An article can be lost.** Spanish "Gobernación de El Cairo" becomes "Cairo", because that is the name other languages use.
 - **The code list is Wikidata's.** It is not yet cross-checked against ISO's own list, and holds some codes ISO does not list.
-- **A type word stays where the data cannot show it is one.** That is the case for Ukraine's 24 oblasts in all four languages, and for names that only one language uses, which costs Italian the most.
+- **A type word stays where the data cannot show it is one.** That is the case for Ukraine's 24 oblasts in most languages, and for names that only one language uses.
 - **A short name depends on other languages.** When their labels change on Wikidata, a name here can gain or lose its type word. It shows as a changed name in the next update.
 
 ## Licence
