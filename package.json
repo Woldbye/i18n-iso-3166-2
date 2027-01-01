@@ -25,6 +25,10 @@
       "types": "./src/index.d.ts",
       "default": "./src/index.js"
     },
+    "./names/*.js": {
+      "types": "./names/*.d.ts",
+      "default": "./names/*.js"
+    },
     "./names/*": {
       "types": "./names/*.d.ts",
       "default": "./names/*.js"

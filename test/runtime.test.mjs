@@ -91,6 +91,11 @@ test('the entry point and the language files import nothing, so no language load
   }
 });
 
+test('a language file can be imported with its extension too', async () => {
+  const withExtension = await import('i18n-iso-3166-2/names/da.js');
+  assert.equal(withExtension.default, da);
+});
+
 test('the entry point stays under 2 KB gzipped', () => {
   const size = zlib.gzipSync(fs.readFileSync(new URL('../src/index.js', import.meta.url)), { level: 9 }).length;
   assert.ok(size <= 2048, `${size} bytes`);

@@ -118,7 +118,7 @@ Codes and language tags are matched without regard to case. A longer tag is shor
 |---|---|
 | Entry point | 1.4 KB gzipped, no dependencies |
 | One language | At most 61 KB gzipped, and under 11 KB for half of them: the names the language has, short and full |
-| The whole package | 5.6 MB to download and 21 MB on disk, for 369 languages |
+| The whole package | 5.1 MB to download and 18 MB on disk, for 369 languages |
 | Module format | ES modules, with TypeScript types |
 | Network calls at runtime | none |
 
