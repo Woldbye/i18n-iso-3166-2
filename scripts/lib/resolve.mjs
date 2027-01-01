@@ -11,8 +11,10 @@ function currentItems(open) {
   return [...new Set((preferred.length ? preferred : pool).map((statement) => statement.item))].sort(byItem);
 }
 
+const lastEnd = (ended) => ended.reduce((max, statement) => (endOf(statement) > max ? endOf(statement) : max), '');
+
 function lastItem(ended) {
-  const latest = ended.reduce((max, statement) => (endOf(statement) > max ? endOf(statement) : max), '');
+  const latest = lastEnd(ended);
   return ended
     .filter((statement) => endOf(statement) === latest)
     .map((statement) => statement.item)
@@ -20,7 +22,8 @@ function lastItem(ended) {
 }
 
 /* Decides which Wikidata item each code names today. A reused code goes to its current holder, a
-   withdrawn code keeps its last one, and a pin from data/overrides/items.json beats both. */
+   withdrawn code keeps its last one, and a pin from data/overrides/items.json beats both. A withdrawn
+   code also carries the day it ended, or null where the source has no date. */
 export function resolveHolders(statements, pins = {}) {
   const byCode = new Map();
   for (const statement of statements) {
@@ -43,14 +46,15 @@ export function resolveHolders(statements, pins = {}) {
     }
     const open = valid.filter((statement) => !statement.end);
     const status = open.length ? 'current' : 'withdrawn';
+    const ended = open.length ? {} : { end: lastEnd(valid) || null };
     const pin = pins[code];
     if (pin) {
       if (!valid.some((statement) => statement.item === pin.item)) report.stalePins.push(code);
-      holders.set(code, { item: pin.item, status });
+      holders.set(code, { item: pin.item, status, ...ended });
       continue;
     }
     if (!open.length) {
-      holders.set(code, { item: lastItem(valid), status });
+      holders.set(code, { item: lastItem(valid), status, ...ended });
       continue;
     }
     const items = currentItems(open);

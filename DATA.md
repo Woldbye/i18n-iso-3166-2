@@ -59,6 +59,7 @@ The build reads no network and no clock, so the same snapshot and overrides alwa
 | `data/overrides/` | The hand-kept corrections, described below |
 | `data/build-report.json` | Counts and lists for review, rewritten by every build |
 | `names/<language>.js` | The result. Generated, never edited by hand |
+| `data/withdrawn.js` | The withdrawn codes, each with the day it ended. Generated too, and shipped as `i18n-iso-3166-2/withdrawn` |
 | `LANGUAGES.md` | The built languages with their coverage. Generated too |
 
 ## Which place a code names
@@ -71,6 +72,18 @@ The build reads no network and no clock, so the same snapshot and overrides alwa
 A reused code therefore gives its current holder: `IR-23` is Tehran.
 
 Left out: 12 codes that Wikidata only has deprecated statements for (`GB-ATA`, `GB-BMG`, `GB-BNF`, `GB-CNW`, `GB-CRD`, `GB-CTL`, `GB-FFL`, `GB-FYN`, `GB-MTU`, `GB-WRC`, `PS-GZZ`, `PS-WBK`).
+
+### Withdrawn codes
+
+The 392 withdrawn codes are also written to `data/withdrawn.js`, the import `i18n-iso-3166-2/withdrawn`. Each code holds the latest end date among its statements, as a day, or `null` where Wikidata gives none. Today all of them have a date.
+
+A code is withdrawn when every statement for it has an end date, and for no other reason. So the list is as good as the end dates on Wikidata. Compared by hand with the Debian iso-codes list of 2026-12-26:
+
+- **A code in the list is withdrawn.** That list still has one of the 392: `NO-54`.
+- **A code missing from the list is not always current.** 277 codes that ISO does not list have no end date on Wikidata, so they count as current here: 79 in Latvia, 21 in Sweden, 19 each in Ivory Coast, Czechia and Nepal, and others. They are fixed on Wikidata, by adding the end date from ISO's change history.
+- **A dissolved place does not make a code withdrawn.** Wikidata marks the place as dissolved for 211 current codes, and ISO still lists 67 of them, such as the provinces of Burundi.
+- **What replaced a code is not recorded.** Wikidata names a single replacement for 19 of the 392.
+- **A reused code is current.** 79 codes were held by another place before, and the list says nothing about those.
 
 ## Which name a place gets
 
@@ -180,7 +193,7 @@ If you cannot fix it yourself, or cannot tell which of the two it is, [report th
 `npm test` fails when:
 
 - a reused code does not carry its current meaning (`IR-23`, `MA-11` and others are pinned in the tests);
-- the committed names are not exactly what the snapshot and the overrides build;
+- the committed names or withdrawn codes are not exactly what the snapshot and the overrides build;
 - `names/` holds a file for a language that is not built, or lacks one that is;
 - a name is shorter than two characters, is not in a script of its language, starts with a lowercase letter or contains a typographic dash;
 - a code is ambiguous, or an override or a pin has gone stale;
@@ -218,7 +231,7 @@ getName(corrections[code] ?? code, 'da') ?? code;
 - **A label in the wrong language.** Danish `PL-14` is "Województwo mazowieckie", a Polish label in Wikidata's Danish slot. The script check cannot see it.
 - **Coverage is not quality.** The bar counts labels and cannot tell a careful label from a machine-made one, and nobody has read most of the 369 languages. A wrong label is fixed on Wikidata.
 - **An article can be lost.** Spanish "Gobernación de El Cairo" becomes "Cairo", because that is the name other languages use.
-- **The code list is Wikidata's.** It is not yet cross-checked against ISO's own list, and holds some codes ISO does not list.
+- **The code list is Wikidata's.** No check compares it with ISO's own list yet. It holds codes ISO does not list, and 277 of them are [not marked as withdrawn](#withdrawn-codes).
 - **A type word stays where the data cannot show it is one.** That is the case for Ukraine's 24 oblasts in most languages, and for names that only one language uses.
 - **A short name depends on other languages.** When their labels change on Wikidata, a name here can gain or lose its type word. It shows as a changed name in the next update.
 

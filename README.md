@@ -73,6 +73,23 @@ getNames('da', { country: 'DK' });
 // { 'DK-81': 'Nordjylland', 'DK-82': 'Midtjylland', ... }
 ```
 
+### Leave out withdrawn codes
+
+A withdrawn code keeps its name, so a country that was reorganised comes back with its old codes next to the new ones. The withdrawn codes are a separate import, and `exclude` leaves them out:
+
+```js
+import { getNames } from 'i18n-iso-3166-2';
+import withdrawn from 'i18n-iso-3166-2/withdrawn';
+
+getNames('en', { country: 'FR' }); // { 'FR-BRE': 'Brittany', 'FR-E': 'Brittany', ... }
+getNames('en', { country: 'FR', exclude: withdrawn }); // { 'FR-BRE': 'Brittany', ... }
+
+withdrawn['FR-E']; // '2016-01-01', the day the code ended
+'FR-BRE' in withdrawn; // false
+```
+
+A code in that list is withdrawn. A code that is not in it is usually current, but not always: [DATA.md](DATA.md#withdrawn-codes) says why.
+
 ### Short and full names
 
 The default is the short name. The full name keeps the type word, and comes in the same file:
@@ -107,7 +124,7 @@ en.names['IR-23']; // ['Tehran', 'Tehran Province']
 | `registerLocales(list, options?)` | Makes languages available. Pass the default exports of `names/<language>`. `options.fallback` names the languages a name is taken from when a language has none |
 | `registerLocale(data, options?)` | The same for one language |
 | `getName(code, locale, options?)` | The name of a code, or `undefined`. `options.style` is `'short'` (default) or `'full'` |
-| `getNames(locale, options?)` | Every name as `{ code: name }`. `options.country` limits it to one country, `options.style` works as above |
+| `getNames(locale, options?)` | Every name as `{ code: name }`. `options.country` limits it to one country, `options.exclude` leaves codes out, `options.style` works as above |
 | `getRegisteredLocales()` | The languages registered so far |
 
 Codes and language tags are matched without regard to case. A longer tag is shortened until a registered language answers, so `zh-Hant-TW` tries `zh-hant` and then `zh`, and `no` is answered by Norwegian Bokmål.
@@ -116,8 +133,9 @@ Codes and language tags are matched without regard to case. A longer tag is shor
 
 | | |
 |---|---|
-| Entry point | 1.4 KB gzipped, no dependencies |
+| Entry point | 1.7 KB gzipped, no dependencies |
 | One language | At most 61 KB gzipped, and under 11 KB for half of them: the names the language has, short and full |
+| The withdrawn codes | 1.4 KB gzipped, and only if you import them |
 | The whole package | 5.1 MB to download and 18 MB on disk, for 369 languages |
 | Module format | ES modules, with TypeScript types |
 | Network calls at runtime | none |
@@ -147,7 +165,7 @@ A language is built when it names at least half of some country. That keeps the 
 
 - **A current code** gives the place that holds it today. `IR-23` is Tehran.
 - **A reused code** gives its current holder, not the place it named before.
-- **A withdrawn code** keeps the name of its last holder, so stored data keeps resolving.
+- **A withdrawn code** keeps the name of its last holder, so stored data keeps resolving. `i18n-iso-3166-2/withdrawn` lists these codes.
 - **An unknown code** gives `undefined`.
 
 Every code has a name in some language, and English names all but one. The details are in [DATA.md](DATA.md).

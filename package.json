@@ -25,6 +25,14 @@
       "types": "./src/index.d.ts",
       "default": "./src/index.js"
     },
+    "./withdrawn.js": {
+      "types": "./data/withdrawn.d.ts",
+      "default": "./data/withdrawn.js"
+    },
+    "./withdrawn": {
+      "types": "./data/withdrawn.d.ts",
+      "default": "./data/withdrawn.js"
+    },
     "./names/*.js": {
       "types": "./names/*.d.ts",
       "default": "./names/*.js"
@@ -37,6 +45,8 @@
   "files": [
     "src",
     "names",
+    "data/withdrawn.js",
+    "data/withdrawn.d.ts",
     "LICENSE-DATA"
   ],
   "engines": {

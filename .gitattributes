@@ -3,3 +3,5 @@ data/snapshot/labels/*.json linguist-generated
 names/*.js linguist-generated
 names/*.d.ts linguist-generated
 LANGUAGES.md linguist-generated
+data/withdrawn.js linguist-generated
+data/withdrawn.d.ts linguist-generated
