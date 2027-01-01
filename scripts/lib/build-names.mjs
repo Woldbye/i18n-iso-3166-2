@@ -163,15 +163,17 @@ export function buildNames(snapshot, overrides) {
 
   const order = (object) => Object.fromEntries(Object.keys(object).sort().map((key) => [key, object[key]]));
   const codes = [...holders.keys()];
+  const withdrawn = codes.filter((code) => named.has(code) && holders.get(code).status === 'withdrawn').sort();
   return {
     names: order(names),
     full: order(full),
+    withdrawn: Object.fromEntries(withdrawn.map((code) => [code, holders.get(code).end])),
     report: {
       snapshot: { fetchedAt: snapshot.meta.fetchedAt, statements: snapshot.statements.length },
       codes: {
         named: named.size,
         current: codes.filter((code) => named.has(code) && holders.get(code).status === 'current').length,
-        withdrawn: codes.filter((code) => named.has(code) && holders.get(code).status === 'withdrawn').length,
+        withdrawn: withdrawn.length,
         unnamed: codes.filter((code) => !named.has(code)),
         skipped: resolution.skipped,
         ambiguous: resolution.ambiguous,

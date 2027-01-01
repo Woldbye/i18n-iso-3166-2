@@ -96,6 +96,36 @@ test('a language file can be imported with its extension too', async () => {
   assert.equal(withExtension.default, da);
 });
 
+test('the withdrawn codes are a separate import, with or without the extension', async () => {
+  const { default: withdrawn } = await import('i18n-iso-3166-2/withdrawn');
+  assert.equal((await import('i18n-iso-3166-2/withdrawn.js')).default, withdrawn);
+  assert.equal(withdrawn['EG-HU'], '2011-04-15');
+  assert.equal('US-CA' in withdrawn, false);
+});
+
+test('getNames leaves out the codes named in exclude', async () => {
+  const { default: withdrawn } = await import('i18n-iso-3166-2/withdrawn');
+  const all = getNames('en', { country: 'FR' });
+  const current = getNames('en', { country: 'FR', exclude: withdrawn });
+  const gone = Object.keys(all).filter((code) => code in withdrawn);
+  assert.ok(gone.includes('FR-E'), 'FR-E is withdrawn');
+  assert.deepEqual(Object.keys(current), Object.keys(all).filter((code) => !gone.includes(code)));
+  assert.equal(current['FR-BRE'], all['FR-BRE']);
+  assert.equal(getNames('en', { exclude: withdrawn })['FR-E'], undefined);
+});
+
+test('exclude takes a list or a set of codes too, in any case', () => {
+  assert.equal('US-CA' in getNames('en', { country: 'US' }), true);
+  assert.equal('US-CA' in getNames('en', { country: 'US', exclude: ['us-ca '] }), false);
+  assert.equal('US-TX' in getNames('en', { country: 'US', exclude: new Set(['US-TX']) }), false);
+  assert.equal('US-TX' in getNames('en', { country: 'US', exclude: [] }), true);
+});
+
+test('exclude rejects anything that is not a collection of codes', () => {
+  assert.throws(() => getNames('en', { exclude: 'US-CA' }), TypeError);
+  assert.throws(() => getNames('en', { exclude: null }), TypeError);
+});
+
 test('the entry point stays under 2 KB gzipped', () => {
   const size = zlib.gzipSync(fs.readFileSync(new URL('../src/index.js', import.meta.url)), { level: 9 }).length;
   assert.ok(size <= 2048, `${size} bytes`);

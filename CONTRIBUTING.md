@@ -22,14 +22,14 @@ You need Node 22.12 or later. There are no dependencies, so there is nothing to 
 | Command | What it does |
 |---|---|
 | `npm test` | Runs every check. Run it before you open a pull request |
-| `npm run build` | Writes `names/`, `LANGUAGES.md` and `data/build-report.json` from the snapshot and the overrides. Reads no network |
+| `npm run build` | Writes `names/`, `data/withdrawn.js`, `LANGUAGES.md` and `data/build-report.json` from the snapshot and the overrides. Reads no network |
 | `npm run fetch` | Takes a new snapshot from Wikidata. About two minutes |
 
 Most changes need only the first two. A new snapshot changes many names at once, so leave `npm run fetch` out of a pull request that is about something else.
 
 ## Generated files
 
-`names/`, `LANGUAGES.md` and `data/build-report.json` are generated. Never edit them by hand: change a rule or an override, run `npm run build`, and commit the regenerated files together with your change. The tests fail when the committed names are not exactly what the build produces.
+`names/`, `data/withdrawn.js`, `LANGUAGES.md` and `data/build-report.json` are generated. Never edit them by hand: change a rule or an override, run `npm run build`, and commit the regenerated files together with your change. The tests fail when the committed names are not exactly what the build produces.
 
 ## Pull requests
 

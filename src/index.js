@@ -22,6 +22,16 @@ function sourcesFor(locale) {
   return tags.filter((candidate, at) => candidate && tags.indexOf(candidate) === at).map((candidate) => registry.get(candidate));
 }
 
+// The codes to leave out: a list, a set, or the keys of an object such as the withdrawn codes.
+function excluded(exclude) {
+  if (exclude === undefined) return new Set();
+  if (exclude === null || typeof exclude !== 'object') {
+    throw new TypeError('exclude is a list or a set of codes, or an object keyed by code');
+  }
+  const codes = typeof exclude[Symbol.iterator] === 'function' ? [...exclude] : Object.keys(exclude);
+  return new Set(codes.map((code) => String(code).trim().toUpperCase()));
+}
+
 function fallbackList(value) {
   const list = value === undefined ? [] : [value].flat();
   if (!list.every((tag) => typeof tag === 'string')) {
@@ -72,13 +82,15 @@ export function getName(code, locale, options = {}) {
 }
 
 /* Returns every name of a registered language as { code: name }, or only those of one country. Names
-   the language lacks come from its fallback languages. */
+   the language lacks come from its fallback languages. `options.exclude` leaves codes out: pass the
+   default export of `i18n-iso-3166-2/withdrawn` to drop the withdrawn ones. */
 export function getNames(locale, options = {}) {
   const prefix = options.country ? `${String(options.country).trim().toUpperCase()}-` : '';
+  const skip = excluded(options.exclude);
   const result = {};
   for (const names of sourcesFor(locale)) {
     for (const code of Object.keys(names)) {
-      if (code.startsWith(prefix) && !Object.hasOwn(result, code)) result[code] = inStyle(names[code], options.style);
+      if (code.startsWith(prefix) && !skip.has(code) && !Object.hasOwn(result, code)) result[code] = inStyle(names[code], options.style);
     }
   }
   return result;

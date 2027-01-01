@@ -17,6 +17,9 @@ export interface GetNameOptions {
 export interface GetNamesOptions extends GetNameOptions {
   /* ISO 3166-1 alpha-2 country code, such as `DK`. */
   country?: string;
+  /* Codes to leave out: a list or a set of codes, or an object keyed by code. Pass the default export
+     of `i18n-iso-3166-2/withdrawn` to drop the withdrawn ones. */
+  exclude?: Iterable<string> | { readonly [code: string]: unknown };
 }
 
 /* The languages a name is taken from when a language has none: a language tag, a list tried in
@@ -37,7 +40,8 @@ export function registerLocale(data: LocaleData, options?: RegisterOptions): voi
 /* Returns the display name of a subdivision code in a registered language, or undefined. */
 export function getName(code: string, locale: string, options?: GetNameOptions): string | undefined;
 
-/* Returns every name of a registered language as { code: name }, or only those of one country. */
+/* Returns every name of a registered language as { code: name }, or only those of one country, and
+   without the codes in `options.exclude`. */
 export function getNames(locale: string, options?: GetNamesOptions): Record<string, string>;
 
 /* Lists the languages registered so far. */

@@ -3,9 +3,13 @@ import { ROOT } from './lib/config.mjs';
 import { buildNames } from './lib/build-names.mjs';
 import {
   NAMES_TYPES,
+  WITHDRAWN_TYPES,
+  WITHDRAWN_TYPES_URL,
+  WITHDRAWN_URL,
   committedLanguages,
   formatLanguageList,
   formatNamesModule,
+  formatWithdrawnModule,
   namesModuleUrl,
   namesTypesUrl,
   readOverrides,
@@ -17,12 +21,14 @@ const LANGUAGES_URL = new URL('LANGUAGES.md', ROOT);
 const checkOnly = process.argv.includes('--check');
 const allowRemovals = process.argv.includes('--allow-removals');
 
-const { names, full, report } = buildNames(readSnapshot(), readOverrides());
+const { names, full, withdrawn, report } = buildNames(readSnapshot(), readOverrides());
 const languages = Object.keys(names);
 
 const files = new Map([
   [REPORT_URL, `${JSON.stringify(report, null, 2)}\n`],
   [LANGUAGES_URL, formatLanguageList(report)],
+  [WITHDRAWN_URL, formatWithdrawnModule(withdrawn)],
+  [WITHDRAWN_TYPES_URL, WITHDRAWN_TYPES],
 ]);
 for (const language of languages) {
   files.set(namesModuleUrl(language), formatNamesModule(language, names[language], full[language]));

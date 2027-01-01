@@ -18,7 +18,24 @@ test('a withdrawn code keeps its last holder', () => {
     statement('MA-13', 'Q2', { end: '2018-04-20' }),
     statement('MA-13', 'Q3', { end: 'unknown' }),
   ]);
-  assert.deepEqual(holders.get('MA-13'), { item: 'Q2', status: 'withdrawn' });
+  assert.deepEqual(holders.get('MA-13'), { item: 'Q2', status: 'withdrawn', end: '2018-04-20' });
+});
+
+test('a withdrawn code carries the day it ended, or nothing where the source has no date', () => {
+  const { holders } = resolveHolders(
+    [
+      statement('AA-01', 'Q1', { end: '2011-04-15' }),
+      statement('AA-02', 'Q2', { end: 'unknown' }),
+      statement('AA-03', 'Q3', { end: '2015-01-01' }),
+      statement('AA-03', 'Q4', { end: '2020-06-30' }),
+      statement('AA-04', 'Q5'),
+    ],
+    { 'AA-03': { item: 'Q3' } },
+  );
+  assert.equal(holders.get('AA-01').end, '2011-04-15');
+  assert.equal(holders.get('AA-02').end, null);
+  assert.deepEqual(holders.get('AA-03'), { item: 'Q3', status: 'withdrawn', end: '2020-06-30' });
+  assert.equal('end' in holders.get('AA-04'), false);
 });
 
 test('deprecated statements are ignored, and a code with nothing else is skipped', () => {
